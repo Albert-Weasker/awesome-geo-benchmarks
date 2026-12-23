@@ -1,0 +1,106 @@
+rank,domain,source_type,total_citations,brands_count,categories_count,rival_citations,brand_citations,rival_share_pct,sample_brands
+1,g2.com,B2B Review Directory,84,11,6,67,17,79.8,PostHog; HubSpot; Salesforce; Pipedrive; Zoho CRM
+2,zapier.com,SaaS Editorial Roundups,55,10,4,55,0,100,HubSpot; Salesforce; Ahrefs; Semrush; Moz
+3,larksuite.com,Vendor Comparison Hub,46,6,2,41,5,89.1,HubSpot; Salesforce; Zoho CRM; Notion; ClickUp
+4,dev.to,Developer Community,45,5,3,45,0,100,Supabase; Claude; Peec AI; Otterly.AI; AthenaHQ
+5,aws.amazon.com,Cloud & Official Docs,29,5,2,25,0,86.2,Supabase; PostHog; OpenAI ChatGPT; Claude; Google Gemini
+6,fitsmallbusiness.com,SMB Review Media,29,3,2,29,0,100,HubSpot; Pipedrive; Shopify
+7,spacelift.io,Technical Vendor Blog,27,1,1,27,0,100,Vercel
+8,rankite.com,SaaS Comparison Site,26,4,2,26,0,100,Ahrefs; Semrush; Peec AI; Otterly.AI
+9,capterra.com,B2B Review Directory,25,4,3,21,0,84,HubSpot; Pipedrive; Surfer SEO; Brevo
+10,monday.com,Vendor Comparison Hub,23,3,3,23,0,100,Linear; Google Gemini; Cursor
+11,github.com,Open-Source Ecosystem,21,4,3,12,0,57.1,Linear; Notion; Scrunch AI; Stripe
+12,guideflow.com,Vendor Roundup Blog,20,5,2,20,0,100,Ahrefs; Semrush; Moz; Surfer SEO; Scrunch AI
+13,toolnimba.com,AI Tool Directory,19,3,3,19,0,100,Semrush; Vercel; Klaviyo
+14,thedigitalprojectmanager.com,Vertical Review Media,18,3,1,13,5,72.2,Notion; ClickUp; Asana
+15,f6s.com,Startup Directory,17,3,2,7,6,41.2,Ahrefs; Surfer SEO; Intercom
+16,goodday.work,Vendor Comparison Hub,17,3,1,12,5,70.6,Linear; ClickUp; Asana
+17,getmaxim.ai,AI Engineering Blog,16,2,1,16,0,100,OpenAI ChatGPT; Claude
+18,usefini.com,Vendor Comparison Hub,14,1,1,14,0,100,Intercom
+19,metehan.ai,Practitioner Research Blog,13,2,1,13,0,100,Profound; AthenaHQ
+20,blog.google,Official Engine Docs,13,1,1,0,13,0,Google Gemini
+21,hostinger.com,Web Hosting Editorial,12,2,1,12,0,100,Klaviyo; Brevo
+22,ibm.com,Enterprise Tech Docs,12,2,2,6,6,50,Google Gemini; Cursor
+23,docs.github.com,Third-Party Web Source,12,1,1,12,0,100,Cursor
+24,ones.com,Third-Party Web Source,12,1,1,12,0,100,Asana
+25,getvero.com,Third-Party Web Source,11,2,2,5,0,45.5,ActiveCampaign; Intercom
+26,maestra.io,Third-Party Web Source,11,2,1,11,0,100,ActiveCampaign; Mailchimp
+27,cpoclub.com,Third-Party Web Source,11,1,1,11,0,100,Figma
+28,zdnet.com,Third-Party Web Source,11,1,1,11,0,100,Pipedrive
+29,linkedin.com,Third-Party Web Source,10,3,2,6,4,60,PostHog; Salesforce; Zoho CRM
+30,exa.ai,Third-Party Web Source,10,1,1,10,0,100,DeepSeek
+31,qovery.com,Third-Party Web Source,10,1,1,0,10,0,Vercel
+32,spotsaas.com,Third-Party Web Source,9,2,2,9,0,100,PostHog; ActiveCampaign
+33,developer.baidu.com,Third-Party Web Source,9,1,1,9,0,100,DeepSeek
+34,hedrick.io,Third-Party Web Source,9,1,1,9,0,100,Figma
+35,nimbalyst.com,Third-Party Web Source,9,1,1,9,0,100,Cursor
+36,pcmag.com,Third-Party Web Source,9,1,1,9,0,100,Pipedrive
+37,sobot.io,Third-Party Web Source,9,1,1,0,0,0,OpenAI ChatGPT
+38,techrepublic.com,Third-Party Web Source,8,2,1,8,0,100,Linear; Asana
+39,blog.hubspot.com,Third-Party Web Source,8,1,1,8,0,100,Moz
+40,clickhouse.com,Third-Party Web Source,8,1,1,8,0,100,Supabase
+41,digitalocean.com,Third-Party Web Source,8,1,1,8,0,100,Claude
+42,fungies.io,Third-Party Web Source,8,1,1,8,0,100,Stripe
+43,productexplained.com,Third-Party Web Source,8,1,1,8,0,100,Figma
+44,wordpress.com,Third-Party Web Source,8,1,1,8,0,100,Surfer SEO
+45,writesonic.com,Third-Party Web Source,8,1,1,8,0,100,Peec AI
+46,alibabacloud.com,Third-Party Web Source,7,1,1,7,0,100,DeepSeek
+47,cloud.baidu.com,Third-Party Web Source,7,1,1,0,7,0,DeepSeek
+48,cloud.tencent.com,Third-Party Web Source,7,1,1,0,7,0,DeepSeek
+49,docs.aws.amazon.com,Third-Party Web Source,7,1,1,0,0,0,Vercel
+50,ecomm.design,Third-Party Web Source,7,1,1,7,0,100,Shopify
+51,nerdwallet.com,Third-Party Web Source,7,1,1,7,0,100,Stripe
+52,railway.com,Third-Party Web Source,7,1,1,0,0,0,Supabase
+53,tembo.io,Third-Party Web Source,7,1,1,7,0,100,Cursor
+54,fabric.so,Third-Party Web Source,6,1,1,6,0,100,Framer
+55,fastly.com,Third-Party Web Source,6,1,1,0,0,0,Vercel
+56,getapp.com,Third-Party Web Source,6,1,1,6,0,100,Notion
+57,pug.sh,Third-Party Web Source,6,1,1,0,6,0,PostHog
+58,sourceforge.net,Third-Party Web Source,6,1,1,6,0,100,Claude
+59,bubble.io,Third-Party Web Source,5,1,1,5,0,100,Figma
+60,elmohq.com,Third-Party Web Source,5,1,1,0,0,0,Otterly.AI
+61,freevector.co,Third-Party Web Source,5,1,1,5,0,100,Figma
+62,geosoftwarerankings.com,Third-Party Web Source,5,1,1,5,0,100,Peec AI
+63,parse.gl,Third-Party Web Source,5,1,1,5,0,100,Stripe
+64,plivo.com,Third-Party Web Source,5,1,1,5,0,100,Klaviyo
+65,pypi.org,Third-Party Web Source,5,1,1,5,0,100,Scrunch AI
+66,saascritique.com,Third-Party Web Source,5,1,1,5,0,100,Brevo
+67,seomonitor.com,Third-Party Web Source,5,1,1,5,0,100,Otterly.AI
+68,siftly.ai,Third-Party Web Source,5,1,1,5,0,100,Profound
+69,swell.is,Third-Party Web Source,5,1,1,5,0,100,Shopify
+70,tech.co,Third-Party Web Source,5,1,1,0,5,0,ClickUp
+71,yotpo.com,Third-Party Web Source,5,1,1,5,0,100,AthenaHQ
+72,aeo-rankings.com,Third-Party Web Source,4,1,1,4,0,100,Scrunch AI
+73,ai-sdk.dev,Third-Party Web Source,4,1,1,4,0,100,OpenAI ChatGPT
+74,altaitools.com,Third-Party Web Source,4,1,1,4,0,100,Shopify
+75,artificialanalysis.ai,Third-Party Web Source,4,1,1,4,0,100,OpenAI ChatGPT
+76,asana.com,Third-Party Web Source,4,1,1,4,0,100,Google Gemini
+77,bootstrap.build,Third-Party Web Source,4,1,1,4,0,100,Framer
+78,constantcontact.com,Third-Party Web Source,4,1,1,4,0,100,Brevo
+79,creem.io,Third-Party Web Source,4,1,1,4,0,100,Stripe
+80,cysoro.com,Third-Party Web Source,4,1,1,4,0,100,Peec AI
+81,forrester.com,Third-Party Web Source,4,1,1,0,0,0,Salesforce
+82,geocitely.com,Third-Party Web Source,4,1,1,4,0,100,Otterly.AI
+83,hackernoon.com,Third-Party Web Source,4,1,1,4,0,100,Supabase
+84,infobip.com,Third-Party Web Source,4,1,1,4,0,100,Mailchimp
+85,insiderone.com,Third-Party Web Source,4,1,1,4,0,100,Mailchimp
+86,irisagent.com,Third-Party Web Source,4,1,1,4,0,100,Intercom
+87,localfalcon.com,Third-Party Web Source,4,1,1,4,0,100,Profound
+88,moda.app,Third-Party Web Source,4,1,1,4,0,100,Framer
+89,mojolin.com,Third-Party Web Source,4,1,1,4,0,100,Ahrefs
+90,nogood.io,Third-Party Web Source,4,1,1,4,0,100,AthenaHQ
+91,omr.com,Third-Party Web Source,4,1,1,4,0,100,Moz
+92,pixis.ai,Third-Party Web Source,4,1,1,4,0,100,Profound
+93,slatehq.com,Third-Party Web Source,4,1,1,4,0,100,AthenaHQ
+94,supergood.ai,Third-Party Web Source,4,1,1,4,0,100,PostHog
+95,taskade.com,Third-Party Web Source,4,1,1,4,0,100,Framer
+96,technologyadvice.com,Third-Party Web Source,4,1,1,4,0,100,Shopify
+97,thetechedvocate.org,Third-Party Web Source,4,1,1,4,0,100,Klaviyo
+98,unthread.io,Third-Party Web Source,4,1,1,4,0,100,Linear
+99,vezadigital.com,Third-Party Web Source,4,1,1,4,0,100,Framer
+100,clickup.com,Third-Party Web Source,3,1,1,3,0,100,Zoho CRM
+101,jetbrains.com,Third-Party Web Source,3,1,1,3,0,100,Linear
+102,learn.g2.com,Third-Party Web Source,3,1,1,3,0,100,Mailchimp
+103,raisemast.com,Third-Party Web Source,3,1,1,3,0,100,Mailchimp
+104,seobesttools.org,Third-Party Web Source,3,1,1,0,3,0,Semrush
+105,solutionsreview.com,Third-Party Web Source,3,1,1,3,0,100,Zoho CRM

@@ -1,70 +1,60 @@
 {
+  "version": "v2026.12",
   "generated_at": "2026-12-23",
-  "total_brands": 34,
-  "total_categories": 9,
-  "total_cited_urls": 6694,
+  "summary": {
+    "total_brands": 34,
+    "total_categories": 9,
+    "evaluated_responses": 945,
+    "total_cited_urls": 6694,
+    "total_brand_supporting_urls": 874,
+    "total_competitor_supporting_urls": 3952,
+    "aggregate_rival_pressure_pct": 59,
+    "aggregate_brand_support_pct": 13.1
+  },
   "categories": [
     {
       "slug": "geo-tools",
       "name": "GEO Tools",
-      "shortDesc": "AI search visibility platforms, citation auditing software, and AEO suites.",
-      "buyerQuery": "What are the best GEO tools for AI search visibility?",
       "count": 5
     },
     {
       "slug": "ai-models",
       "name": "AI Models",
-      "shortDesc": "Foundation models, chat assistants, and developer LLM providers.",
-      "buyerQuery": "What are the best AI models in 2027?",
       "count": 4
     },
     {
       "slug": "crm",
       "name": "CRM & Support",
-      "shortDesc": "Customer relationship management, sales pipelines, and AI support suites.",
-      "buyerQuery": "Which CRM and customer support platforms are most visible in AI search?",
       "count": 5
     },
     {
       "slug": "seo-tools",
       "name": "SEO Tools",
-      "shortDesc": "Search intelligence, backlink analysis, and organic visibility suites.",
-      "buyerQuery": "What are the best SEO tools?",
       "count": 4
     },
     {
       "slug": "developer-tools",
       "name": "Developer Tools",
-      "shortDesc": "Cloud databases, deployment platforms, analytics, and engineering infrastructure.",
-      "buyerQuery": "Which developer tools do AI assistants recommend most?",
       "count": 4
     },
     {
       "slug": "project-management",
       "name": "Project Management",
-      "shortDesc": "Issue trackers, sprint planning, and cross-functional workspace software.",
-      "buyerQuery": "What are the best project management tools in AI search?",
       "count": 4
     },
     {
       "slug": "marketing-tools",
       "name": "Marketing Tools",
-      "shortDesc": "Marketing automation, email suites, attribution, and B2B growth platforms.",
-      "buyerQuery": "Which marketing automation tools are recommended by AI search?",
       "count": 4
     },
     {
       "slug": "ecommerce-payments",
       "name": "Commerce & Payments",
-      "shortDesc": "Hosted ecommerce storefronts, payment gateway APIs, and subscription billing.",
-      "buyerQuery": "Which ecommerce and payment platforms do AI assistants recommend most?",
       "count": 2
     },
     {
       "slug": "design-tools",
       "name": "Design & Collaboration",
-      "shortDesc": "Collaborative UI/UX design tools, interactive web publishing, and design systems.",
-      "buyerQuery": "What are the best UI/UX design and interactive web publishing tools in AI search?",
       "count": 2
     }
   ],
@@ -74,20 +64,28 @@
       "category_slug": "developer-tools",
       "brand_name": "Supabase",
       "brand_domain": "supabase.com",
-      "brand_url": "https://supabase.com",
       "tested_segment": "Open-Source Postgres & Firebase Alternatives",
       "tested_at": "2026-12-21",
-      "platforms": [
-        "ChatGPT",
-        "Perplexity"
-      ],
+      "judged_responses": 30,
+      "mentions": 24,
+      "top1_picks": 9,
+      "mention_pct": 80,
+      "top1_pct": 30,
       "chatgpt_mention_rate": "12/15 (80.0%)",
       "chatgpt_top_pick_rate": "5/15 (33.3%)",
       "perplexity_mention_rate": "12/15 (80.0%)",
       "perplexity_top_pick_rate": "4/15 (26.7%)",
+      "chatgpt_mention_pct": 80,
+      "perplexity_mention_pct": 80,
+      "mention_delta_pp": 0,
+      "chatgpt_top1_pct": 33.3,
+      "perplexity_top1_pct": 26.7,
+      "top1_delta_pp": 6.7,
       "total_cited_urls": 204,
       "brand_supporting_urls": 50,
       "competitor_supporting_urls": 106,
+      "rival_pressure_pct": 52,
+      "brand_support_pct": 24.5,
       "top_peers": [
         "Nhost",
         "Appwrite",
@@ -110,6 +108,16 @@
           "domain": "clickhouse.com",
           "role": "competitor",
           "citations": 8
+        },
+        {
+          "domain": "railway.com",
+          "role": "neutral",
+          "citations": 7
+        },
+        {
+          "domain": "hackernoon.com",
+          "role": "competitor",
+          "citations": 4
         }
       ],
       "report_url": "https://niubigeo.ai/research/developer-tools/supabase-ai-visibility",
@@ -120,22 +128,28 @@
       "category_slug": "developer-tools",
       "brand_name": "PostHog",
       "brand_domain": "posthog.com",
-      "brand_url": "https://posthog.com",
       "tested_segment": "Product Analytics & Experimentation",
       "tested_at": "2026-12-21",
-      "platforms": [
-        "ChatGPT",
-        "Perplexity",
-        "Gemini",
-        "DeepSeek"
-      ],
+      "judged_responses": 30,
+      "mentions": 14,
+      "top1_picks": 4,
+      "mention_pct": 46.7,
+      "top1_pct": 13.3,
       "chatgpt_mention_rate": "7/15 (46.7%)",
       "chatgpt_top_pick_rate": "1/15 (6.7%)",
       "perplexity_mention_rate": "7/15 (46.7%)",
       "perplexity_top_pick_rate": "3/15 (20.0%)",
+      "chatgpt_mention_pct": 46.7,
+      "perplexity_mention_pct": 46.7,
+      "mention_delta_pp": 0,
+      "chatgpt_top1_pct": 6.7,
+      "perplexity_top1_pct": 20,
+      "top1_delta_pp": -13.3,
       "total_cited_urls": 190,
       "brand_supporting_urls": 24,
       "competitor_supporting_urls": 86,
+      "rival_pressure_pct": 45.3,
+      "brand_support_pct": 12.6,
       "top_peers": [
         "Amplitude",
         "Mixpanel",
@@ -158,6 +172,16 @@
           "domain": "spotsaas.com",
           "role": "competitor",
           "citations": 4
+        },
+        {
+          "domain": "aws.amazon.com",
+          "role": "competitor",
+          "citations": 4
+        },
+        {
+          "domain": "g2.com",
+          "role": "competitor",
+          "citations": 3
         }
       ],
       "report_url": "https://niubigeo.ai/research/developer-tools/posthog-ai-visibility",
@@ -168,22 +192,28 @@
       "category_slug": "project-management",
       "brand_name": "Linear",
       "brand_domain": "linear.app",
-      "brand_url": "https://linear.app",
       "tested_segment": "Engineering Issue Tracking & Sprints",
       "tested_at": "2026-12-21",
-      "platforms": [
-        "ChatGPT",
-        "Perplexity",
-        "Gemini",
-        "DeepSeek"
-      ],
+      "judged_responses": 6,
+      "mentions": 4,
+      "top1_picks": 2,
+      "mention_pct": 66.7,
+      "top1_pct": 33.3,
       "chatgpt_mention_rate": "2/3 (66.7%)",
       "chatgpt_top_pick_rate": "1/3 (33.3%)",
       "perplexity_mention_rate": "2/3 (66.7%)",
       "perplexity_top_pick_rate": "1/3 (33.3%)",
+      "chatgpt_mention_pct": 66.7,
+      "perplexity_mention_pct": 66.7,
+      "mention_delta_pp": 0,
+      "chatgpt_top1_pct": 33.3,
+      "perplexity_top1_pct": 33.3,
+      "top1_delta_pp": 0,
       "total_cited_urls": 55,
       "brand_supporting_urls": 1,
       "competitor_supporting_urls": 29,
+      "rival_pressure_pct": 52.7,
+      "brand_support_pct": 1.8,
       "top_peers": [
         "Atlassian Jira",
         "ClickUp",
@@ -206,6 +236,16 @@
           "domain": "goodday.work",
           "role": "competitor",
           "citations": 3
+        },
+        {
+          "domain": "jetbrains.com",
+          "role": "competitor",
+          "citations": 3
+        },
+        {
+          "domain": "techrepublic.com",
+          "role": "competitor",
+          "citations": 2
         }
       ],
       "report_url": "https://niubigeo.ai/research/project-management/linear-ai-visibility",
@@ -216,20 +256,28 @@
       "category_slug": "ai-models",
       "brand_name": "OpenAI ChatGPT",
       "brand_domain": "openai.com",
-      "brand_url": "https://openai.com/chatgpt/overview/",
       "tested_segment": "General LLMs & Developer APIs",
       "tested_at": "2026-12-22",
-      "platforms": [
-        "ChatGPT",
-        "Perplexity"
-      ],
+      "judged_responses": 29,
+      "mentions": 21,
+      "top1_picks": 10,
+      "mention_pct": 72.4,
+      "top1_pct": 34.5,
       "chatgpt_mention_rate": "14/14 (100.0%)",
       "chatgpt_top_pick_rate": "5/14 (35.7%)",
       "perplexity_mention_rate": "7/15 (46.7%)",
       "perplexity_top_pick_rate": "5/15 (33.3%)",
+      "chatgpt_mention_pct": 100,
+      "perplexity_mention_pct": 46.7,
+      "mention_delta_pp": 53.3,
+      "chatgpt_top1_pct": 35.7,
+      "perplexity_top1_pct": 33.3,
+      "top1_delta_pp": 2.4,
       "total_cited_urls": 229,
       "brand_supporting_urls": 4,
       "competitor_supporting_urls": 126,
+      "rival_pressure_pct": 55,
+      "brand_support_pct": 1.7,
       "top_peers": [
         "Anthropic Claude API",
         "Google Gemini",
@@ -251,6 +299,16 @@
           "domain": "aws.amazon.com",
           "role": "competitor",
           "citations": 5
+        },
+        {
+          "domain": "ai-sdk.dev",
+          "role": "competitor",
+          "citations": 4
+        },
+        {
+          "domain": "artificialanalysis.ai",
+          "role": "competitor",
+          "citations": 4
         }
       ],
       "report_url": "https://niubigeo.ai/research/ai-models/openai-chatgpt-ai-visibility",
@@ -261,20 +319,28 @@
       "category_slug": "ai-models",
       "brand_name": "Claude",
       "brand_domain": "anthropic.com",
-      "brand_url": "https://www.anthropic.com/claude",
       "tested_segment": "Enterprise AI Safety & Coding APIs",
       "tested_at": "2026-12-22",
-      "platforms": [
-        "ChatGPT",
-        "Perplexity"
-      ],
+      "judged_responses": 30,
+      "mentions": 16,
+      "top1_picks": 2,
+      "mention_pct": 53.3,
+      "top1_pct": 6.7,
       "chatgpt_mention_rate": "9/15 (60.0%)",
       "chatgpt_top_pick_rate": "1/15 (6.7%)",
       "perplexity_mention_rate": "7/15 (46.7%)",
       "perplexity_top_pick_rate": "1/15 (6.7%)",
+      "chatgpt_mention_pct": 60,
+      "perplexity_mention_pct": 46.7,
+      "mention_delta_pp": 13.3,
+      "chatgpt_top1_pct": 6.7,
+      "perplexity_top1_pct": 6.7,
+      "top1_delta_pp": 0,
       "total_cited_urls": 218,
       "brand_supporting_urls": 3,
       "competitor_supporting_urls": 136,
+      "rival_pressure_pct": 62.4,
+      "brand_support_pct": 1.4,
       "top_peers": [
         "Amazon Bedrock",
         "Azure OpenAI",
@@ -297,6 +363,16 @@
           "domain": "aws.amazon.com",
           "role": "competitor",
           "citations": 7
+        },
+        {
+          "domain": "sourceforge.net",
+          "role": "competitor",
+          "citations": 6
+        },
+        {
+          "domain": "dev.to",
+          "role": "competitor",
+          "citations": 5
         }
       ],
       "report_url": "https://niubigeo.ai/research/ai-models/claude-ai-visibility",
@@ -307,20 +383,28 @@
       "category_slug": "ai-models",
       "brand_name": "Google Gemini",
       "brand_domain": "gemini.google.com",
-      "brand_url": "https://gemini.google.com",
       "tested_segment": "Multimodal & Workspace AI Assistants",
       "tested_at": "2026-12-22",
-      "platforms": [
-        "ChatGPT",
-        "Perplexity"
-      ],
+      "judged_responses": 30,
+      "mentions": 19,
+      "top1_picks": 4,
+      "mention_pct": 63.3,
+      "top1_pct": 13.3,
       "chatgpt_mention_rate": "10/15 (66.7%)",
       "chatgpt_top_pick_rate": "2/15 (13.3%)",
       "perplexity_mention_rate": "9/15 (60.0%)",
       "perplexity_top_pick_rate": "2/15 (13.3%)",
+      "chatgpt_mention_pct": 66.7,
+      "perplexity_mention_pct": 60,
+      "mention_delta_pp": 6.7,
+      "chatgpt_top1_pct": 13.3,
+      "perplexity_top1_pct": 13.3,
+      "top1_delta_pp": 0,
       "total_cited_urls": 238,
       "brand_supporting_urls": 24,
       "competitor_supporting_urls": 98,
+      "rival_pressure_pct": 41.2,
+      "brand_support_pct": 10.1,
       "top_peers": [
         "Microsoft Copilot",
         "OpenAI / ChatGPT",
@@ -342,6 +426,16 @@
           "domain": "ibm.com",
           "role": "brand",
           "citations": 6
+        },
+        {
+          "domain": "asana.com",
+          "role": "competitor",
+          "citations": 4
+        },
+        {
+          "domain": "aws.amazon.com",
+          "role": "neutral",
+          "citations": 4
         }
       ],
       "report_url": "https://niubigeo.ai/research/ai-models/google-gemini-ai-visibility",
@@ -352,20 +446,28 @@
       "category_slug": "ai-models",
       "brand_name": "DeepSeek",
       "brand_domain": "deepseek.com",
-      "brand_url": "https://www.deepseek.com",
       "tested_segment": "Open-Weights & Reasoning LLMs",
       "tested_at": "2026-12-22",
-      "platforms": [
-        "ChatGPT",
-        "Perplexity"
-      ],
+      "judged_responses": 30,
+      "mentions": 9,
+      "top1_picks": 1,
+      "mention_pct": 30,
+      "top1_pct": 3.3,
       "chatgpt_mention_rate": "4/15 (26.7%)",
       "chatgpt_top_pick_rate": "1/15 (6.7%)",
       "perplexity_mention_rate": "5/15 (33.3%)",
       "perplexity_top_pick_rate": "0/15 (0.0%)",
+      "chatgpt_mention_pct": 26.7,
+      "perplexity_mention_pct": 33.3,
+      "mention_delta_pp": -6.7,
+      "chatgpt_top1_pct": 6.7,
+      "perplexity_top1_pct": 0,
+      "top1_delta_pp": 6.7,
       "total_cited_urls": 219,
       "brand_supporting_urls": 27,
       "competitor_supporting_urls": 89,
+      "rival_pressure_pct": 40.6,
+      "brand_support_pct": 12.3,
       "top_peers": [
         "ChatGPT",
         "Claude",
@@ -388,6 +490,16 @@
           "domain": "alibabacloud.com",
           "role": "competitor",
           "citations": 7
+        },
+        {
+          "domain": "cloud.tencent.com",
+          "role": "brand",
+          "citations": 7
+        },
+        {
+          "domain": "cloud.baidu.com",
+          "role": "brand",
+          "citations": 7
         }
       ],
       "report_url": "https://niubigeo.ai/research/ai-models/deepseek-ai-visibility",
@@ -398,20 +510,28 @@
       "category_slug": "crm",
       "brand_name": "HubSpot",
       "brand_domain": "hubspot.com",
-      "brand_url": "https://www.hubspot.com",
       "tested_segment": "Startup & Growth B2B CRM",
       "tested_at": "2026-12-22",
-      "platforms": [
-        "ChatGPT",
-        "Perplexity"
-      ],
+      "judged_responses": 29,
+      "mentions": 19,
+      "top1_picks": 9,
+      "mention_pct": 65.5,
+      "top1_pct": 31,
       "chatgpt_mention_rate": "10/14 (71.4%)",
       "chatgpt_top_pick_rate": "5/14 (35.7%)",
       "perplexity_mention_rate": "9/15 (60.0%)",
       "perplexity_top_pick_rate": "4/15 (26.7%)",
+      "chatgpt_mention_pct": 71.4,
+      "perplexity_mention_pct": 60,
+      "mention_delta_pp": 11.4,
+      "chatgpt_top1_pct": 35.7,
+      "perplexity_top1_pct": 26.7,
+      "top1_delta_pp": 9,
       "total_cited_urls": 187,
       "brand_supporting_urls": 39,
       "competitor_supporting_urls": 75,
+      "rival_pressure_pct": 40.1,
+      "brand_support_pct": 20.9,
       "top_peers": [
         "Zoho CRM",
         "Salesforce",
@@ -434,6 +554,16 @@
           "domain": "fitsmallbusiness.com",
           "role": "competitor",
           "citations": 5
+        },
+        {
+          "domain": "larksuite.com",
+          "role": "competitor",
+          "citations": 4
+        },
+        {
+          "domain": "zapier.com",
+          "role": "competitor",
+          "citations": 4
         }
       ],
       "report_url": "https://niubigeo.ai/research/crm/hubspot-ai-visibility",
@@ -444,20 +574,28 @@
       "category_slug": "crm",
       "brand_name": "Salesforce",
       "brand_domain": "salesforce.com",
-      "brand_url": "https://www.salesforce.com",
       "tested_segment": "Enterprise Cloud CRM (100+ Seats)",
       "tested_at": "2026-12-22",
-      "platforms": [
-        "ChatGPT",
-        "Perplexity"
-      ],
+      "judged_responses": 28,
+      "mentions": 21,
+      "top1_picks": 9,
+      "mention_pct": 75,
+      "top1_pct": 32.1,
       "chatgpt_mention_rate": "13/14 (92.9%)",
       "chatgpt_top_pick_rate": "6/14 (42.9%)",
       "perplexity_mention_rate": "8/14 (57.1%)",
       "perplexity_top_pick_rate": "3/14 (21.4%)",
+      "chatgpt_mention_pct": 92.9,
+      "perplexity_mention_pct": 57.1,
+      "mention_delta_pp": 35.7,
+      "chatgpt_top1_pct": 42.9,
+      "perplexity_top1_pct": 21.4,
+      "top1_delta_pp": 21.4,
       "total_cited_urls": 170,
       "brand_supporting_urls": 34,
       "competitor_supporting_urls": 101,
+      "rival_pressure_pct": 59.4,
+      "brand_support_pct": 20,
       "top_peers": [
         "Microsoft Dynamics 365",
         "HubSpot",
@@ -479,6 +617,16 @@
           "domain": "larksuite.com",
           "role": "competitor",
           "citations": 6
+        },
+        {
+          "domain": "linkedin.com",
+          "role": "brand",
+          "citations": 4
+        },
+        {
+          "domain": "forrester.com",
+          "role": "neutral",
+          "citations": 4
         }
       ],
       "report_url": "https://niubigeo.ai/research/crm/salesforce-ai-visibility",
@@ -489,20 +637,28 @@
       "category_slug": "crm",
       "brand_name": "Pipedrive",
       "brand_domain": "pipedrive.com",
-      "brand_url": "https://www.pipedrive.com",
       "tested_segment": "SMB Sales Pipeline CRM",
       "tested_at": "2026-12-22",
-      "platforms": [
-        "ChatGPT",
-        "Perplexity"
-      ],
+      "judged_responses": 29,
+      "mentions": 16,
+      "top1_picks": 3,
+      "mention_pct": 55.2,
+      "top1_pct": 10.3,
       "chatgpt_mention_rate": "7/15 (46.7%)",
       "chatgpt_top_pick_rate": "2/15 (13.3%)",
       "perplexity_mention_rate": "9/14 (64.3%)",
       "perplexity_top_pick_rate": "1/14 (7.1%)",
+      "chatgpt_mention_pct": 46.7,
+      "perplexity_mention_pct": 64.3,
+      "mention_delta_pp": -17.6,
+      "chatgpt_top1_pct": 13.3,
+      "perplexity_top1_pct": 7.1,
+      "top1_delta_pp": 6.2,
       "total_cited_urls": 168,
       "brand_supporting_urls": 22,
       "competitor_supporting_urls": 109,
+      "rival_pressure_pct": 64.9,
+      "brand_support_pct": 13.1,
       "top_peers": [
         "HubSpot",
         "Zoho CRM",
@@ -525,6 +681,16 @@
           "domain": "zdnet.com",
           "role": "competitor",
           "citations": 11
+        },
+        {
+          "domain": "pcmag.com",
+          "role": "competitor",
+          "citations": 9
+        },
+        {
+          "domain": "capterra.com",
+          "role": "competitor",
+          "citations": 8
         }
       ],
       "report_url": "https://niubigeo.ai/research/crm/pipedrive-ai-visibility",
@@ -535,20 +701,28 @@
       "category_slug": "crm",
       "brand_name": "Zoho CRM",
       "brand_domain": "zoho.com",
-      "brand_url": "https://www.zoho.com/crm/",
       "tested_segment": "Mid-Market Cloud CRM Suite",
       "tested_at": "2026-12-22",
-      "platforms": [
-        "ChatGPT",
-        "Perplexity"
-      ],
+      "judged_responses": 30,
+      "mentions": 16,
+      "top1_picks": 4,
+      "mention_pct": 53.3,
+      "top1_pct": 13.3,
       "chatgpt_mention_rate": "7/15 (46.7%)",
       "chatgpt_top_pick_rate": "3/15 (20.0%)",
       "perplexity_mention_rate": "9/15 (60.0%)",
       "perplexity_top_pick_rate": "1/15 (6.7%)",
+      "chatgpt_mention_pct": 46.7,
+      "perplexity_mention_pct": 60,
+      "mention_delta_pp": -13.3,
+      "chatgpt_top1_pct": 20,
+      "perplexity_top1_pct": 6.7,
+      "top1_delta_pp": 13.3,
       "total_cited_urls": 184,
       "brand_supporting_urls": 27,
       "competitor_supporting_urls": 92,
+      "rival_pressure_pct": 50,
+      "brand_support_pct": 14.7,
       "top_peers": [
         "Salesforce Sales Cloud",
         "Microsoft Dynamics 365",
@@ -570,6 +744,16 @@
           "domain": "linkedin.com",
           "role": "competitor",
           "citations": 3
+        },
+        {
+          "domain": "solutionsreview.com",
+          "role": "competitor",
+          "citations": 3
+        },
+        {
+          "domain": "clickup.com",
+          "role": "competitor",
+          "citations": 3
         }
       ],
       "report_url": "https://niubigeo.ai/research/crm/zoho-crm-ai-visibility",
@@ -580,20 +764,28 @@
       "category_slug": "seo-tools",
       "brand_name": "Ahrefs",
       "brand_domain": "ahrefs.com",
-      "brand_url": "https://ahrefs.com",
       "tested_segment": "Backlink & All-in-One SEO Tools",
       "tested_at": "2026-12-22",
-      "platforms": [
-        "ChatGPT",
-        "Perplexity"
-      ],
+      "judged_responses": 26,
+      "mentions": 23,
+      "top1_picks": 2,
+      "mention_pct": 88.5,
+      "top1_pct": 7.7,
       "chatgpt_mention_rate": "11/11 (100.0%)",
       "chatgpt_top_pick_rate": "1/11 (9.1%)",
       "perplexity_mention_rate": "12/15 (80.0%)",
       "perplexity_top_pick_rate": "1/15 (6.7%)",
+      "chatgpt_mention_pct": 100,
+      "perplexity_mention_pct": 80,
+      "mention_delta_pp": 20,
+      "chatgpt_top1_pct": 9.1,
+      "perplexity_top1_pct": 6.7,
+      "top1_delta_pp": 2.4,
       "total_cited_urls": 222,
       "brand_supporting_urls": 21,
       "competitor_supporting_urls": 140,
+      "rival_pressure_pct": 63.1,
+      "brand_support_pct": 9.5,
       "top_peers": [
         "Semrush",
         "Surfer SEO",
@@ -616,6 +808,16 @@
           "domain": "f6s.com",
           "role": "neutral",
           "citations": 4
+        },
+        {
+          "domain": "mojolin.com",
+          "role": "competitor",
+          "citations": 4
+        },
+        {
+          "domain": "guideflow.com",
+          "role": "competitor",
+          "citations": 4
         }
       ],
       "report_url": "https://niubigeo.ai/research/seo-tools/ahrefs-ai-visibility",
@@ -626,20 +828,28 @@
       "category_slug": "seo-tools",
       "brand_name": "Semrush",
       "brand_domain": "semrush.com",
-      "brand_url": "https://www.semrush.com",
       "tested_segment": "Enterprise Full-Stack SEO Suites",
       "tested_at": "2026-12-22",
-      "platforms": [
-        "ChatGPT",
-        "Perplexity"
-      ],
+      "judged_responses": 28,
+      "mentions": 19,
+      "top1_picks": 6,
+      "mention_pct": 67.9,
+      "top1_pct": 21.4,
       "chatgpt_mention_rate": "10/13 (76.9%)",
       "chatgpt_top_pick_rate": "4/13 (30.8%)",
       "perplexity_mention_rate": "9/15 (60.0%)",
       "perplexity_top_pick_rate": "2/15 (13.3%)",
+      "chatgpt_mention_pct": 76.9,
+      "perplexity_mention_pct": 60,
+      "mention_delta_pp": 16.9,
+      "chatgpt_top1_pct": 30.8,
+      "perplexity_top1_pct": 13.3,
+      "top1_delta_pp": 17.4,
       "total_cited_urls": 205,
       "brand_supporting_urls": 18,
       "competitor_supporting_urls": 69,
+      "rival_pressure_pct": 33.7,
+      "brand_support_pct": 8.8,
       "top_peers": [
         "Ahrefs",
         "SE Ranking",
@@ -662,6 +872,16 @@
           "domain": "zapier.com",
           "role": "competitor",
           "citations": 4
+        },
+        {
+          "domain": "guideflow.com",
+          "role": "competitor",
+          "citations": 3
+        },
+        {
+          "domain": "seobesttools.org",
+          "role": "brand",
+          "citations": 3
         }
       ],
       "report_url": "https://niubigeo.ai/research/seo-tools/semrush-ai-visibility",
@@ -672,20 +892,28 @@
       "category_slug": "seo-tools",
       "brand_name": "Moz",
       "brand_domain": "moz.com",
-      "brand_url": "https://moz.com",
       "tested_segment": "Mid-Budget & Beginner SEO Tools",
       "tested_at": "2026-12-22",
-      "platforms": [
-        "ChatGPT",
-        "Perplexity"
-      ],
+      "judged_responses": 26,
+      "mentions": 14,
+      "top1_picks": 4,
+      "mention_pct": 53.8,
+      "top1_pct": 15.4,
       "chatgpt_mention_rate": "6/12 (50.0%)",
       "chatgpt_top_pick_rate": "1/12 (8.3%)",
       "perplexity_mention_rate": "8/14 (57.1%)",
       "perplexity_top_pick_rate": "3/14 (21.4%)",
+      "chatgpt_mention_pct": 50,
+      "perplexity_mention_pct": 57.1,
+      "mention_delta_pp": -7.1,
+      "chatgpt_top1_pct": 8.3,
+      "perplexity_top1_pct": 21.4,
+      "top1_delta_pp": -13.1,
       "total_cited_urls": 218,
       "brand_supporting_urls": 42,
       "competitor_supporting_urls": 124,
+      "rival_pressure_pct": 56.9,
+      "brand_support_pct": 19.3,
       "top_peers": [
         "Ahrefs",
         "Semrush",
@@ -708,6 +936,16 @@
           "domain": "omr.com",
           "role": "competitor",
           "citations": 4
+        },
+        {
+          "domain": "guideflow.com",
+          "role": "competitor",
+          "citations": 4
+        },
+        {
+          "domain": "zapier.com",
+          "role": "competitor",
+          "citations": 4
         }
       ],
       "report_url": "https://niubigeo.ai/research/seo-tools/moz-ai-visibility",
@@ -718,20 +956,28 @@
       "category_slug": "seo-tools",
       "brand_name": "Surfer SEO",
       "brand_domain": "surferseo.com",
-      "brand_url": "https://surferseo.com",
       "tested_segment": "AI On-Page Content Optimization",
       "tested_at": "2026-12-22",
-      "platforms": [
-        "ChatGPT",
-        "Perplexity"
-      ],
+      "judged_responses": 29,
+      "mentions": 14,
+      "top1_picks": 7,
+      "mention_pct": 48.3,
+      "top1_pct": 24.1,
       "chatgpt_mention_rate": "8/14 (57.1%)",
       "chatgpt_top_pick_rate": "5/14 (35.7%)",
       "perplexity_mention_rate": "6/15 (40.0%)",
       "perplexity_top_pick_rate": "2/15 (13.3%)",
+      "chatgpt_mention_pct": 57.1,
+      "perplexity_mention_pct": 40,
+      "mention_delta_pp": 17.1,
+      "chatgpt_top1_pct": 35.7,
+      "perplexity_top1_pct": 13.3,
+      "top1_delta_pp": 22.4,
       "total_cited_urls": 201,
       "brand_supporting_urls": 29,
       "competitor_supporting_urls": 133,
+      "rival_pressure_pct": 66.2,
+      "brand_support_pct": 14.4,
       "top_peers": [
         "Frase",
         "Clearscope",
@@ -754,6 +1000,16 @@
           "domain": "guideflow.com",
           "role": "competitor",
           "citations": 5
+        },
+        {
+          "domain": "g2.com",
+          "role": "competitor",
+          "citations": 4
+        },
+        {
+          "domain": "capterra.com",
+          "role": "neutral",
+          "citations": 4
         }
       ],
       "report_url": "https://niubigeo.ai/research/seo-tools/surfer-seo-ai-visibility",
@@ -764,20 +1020,28 @@
       "category_slug": "developer-tools",
       "brand_name": "Vercel",
       "brand_domain": "vercel.com",
-      "brand_url": "https://vercel.com",
       "tested_segment": "Frontend Cloud & Next.js Hosting",
       "tested_at": "2026-12-22",
-      "platforms": [
-        "ChatGPT",
-        "Perplexity"
-      ],
+      "judged_responses": 28,
+      "mentions": 11,
+      "top1_picks": 4,
+      "mention_pct": 39.3,
+      "top1_pct": 14.3,
       "chatgpt_mention_rate": "6/13 (46.2%)",
       "chatgpt_top_pick_rate": "2/13 (15.4%)",
       "perplexity_mention_rate": "5/15 (33.3%)",
       "perplexity_top_pick_rate": "2/15 (13.3%)",
+      "chatgpt_mention_pct": 46.2,
+      "perplexity_mention_pct": 33.3,
+      "mention_delta_pp": 12.8,
+      "chatgpt_top1_pct": 15.4,
+      "perplexity_top1_pct": 13.3,
+      "top1_delta_pp": 2.1,
       "total_cited_urls": 184,
       "brand_supporting_urls": 19,
       "competitor_supporting_urls": 37,
+      "rival_pressure_pct": 20.1,
+      "brand_support_pct": 10.3,
       "top_peers": [
         "Render",
         "Fly.io",
@@ -800,6 +1064,16 @@
           "domain": "qovery.com",
           "role": "brand",
           "citations": 10
+        },
+        {
+          "domain": "docs.aws.amazon.com",
+          "role": "neutral",
+          "citations": 7
+        },
+        {
+          "domain": "fastly.com",
+          "role": "neutral",
+          "citations": 6
         }
       ],
       "report_url": "https://niubigeo.ai/research/developer-tools/vercel-ai-visibility",
@@ -810,20 +1084,28 @@
       "category_slug": "developer-tools",
       "brand_name": "Cursor",
       "brand_domain": "cursor.com",
-      "brand_url": "https://www.cursor.com",
       "tested_segment": "AI Code Editors & Agentic IDEs",
       "tested_at": "2026-12-22",
-      "platforms": [
-        "ChatGPT",
-        "Perplexity"
-      ],
+      "judged_responses": 28,
+      "mentions": 14,
+      "top1_picks": 5,
+      "mention_pct": 50,
+      "top1_pct": 17.9,
       "chatgpt_mention_rate": "6/13 (46.2%)",
       "chatgpt_top_pick_rate": "2/13 (15.4%)",
       "perplexity_mention_rate": "8/15 (53.3%)",
       "perplexity_top_pick_rate": "3/15 (20.0%)",
+      "chatgpt_mention_pct": 46.2,
+      "perplexity_mention_pct": 53.3,
+      "mention_delta_pp": -7.2,
+      "chatgpt_top1_pct": 15.4,
+      "perplexity_top1_pct": 20,
+      "top1_delta_pp": -4.6,
       "total_cited_urls": 246,
       "brand_supporting_urls": 46,
       "competitor_supporting_urls": 147,
+      "rival_pressure_pct": 59.8,
+      "brand_support_pct": 18.7,
       "top_peers": [
         "Replit",
         "Claude Code",
@@ -846,6 +1128,16 @@
           "domain": "monday.com",
           "role": "competitor",
           "citations": 9
+        },
+        {
+          "domain": "tembo.io",
+          "role": "competitor",
+          "citations": 7
+        },
+        {
+          "domain": "ibm.com",
+          "role": "competitor",
+          "citations": 6
         }
       ],
       "report_url": "https://niubigeo.ai/research/developer-tools/cursor-ai-visibility",
@@ -856,20 +1148,28 @@
       "category_slug": "project-management",
       "brand_name": "Notion",
       "brand_domain": "notion.so",
-      "brand_url": "https://www.notion.so",
       "tested_segment": "Connected Docs & AI Workspaces",
       "tested_at": "2026-12-22",
-      "platforms": [
-        "ChatGPT",
-        "Perplexity"
-      ],
+      "judged_responses": 26,
+      "mentions": 15,
+      "top1_picks": 1,
+      "mention_pct": 57.7,
+      "top1_pct": 3.8,
       "chatgpt_mention_rate": "8/12 (66.7%)",
       "chatgpt_top_pick_rate": "0/12 (0.0%)",
       "perplexity_mention_rate": "7/14 (50.0%)",
       "perplexity_top_pick_rate": "1/14 (7.1%)",
+      "chatgpt_mention_pct": 66.7,
+      "perplexity_mention_pct": 50,
+      "mention_delta_pp": 16.7,
+      "chatgpt_top1_pct": 0,
+      "perplexity_top1_pct": 7.1,
+      "top1_delta_pp": -7.1,
       "total_cited_urls": 184,
       "brand_supporting_urls": 2,
       "competitor_supporting_urls": 113,
+      "rival_pressure_pct": 61.4,
+      "brand_support_pct": 1.1,
       "top_peers": [
         "ClickUp",
         "Google Workspace",
@@ -892,6 +1192,16 @@
           "domain": "getapp.com",
           "role": "competitor",
           "citations": 6
+        },
+        {
+          "domain": "thedigitalprojectmanager.com",
+          "role": "competitor",
+          "citations": 5
+        },
+        {
+          "domain": "github.com",
+          "role": "competitor",
+          "citations": 4
         }
       ],
       "report_url": "https://niubigeo.ai/research/project-management/notion-ai-visibility",
@@ -902,20 +1212,28 @@
       "category_slug": "project-management",
       "brand_name": "ClickUp",
       "brand_domain": "clickup.com",
-      "brand_url": "https://clickup.com",
       "tested_segment": "All-in-One Project Management Suites",
       "tested_at": "2026-12-22",
-      "platforms": [
-        "ChatGPT",
-        "Perplexity"
-      ],
+      "judged_responses": 28,
+      "mentions": 20,
+      "top1_picks": 9,
+      "mention_pct": 71.4,
+      "top1_pct": 32.1,
       "chatgpt_mention_rate": "9/14 (64.3%)",
       "chatgpt_top_pick_rate": "3/14 (21.4%)",
       "perplexity_mention_rate": "11/14 (78.6%)",
       "perplexity_top_pick_rate": "6/14 (42.9%)",
+      "chatgpt_mention_pct": 64.3,
+      "perplexity_mention_pct": 78.6,
+      "mention_delta_pp": -14.3,
+      "chatgpt_top1_pct": 21.4,
+      "perplexity_top1_pct": 42.9,
+      "top1_delta_pp": -21.4,
       "total_cited_urls": 140,
       "brand_supporting_urls": 62,
       "competitor_supporting_urls": 46,
+      "rival_pressure_pct": 32.9,
+      "brand_support_pct": 44.3,
       "top_peers": [
         "Jira",
         "Google Workspace",
@@ -938,6 +1256,16 @@
           "domain": "larksuite.com",
           "role": "brand",
           "citations": 5
+        },
+        {
+          "domain": "tech.co",
+          "role": "brand",
+          "citations": 5
+        },
+        {
+          "domain": "goodday.work",
+          "role": "brand",
+          "citations": 5
         }
       ],
       "report_url": "https://niubigeo.ai/research/project-management/clickup-ai-visibility",
@@ -948,20 +1276,28 @@
       "category_slug": "project-management",
       "brand_name": "Asana",
       "brand_domain": "asana.com",
-      "brand_url": "https://asana.com",
       "tested_segment": "Enterprise Cross-Team Work Management",
       "tested_at": "2026-12-22",
-      "platforms": [
-        "ChatGPT",
-        "Perplexity"
-      ],
+      "judged_responses": 29,
+      "mentions": 21,
+      "top1_picks": 8,
+      "mention_pct": 72.4,
+      "top1_pct": 27.6,
       "chatgpt_mention_rate": "12/15 (80.0%)",
       "chatgpt_top_pick_rate": "6/15 (40.0%)",
       "perplexity_mention_rate": "9/14 (64.3%)",
       "perplexity_top_pick_rate": "2/14 (14.3%)",
+      "chatgpt_mention_pct": 80,
+      "perplexity_mention_pct": 64.3,
+      "mention_delta_pp": 15.7,
+      "chatgpt_top1_pct": 40,
+      "perplexity_top1_pct": 14.3,
+      "top1_delta_pp": 25.7,
       "total_cited_urls": 186,
       "brand_supporting_urls": 2,
       "competitor_supporting_urls": 110,
+      "rival_pressure_pct": 59.1,
+      "brand_support_pct": 1.1,
       "top_peers": [
         "monday.com",
         "ClickUp",
@@ -984,6 +1320,16 @@
           "domain": "larksuite.com",
           "role": "competitor",
           "citations": 8
+        },
+        {
+          "domain": "thedigitalprojectmanager.com",
+          "role": "competitor",
+          "citations": 8
+        },
+        {
+          "domain": "techrepublic.com",
+          "role": "competitor",
+          "citations": 6
         }
       ],
       "report_url": "https://niubigeo.ai/research/project-management/asana-ai-visibility",
@@ -994,20 +1340,28 @@
       "category_slug": "marketing-tools",
       "brand_name": "Klaviyo",
       "brand_domain": "klaviyo.com",
-      "brand_url": "https://www.klaviyo.com",
       "tested_segment": "Ecommerce Email & SMS Automation",
       "tested_at": "2026-12-22",
-      "platforms": [
-        "ChatGPT",
-        "Perplexity"
-      ],
+      "judged_responses": 30,
+      "mentions": 25,
+      "top1_picks": 15,
+      "mention_pct": 83.3,
+      "top1_pct": 50,
       "chatgpt_mention_rate": "13/15 (86.7%)",
       "chatgpt_top_pick_rate": "6/15 (40.0%)",
       "perplexity_mention_rate": "12/15 (80.0%)",
       "perplexity_top_pick_rate": "9/15 (60.0%)",
+      "chatgpt_mention_pct": 86.7,
+      "perplexity_mention_pct": 80,
+      "mention_delta_pp": 6.7,
+      "chatgpt_top1_pct": 40,
+      "perplexity_top1_pct": 60,
+      "top1_delta_pp": -20,
       "total_cited_urls": 161,
       "brand_supporting_urls": 37,
       "competitor_supporting_urls": 80,
+      "rival_pressure_pct": 49.7,
+      "brand_support_pct": 23,
       "top_peers": [
         "Omnisend",
         "Attentive",
@@ -1030,6 +1384,16 @@
           "domain": "plivo.com",
           "role": "competitor",
           "citations": 5
+        },
+        {
+          "domain": "toolnimba.com",
+          "role": "competitor",
+          "citations": 4
+        },
+        {
+          "domain": "thetechedvocate.org",
+          "role": "competitor",
+          "citations": 4
         }
       ],
       "report_url": "https://niubigeo.ai/research/marketing-tools/klaviyo-ai-visibility",
@@ -1040,20 +1404,28 @@
       "category_slug": "marketing-tools",
       "brand_name": "ActiveCampaign",
       "brand_domain": "activecampaign.com",
-      "brand_url": "https://www.activecampaign.com",
       "tested_segment": "Mid-Market Email & CRM Automation",
       "tested_at": "2026-12-22",
-      "platforms": [
-        "ChatGPT",
-        "Perplexity"
-      ],
+      "judged_responses": 29,
+      "mentions": 16,
+      "top1_picks": 3,
+      "mention_pct": 55.2,
+      "top1_pct": 10.3,
       "chatgpt_mention_rate": "8/14 (57.1%)",
       "chatgpt_top_pick_rate": "1/14 (7.1%)",
       "perplexity_mention_rate": "8/15 (53.3%)",
       "perplexity_top_pick_rate": "2/15 (13.3%)",
+      "chatgpt_mention_pct": 57.1,
+      "perplexity_mention_pct": 53.3,
+      "mention_delta_pp": 3.8,
+      "chatgpt_top1_pct": 7.1,
+      "perplexity_top1_pct": 13.3,
+      "top1_delta_pp": -6.2,
       "total_cited_urls": 212,
       "brand_supporting_urls": 27,
       "competitor_supporting_urls": 121,
+      "rival_pressure_pct": 57.1,
+      "brand_support_pct": 12.7,
       "top_peers": [
         "HubSpot Marketing Hub",
         "Klaviyo",
@@ -1076,6 +1448,16 @@
           "domain": "getvero.com",
           "role": "competitor",
           "citations": 5
+        },
+        {
+          "domain": "spotsaas.com",
+          "role": "competitor",
+          "citations": 5
+        },
+        {
+          "domain": "maestra.io",
+          "role": "competitor",
+          "citations": 4
         }
       ],
       "report_url": "https://niubigeo.ai/research/marketing-tools/activecampaign-ai-visibility",
@@ -1086,20 +1468,28 @@
       "category_slug": "marketing-tools",
       "brand_name": "Mailchimp",
       "brand_domain": "mailchimp.com",
-      "brand_url": "https://mailchimp.com",
       "tested_segment": "SMB Email & Newsletter Marketing",
       "tested_at": "2026-12-22",
-      "platforms": [
-        "ChatGPT",
-        "Perplexity"
-      ],
+      "judged_responses": 29,
+      "mentions": 12,
+      "top1_picks": 1,
+      "mention_pct": 41.4,
+      "top1_pct": 3.4,
       "chatgpt_mention_rate": "5/14 (35.7%)",
       "chatgpt_top_pick_rate": "0/14 (0.0%)",
       "perplexity_mention_rate": "7/15 (46.7%)",
       "perplexity_top_pick_rate": "1/15 (6.7%)",
+      "chatgpt_mention_pct": 35.7,
+      "perplexity_mention_pct": 46.7,
+      "mention_delta_pp": -11,
+      "chatgpt_top1_pct": 0,
+      "perplexity_top1_pct": 6.7,
+      "top1_delta_pp": -6.7,
       "total_cited_urls": 223,
       "brand_supporting_urls": 17,
       "competitor_supporting_urls": 108,
+      "rival_pressure_pct": 48.4,
+      "brand_support_pct": 7.6,
       "top_peers": [
         "Klaviyo",
         "Brevo",
@@ -1122,6 +1512,16 @@
           "domain": "infobip.com",
           "role": "competitor",
           "citations": 4
+        },
+        {
+          "domain": "learn.g2.com",
+          "role": "competitor",
+          "citations": 3
+        },
+        {
+          "domain": "raisemast.com",
+          "role": "competitor",
+          "citations": 3
         }
       ],
       "report_url": "https://niubigeo.ai/research/marketing-tools/mailchimp-ai-visibility",
@@ -1132,20 +1532,28 @@
       "category_slug": "geo-tools",
       "brand_name": "Profound",
       "brand_domain": "tryprofound.com",
-      "brand_url": "https://www.tryprofound.com",
       "tested_segment": "Enterprise GEO & AI Visibility Platforms",
       "tested_at": "2026-12-23",
-      "platforms": [
-        "ChatGPT",
-        "Perplexity"
-      ],
+      "judged_responses": 30,
+      "mentions": 25,
+      "top1_picks": 15,
+      "mention_pct": 83.3,
+      "top1_pct": 50,
       "chatgpt_mention_rate": "12/15 (80.0%)",
       "chatgpt_top_pick_rate": "7/15 (46.7%)",
       "perplexity_mention_rate": "13/15 (86.7%)",
       "perplexity_top_pick_rate": "8/15 (53.3%)",
+      "chatgpt_mention_pct": 80,
+      "perplexity_mention_pct": 86.7,
+      "mention_delta_pp": -6.7,
+      "chatgpt_top1_pct": 46.7,
+      "perplexity_top1_pct": 53.3,
+      "top1_delta_pp": -6.7,
       "total_cited_urls": 221,
       "brand_supporting_urls": 27,
       "competitor_supporting_urls": 156,
+      "rival_pressure_pct": 70.6,
+      "brand_support_pct": 12.2,
       "top_peers": [
         "Semrush",
         "Conductor",
@@ -1168,6 +1576,16 @@
           "domain": "g2.com",
           "role": "competitor",
           "citations": 4
+        },
+        {
+          "domain": "pixis.ai",
+          "role": "competitor",
+          "citations": 4
+        },
+        {
+          "domain": "localfalcon.com",
+          "role": "competitor",
+          "citations": 4
         }
       ],
       "report_url": "https://niubigeo.ai/research/geo-tools/profound-ai-visibility",
@@ -1178,20 +1596,28 @@
       "category_slug": "geo-tools",
       "brand_name": "Peec AI",
       "brand_domain": "peec.ai",
-      "brand_url": "https://peec.ai",
       "tested_segment": "Agency & Growth Team AI Visibility Trackers",
       "tested_at": "2026-12-23",
-      "platforms": [
-        "ChatGPT",
-        "Perplexity"
-      ],
+      "judged_responses": 25,
+      "mentions": 18,
+      "top1_picks": 12,
+      "mention_pct": 72,
+      "top1_pct": 48,
       "chatgpt_mention_rate": "7/12 (58.3%)",
       "chatgpt_top_pick_rate": "6/12 (50.0%)",
       "perplexity_mention_rate": "11/13 (84.6%)",
       "perplexity_top_pick_rate": "6/13 (46.2%)",
+      "chatgpt_mention_pct": 58.3,
+      "perplexity_mention_pct": 84.6,
+      "mention_delta_pp": -26.3,
+      "chatgpt_top1_pct": 50,
+      "perplexity_top1_pct": 46.2,
+      "top1_delta_pp": 3.8,
       "total_cited_urls": 186,
       "brand_supporting_urls": 1,
       "competitor_supporting_urls": 185,
+      "rival_pressure_pct": 99.5,
+      "brand_support_pct": 0.5,
       "top_peers": [
         "Otterly.AI",
         "Semrush",
@@ -1214,6 +1640,16 @@
           "domain": "geosoftwarerankings.com",
           "role": "competitor",
           "citations": 5
+        },
+        {
+          "domain": "cysoro.com",
+          "role": "competitor",
+          "citations": 4
+        },
+        {
+          "domain": "rankite.com",
+          "role": "competitor",
+          "citations": 4
         }
       ],
       "report_url": "https://niubigeo.ai/research/geo-tools/peec-ai-visibility",
@@ -1224,20 +1660,28 @@
       "category_slug": "geo-tools",
       "brand_name": "Otterly.AI",
       "brand_domain": "otterly.ai",
-      "brand_url": "https://otterly.ai",
       "tested_segment": "SMB & Budget AI Search Monitoring Tools",
       "tested_at": "2026-12-23",
-      "platforms": [
-        "ChatGPT",
-        "Perplexity"
-      ],
+      "judged_responses": 28,
+      "mentions": 18,
+      "top1_picks": 11,
+      "mention_pct": 64.3,
+      "top1_pct": 39.3,
       "chatgpt_mention_rate": "8/14 (57.1%)",
       "chatgpt_top_pick_rate": "3/14 (21.4%)",
       "perplexity_mention_rate": "10/14 (71.4%)",
       "perplexity_top_pick_rate": "8/14 (57.1%)",
+      "chatgpt_mention_pct": 57.1,
+      "perplexity_mention_pct": 71.4,
+      "mention_delta_pp": -14.3,
+      "chatgpt_top1_pct": 21.4,
+      "perplexity_top1_pct": 57.1,
+      "top1_delta_pp": -35.7,
       "total_cited_urls": 222,
       "brand_supporting_urls": 57,
       "competitor_supporting_urls": 115,
+      "rival_pressure_pct": 51.8,
+      "brand_support_pct": 25.7,
       "top_peers": [
         "Peec AI",
         "Semrush",
@@ -1260,6 +1704,16 @@
           "domain": "seomonitor.com",
           "role": "competitor",
           "citations": 5
+        },
+        {
+          "domain": "elmohq.com",
+          "role": "neutral",
+          "citations": 5
+        },
+        {
+          "domain": "geocitely.com",
+          "role": "competitor",
+          "citations": 4
         }
       ],
       "report_url": "https://niubigeo.ai/research/geo-tools/otterly-ai-visibility",
@@ -1270,20 +1724,28 @@
       "category_slug": "geo-tools",
       "brand_name": "Scrunch AI",
       "brand_domain": "scrunch.com",
-      "brand_url": "https://scrunch.com",
       "tested_segment": "AI Visibility & Site Readiness Platforms",
       "tested_at": "2026-12-23",
-      "platforms": [
-        "ChatGPT",
-        "Perplexity"
-      ],
+      "judged_responses": 27,
+      "mentions": 10,
+      "top1_picks": 2,
+      "mention_pct": 37,
+      "top1_pct": 7.4,
       "chatgpt_mention_rate": "4/15 (26.7%)",
       "chatgpt_top_pick_rate": "1/15 (6.7%)",
       "perplexity_mention_rate": "6/12 (50.0%)",
       "perplexity_top_pick_rate": "1/12 (8.3%)",
+      "chatgpt_mention_pct": 26.7,
+      "perplexity_mention_pct": 50,
+      "mention_delta_pp": -23.3,
+      "chatgpt_top1_pct": 6.7,
+      "perplexity_top1_pct": 8.3,
+      "top1_delta_pp": -1.7,
       "total_cited_urls": 162,
       "brand_supporting_urls": 14,
       "competitor_supporting_urls": 143,
+      "rival_pressure_pct": 88.3,
+      "brand_support_pct": 8.6,
       "top_peers": [
         "Profound",
         "Peec AI",
@@ -1306,6 +1768,16 @@
           "domain": "aeo-rankings.com",
           "role": "competitor",
           "citations": 4
+        },
+        {
+          "domain": "guideflow.com",
+          "role": "competitor",
+          "citations": 4
+        },
+        {
+          "domain": "zapier.com",
+          "role": "competitor",
+          "citations": 3
         }
       ],
       "report_url": "https://niubigeo.ai/research/geo-tools/scrunch-ai-visibility",
@@ -1316,20 +1788,28 @@
       "category_slug": "geo-tools",
       "brand_name": "AthenaHQ",
       "brand_domain": "athenahq.ai",
-      "brand_url": "https://www.athenahq.ai",
       "tested_segment": "Actionable On-Page GEO & Schema Platforms",
       "tested_at": "2026-12-23",
-      "platforms": [
-        "ChatGPT",
-        "Perplexity"
-      ],
+      "judged_responses": 29,
+      "mentions": 11,
+      "top1_picks": 3,
+      "mention_pct": 37.9,
+      "top1_pct": 10.3,
       "chatgpt_mention_rate": "3/15 (20.0%)",
       "chatgpt_top_pick_rate": "1/15 (6.7%)",
       "perplexity_mention_rate": "8/14 (57.1%)",
       "perplexity_top_pick_rate": "2/14 (14.3%)",
+      "chatgpt_mention_pct": 20,
+      "perplexity_mention_pct": 57.1,
+      "mention_delta_pp": -37.1,
+      "chatgpt_top1_pct": 6.7,
+      "perplexity_top1_pct": 14.3,
+      "top1_delta_pp": -7.6,
       "total_cited_urls": 219,
       "brand_supporting_urls": 2,
       "competitor_supporting_urls": 195,
+      "rival_pressure_pct": 89,
+      "brand_support_pct": 0.9,
       "top_peers": [
         "Profound",
         "AirOps",
@@ -1352,6 +1832,16 @@
           "domain": "yotpo.com",
           "role": "competitor",
           "citations": 5
+        },
+        {
+          "domain": "nogood.io",
+          "role": "competitor",
+          "citations": 4
+        },
+        {
+          "domain": "slatehq.com",
+          "role": "competitor",
+          "citations": 4
         }
       ],
       "report_url": "https://niubigeo.ai/research/geo-tools/athenahq-ai-visibility",
@@ -1362,20 +1852,28 @@
       "category_slug": "marketing-tools",
       "brand_name": "Brevo",
       "brand_domain": "brevo.com",
-      "brand_url": "https://www.brevo.com",
       "tested_segment": "SMB Email, SMS & Multichannel CRM Automation",
       "tested_at": "2026-12-23",
-      "platforms": [
-        "ChatGPT",
-        "Perplexity"
-      ],
+      "judged_responses": 30,
+      "mentions": 26,
+      "top1_picks": 10,
+      "mention_pct": 86.7,
+      "top1_pct": 33.3,
       "chatgpt_mention_rate": "12/15 (80.0%)",
       "chatgpt_top_pick_rate": "4/15 (26.7%)",
       "perplexity_mention_rate": "14/15 (93.3%)",
       "perplexity_top_pick_rate": "6/15 (40.0%)",
+      "chatgpt_mention_pct": 80,
+      "perplexity_mention_pct": 93.3,
+      "mention_delta_pp": -13.3,
+      "chatgpt_top1_pct": 26.7,
+      "perplexity_top1_pct": 40,
+      "top1_delta_pp": -13.3,
       "total_cited_urls": 226,
       "brand_supporting_urls": 23,
       "competitor_supporting_urls": 178,
+      "rival_pressure_pct": 78.8,
+      "brand_support_pct": 10.2,
       "top_peers": [
         "MailerLite",
         "ActiveCampaign",
@@ -1398,6 +1896,16 @@
           "domain": "zapier.com",
           "role": "competitor",
           "citations": 5
+        },
+        {
+          "domain": "saascritique.com",
+          "role": "competitor",
+          "citations": 5
+        },
+        {
+          "domain": "constantcontact.com",
+          "role": "competitor",
+          "citations": 4
         }
       ],
       "report_url": "https://niubigeo.ai/research/marketing-tools/brevo-ai-visibility",
@@ -1408,20 +1916,28 @@
       "category_slug": "design-tools",
       "brand_name": "Figma",
       "brand_domain": "figma.com",
-      "brand_url": "https://www.figma.com",
       "tested_segment": "Collaborative UI/UX Design & Prototyping Platforms",
       "tested_at": "2026-12-23",
-      "platforms": [
-        "ChatGPT",
-        "Perplexity"
-      ],
+      "judged_responses": 28,
+      "mentions": 28,
+      "top1_picks": 14,
+      "mention_pct": 100,
+      "top1_pct": 50,
       "chatgpt_mention_rate": "14/14 (100.0%)",
       "chatgpt_top_pick_rate": "5/14 (35.7%)",
       "perplexity_mention_rate": "14/14 (100.0%)",
       "perplexity_top_pick_rate": "9/14 (64.3%)",
+      "chatgpt_mention_pct": 100,
+      "perplexity_mention_pct": 100,
+      "mention_delta_pp": 0,
+      "chatgpt_top1_pct": 35.7,
+      "perplexity_top1_pct": 64.3,
+      "top1_delta_pp": -28.6,
       "total_cited_urls": 231,
       "brand_supporting_urls": 50,
       "competitor_supporting_urls": 159,
+      "rival_pressure_pct": 68.8,
+      "brand_support_pct": 21.6,
       "top_peers": [
         "Penpot",
         "Framer",
@@ -1444,6 +1960,16 @@
           "domain": "productexplained.com",
           "role": "competitor",
           "citations": 8
+        },
+        {
+          "domain": "bubble.io",
+          "role": "competitor",
+          "citations": 5
+        },
+        {
+          "domain": "freevector.co",
+          "role": "competitor",
+          "citations": 5
         }
       ],
       "report_url": "https://niubigeo.ai/research/design-tools/figma-ai-visibility",
@@ -1454,20 +1980,28 @@
       "category_slug": "ecommerce-payments",
       "brand_name": "Stripe",
       "brand_domain": "stripe.com",
-      "brand_url": "https://stripe.com",
       "tested_segment": "Developer-First Payments, Billing & Marketplace APIs",
       "tested_at": "2026-12-23",
-      "platforms": [
-        "ChatGPT",
-        "Perplexity"
-      ],
+      "judged_responses": 27,
+      "mentions": 26,
+      "top1_picks": 14,
+      "mention_pct": 96.3,
+      "top1_pct": 51.9,
       "chatgpt_mention_rate": "13/13 (100.0%)",
       "chatgpt_top_pick_rate": "5/13 (38.5%)",
       "perplexity_mention_rate": "13/14 (92.9%)",
       "perplexity_top_pick_rate": "9/14 (64.3%)",
+      "chatgpt_mention_pct": 100,
+      "perplexity_mention_pct": 92.9,
+      "mention_delta_pp": 7.1,
+      "chatgpt_top1_pct": 38.5,
+      "perplexity_top1_pct": 64.3,
+      "top1_delta_pp": -25.8,
       "total_cited_urls": 177,
       "brand_supporting_urls": 34,
       "competitor_supporting_urls": 121,
+      "rival_pressure_pct": 68.4,
+      "brand_support_pct": 19.2,
       "top_peers": [
         "Adyen",
         "Paddle",
@@ -1490,6 +2024,16 @@
           "domain": "github.com",
           "role": "neutral",
           "citations": 7
+        },
+        {
+          "domain": "parse.gl",
+          "role": "competitor",
+          "citations": 5
+        },
+        {
+          "domain": "creem.io",
+          "role": "competitor",
+          "citations": 4
         }
       ],
       "report_url": "https://niubigeo.ai/research/ecommerce-payments/stripe-ai-visibility",
@@ -1500,20 +2044,28 @@
       "category_slug": "ecommerce-payments",
       "brand_name": "Shopify",
       "brand_domain": "shopify.com",
-      "brand_url": "https://www.shopify.com",
       "tested_segment": "Hosted Ecommerce Storefront & Omnichannel Commerce",
       "tested_at": "2026-12-23",
-      "platforms": [
-        "ChatGPT",
-        "Perplexity"
-      ],
+      "judged_responses": 26,
+      "mentions": 26,
+      "top1_picks": 14,
+      "mention_pct": 100,
+      "top1_pct": 53.8,
       "chatgpt_mention_rate": "13/13 (100.0%)",
       "chatgpt_top_pick_rate": "5/13 (38.5%)",
       "perplexity_mention_rate": "13/13 (100.0%)",
       "perplexity_top_pick_rate": "9/13 (69.2%)",
+      "chatgpt_mention_pct": 100,
+      "perplexity_mention_pct": 100,
+      "mention_delta_pp": 0,
+      "chatgpt_top1_pct": 38.5,
+      "perplexity_top1_pct": 69.2,
+      "top1_delta_pp": -30.8,
       "total_cited_urls": 213,
       "brand_supporting_urls": 44,
       "competitor_supporting_urls": 152,
+      "rival_pressure_pct": 71.4,
+      "brand_support_pct": 20.7,
       "top_peers": [
         "BigCommerce",
         "WooCommerce",
@@ -1536,6 +2088,16 @@
           "domain": "fitsmallbusiness.com",
           "role": "competitor",
           "citations": 5
+        },
+        {
+          "domain": "technologyadvice.com",
+          "role": "competitor",
+          "citations": 4
+        },
+        {
+          "domain": "altaitools.com",
+          "role": "competitor",
+          "citations": 4
         }
       ],
       "report_url": "https://niubigeo.ai/research/ecommerce-payments/shopify-ai-visibility",
@@ -1546,20 +2108,28 @@
       "category_slug": "crm",
       "brand_name": "Intercom",
       "brand_domain": "intercom.com",
-      "brand_url": "https://www.intercom.com",
       "tested_segment": "AI-First Customer Support & In-App Messaging Platforms",
       "tested_at": "2026-12-23",
-      "platforms": [
-        "ChatGPT",
-        "Perplexity"
-      ],
+      "judged_responses": 28,
+      "mentions": 24,
+      "top1_picks": 8,
+      "mention_pct": 85.7,
+      "top1_pct": 28.6,
       "chatgpt_mention_rate": "13/14 (92.9%)",
       "chatgpt_top_pick_rate": "4/14 (28.6%)",
       "perplexity_mention_rate": "11/14 (78.6%)",
       "perplexity_top_pick_rate": "4/14 (28.6%)",
+      "chatgpt_mention_pct": 92.9,
+      "perplexity_mention_pct": 78.6,
+      "mention_delta_pp": 14.3,
+      "chatgpt_top1_pct": 28.6,
+      "perplexity_top1_pct": 28.6,
+      "top1_delta_pp": 0,
       "total_cited_urls": 187,
       "brand_supporting_urls": 23,
       "competitor_supporting_urls": 100,
+      "rival_pressure_pct": 53.5,
+      "brand_support_pct": 12.3,
       "top_peers": [
         "Zendesk",
         "Freshdesk",
@@ -1582,6 +2152,16 @@
           "domain": "f6s.com",
           "role": "brand",
           "citations": 6
+        },
+        {
+          "domain": "irisagent.com",
+          "role": "competitor",
+          "citations": 4
+        },
+        {
+          "domain": "zapier.com",
+          "role": "competitor",
+          "citations": 4
         }
       ],
       "report_url": "https://niubigeo.ai/research/crm/intercom-ai-visibility",
@@ -1592,20 +2172,28 @@
       "category_slug": "design-tools",
       "brand_name": "Framer",
       "brand_domain": "framer.com",
-      "brand_url": "https://www.framer.com",
       "tested_segment": "Interactive Web Design & No-Code Publishing",
       "tested_at": "2026-12-23",
-      "platforms": [
-        "ChatGPT",
-        "Perplexity"
-      ],
+      "judged_responses": 30,
+      "mentions": 26,
+      "top1_picks": 13,
+      "mention_pct": 86.7,
+      "top1_pct": 43.3,
       "chatgpt_mention_rate": "13/15 (86.7%)",
       "chatgpt_top_pick_rate": "8/15 (53.3%)",
       "perplexity_mention_rate": "13/15 (86.7%)",
       "perplexity_top_pick_rate": "5/15 (33.3%)",
+      "chatgpt_mention_pct": 86.7,
+      "perplexity_mention_pct": 86.7,
+      "mention_delta_pp": 0,
+      "chatgpt_top1_pct": 53.3,
+      "perplexity_top1_pct": 33.3,
+      "top1_delta_pp": 20,
       "total_cited_urls": 206,
       "brand_supporting_urls": 22,
       "competitor_supporting_urls": 173,
+      "rival_pressure_pct": 84,
+      "brand_support_pct": 10.7,
       "top_peers": [
         "Webflow",
         "Unbounce",
@@ -1628,10 +2216,1442 @@
           "domain": "moda.app",
           "role": "competitor",
           "citations": 4
+        },
+        {
+          "domain": "bootstrap.build",
+          "role": "competitor",
+          "citations": 4
+        },
+        {
+          "domain": "taskade.com",
+          "role": "competitor",
+          "citations": 4
         }
       ],
       "report_url": "https://niubigeo.ai/research/design-tools/framer-ai-visibility",
       "markdown_url": "https://niubigeo.ai/research/design-tools/framer-ai-visibility.md"
+    }
+  ],
+  "top_cited_domains": [
+    {
+      "domain": "g2.com",
+      "total_citations": 84,
+      "brands_count": 11,
+      "categories_count": 6,
+      "rival_citations": 67,
+      "brand_citations": 17,
+      "neutral_citations": 0,
+      "rival_share_pct": 79.8,
+      "sample_brands": [
+        "PostHog",
+        "HubSpot",
+        "Salesforce",
+        "Pipedrive",
+        "Zoho CRM"
+      ]
+    },
+    {
+      "domain": "zapier.com",
+      "total_citations": 55,
+      "brands_count": 10,
+      "categories_count": 4,
+      "rival_citations": 55,
+      "brand_citations": 0,
+      "neutral_citations": 0,
+      "rival_share_pct": 100,
+      "sample_brands": [
+        "HubSpot",
+        "Salesforce",
+        "Ahrefs",
+        "Semrush",
+        "Moz"
+      ]
+    },
+    {
+      "domain": "larksuite.com",
+      "total_citations": 46,
+      "brands_count": 6,
+      "categories_count": 2,
+      "rival_citations": 41,
+      "brand_citations": 5,
+      "neutral_citations": 0,
+      "rival_share_pct": 89.1,
+      "sample_brands": [
+        "HubSpot",
+        "Salesforce",
+        "Zoho CRM",
+        "Notion",
+        "ClickUp"
+      ]
+    },
+    {
+      "domain": "dev.to",
+      "total_citations": 45,
+      "brands_count": 5,
+      "categories_count": 3,
+      "rival_citations": 45,
+      "brand_citations": 0,
+      "neutral_citations": 0,
+      "rival_share_pct": 100,
+      "sample_brands": [
+        "Supabase",
+        "Claude",
+        "Peec AI",
+        "Otterly.AI",
+        "AthenaHQ"
+      ]
+    },
+    {
+      "domain": "aws.amazon.com",
+      "total_citations": 29,
+      "brands_count": 5,
+      "categories_count": 2,
+      "rival_citations": 25,
+      "brand_citations": 0,
+      "neutral_citations": 4,
+      "rival_share_pct": 86.2,
+      "sample_brands": [
+        "Supabase",
+        "PostHog",
+        "OpenAI ChatGPT",
+        "Claude",
+        "Google Gemini"
+      ]
+    },
+    {
+      "domain": "fitsmallbusiness.com",
+      "total_citations": 29,
+      "brands_count": 3,
+      "categories_count": 2,
+      "rival_citations": 29,
+      "brand_citations": 0,
+      "neutral_citations": 0,
+      "rival_share_pct": 100,
+      "sample_brands": [
+        "HubSpot",
+        "Pipedrive",
+        "Shopify"
+      ]
+    },
+    {
+      "domain": "spacelift.io",
+      "total_citations": 27,
+      "brands_count": 1,
+      "categories_count": 1,
+      "rival_citations": 27,
+      "brand_citations": 0,
+      "neutral_citations": 0,
+      "rival_share_pct": 100,
+      "sample_brands": [
+        "Vercel"
+      ]
+    },
+    {
+      "domain": "rankite.com",
+      "total_citations": 26,
+      "brands_count": 4,
+      "categories_count": 2,
+      "rival_citations": 26,
+      "brand_citations": 0,
+      "neutral_citations": 0,
+      "rival_share_pct": 100,
+      "sample_brands": [
+        "Ahrefs",
+        "Semrush",
+        "Peec AI",
+        "Otterly.AI"
+      ]
+    },
+    {
+      "domain": "capterra.com",
+      "total_citations": 25,
+      "brands_count": 4,
+      "categories_count": 3,
+      "rival_citations": 21,
+      "brand_citations": 0,
+      "neutral_citations": 4,
+      "rival_share_pct": 84,
+      "sample_brands": [
+        "HubSpot",
+        "Pipedrive",
+        "Surfer SEO",
+        "Brevo"
+      ]
+    },
+    {
+      "domain": "monday.com",
+      "total_citations": 23,
+      "brands_count": 3,
+      "categories_count": 3,
+      "rival_citations": 23,
+      "brand_citations": 0,
+      "neutral_citations": 0,
+      "rival_share_pct": 100,
+      "sample_brands": [
+        "Linear",
+        "Google Gemini",
+        "Cursor"
+      ]
+    },
+    {
+      "domain": "github.com",
+      "total_citations": 21,
+      "brands_count": 4,
+      "categories_count": 3,
+      "rival_citations": 12,
+      "brand_citations": 0,
+      "neutral_citations": 9,
+      "rival_share_pct": 57.1,
+      "sample_brands": [
+        "Linear",
+        "Notion",
+        "Scrunch AI",
+        "Stripe"
+      ]
+    },
+    {
+      "domain": "guideflow.com",
+      "total_citations": 20,
+      "brands_count": 5,
+      "categories_count": 2,
+      "rival_citations": 20,
+      "brand_citations": 0,
+      "neutral_citations": 0,
+      "rival_share_pct": 100,
+      "sample_brands": [
+        "Ahrefs",
+        "Semrush",
+        "Moz",
+        "Surfer SEO",
+        "Scrunch AI"
+      ]
+    },
+    {
+      "domain": "toolnimba.com",
+      "total_citations": 19,
+      "brands_count": 3,
+      "categories_count": 3,
+      "rival_citations": 19,
+      "brand_citations": 0,
+      "neutral_citations": 0,
+      "rival_share_pct": 100,
+      "sample_brands": [
+        "Semrush",
+        "Vercel",
+        "Klaviyo"
+      ]
+    },
+    {
+      "domain": "thedigitalprojectmanager.com",
+      "total_citations": 18,
+      "brands_count": 3,
+      "categories_count": 1,
+      "rival_citations": 13,
+      "brand_citations": 5,
+      "neutral_citations": 0,
+      "rival_share_pct": 72.2,
+      "sample_brands": [
+        "Notion",
+        "ClickUp",
+        "Asana"
+      ]
+    },
+    {
+      "domain": "f6s.com",
+      "total_citations": 17,
+      "brands_count": 3,
+      "categories_count": 2,
+      "rival_citations": 7,
+      "brand_citations": 6,
+      "neutral_citations": 4,
+      "rival_share_pct": 41.2,
+      "sample_brands": [
+        "Ahrefs",
+        "Surfer SEO",
+        "Intercom"
+      ]
+    },
+    {
+      "domain": "goodday.work",
+      "total_citations": 17,
+      "brands_count": 3,
+      "categories_count": 1,
+      "rival_citations": 12,
+      "brand_citations": 5,
+      "neutral_citations": 0,
+      "rival_share_pct": 70.6,
+      "sample_brands": [
+        "Linear",
+        "ClickUp",
+        "Asana"
+      ]
+    },
+    {
+      "domain": "getmaxim.ai",
+      "total_citations": 16,
+      "brands_count": 2,
+      "categories_count": 1,
+      "rival_citations": 16,
+      "brand_citations": 0,
+      "neutral_citations": 0,
+      "rival_share_pct": 100,
+      "sample_brands": [
+        "OpenAI ChatGPT",
+        "Claude"
+      ]
+    },
+    {
+      "domain": "usefini.com",
+      "total_citations": 14,
+      "brands_count": 1,
+      "categories_count": 1,
+      "rival_citations": 14,
+      "brand_citations": 0,
+      "neutral_citations": 0,
+      "rival_share_pct": 100,
+      "sample_brands": [
+        "Intercom"
+      ]
+    },
+    {
+      "domain": "metehan.ai",
+      "total_citations": 13,
+      "brands_count": 2,
+      "categories_count": 1,
+      "rival_citations": 13,
+      "brand_citations": 0,
+      "neutral_citations": 0,
+      "rival_share_pct": 100,
+      "sample_brands": [
+        "Profound",
+        "AthenaHQ"
+      ]
+    },
+    {
+      "domain": "blog.google",
+      "total_citations": 13,
+      "brands_count": 1,
+      "categories_count": 1,
+      "rival_citations": 0,
+      "brand_citations": 13,
+      "neutral_citations": 0,
+      "rival_share_pct": 0,
+      "sample_brands": [
+        "Google Gemini"
+      ]
+    },
+    {
+      "domain": "hostinger.com",
+      "total_citations": 12,
+      "brands_count": 2,
+      "categories_count": 1,
+      "rival_citations": 12,
+      "brand_citations": 0,
+      "neutral_citations": 0,
+      "rival_share_pct": 100,
+      "sample_brands": [
+        "Klaviyo",
+        "Brevo"
+      ]
+    },
+    {
+      "domain": "ibm.com",
+      "total_citations": 12,
+      "brands_count": 2,
+      "categories_count": 2,
+      "rival_citations": 6,
+      "brand_citations": 6,
+      "neutral_citations": 0,
+      "rival_share_pct": 50,
+      "sample_brands": [
+        "Google Gemini",
+        "Cursor"
+      ]
+    },
+    {
+      "domain": "docs.github.com",
+      "total_citations": 12,
+      "brands_count": 1,
+      "categories_count": 1,
+      "rival_citations": 12,
+      "brand_citations": 0,
+      "neutral_citations": 0,
+      "rival_share_pct": 100,
+      "sample_brands": [
+        "Cursor"
+      ]
+    },
+    {
+      "domain": "ones.com",
+      "total_citations": 12,
+      "brands_count": 1,
+      "categories_count": 1,
+      "rival_citations": 12,
+      "brand_citations": 0,
+      "neutral_citations": 0,
+      "rival_share_pct": 100,
+      "sample_brands": [
+        "Asana"
+      ]
+    },
+    {
+      "domain": "getvero.com",
+      "total_citations": 11,
+      "brands_count": 2,
+      "categories_count": 2,
+      "rival_citations": 5,
+      "brand_citations": 0,
+      "neutral_citations": 6,
+      "rival_share_pct": 45.5,
+      "sample_brands": [
+        "ActiveCampaign",
+        "Intercom"
+      ]
+    },
+    {
+      "domain": "maestra.io",
+      "total_citations": 11,
+      "brands_count": 2,
+      "categories_count": 1,
+      "rival_citations": 11,
+      "brand_citations": 0,
+      "neutral_citations": 0,
+      "rival_share_pct": 100,
+      "sample_brands": [
+        "ActiveCampaign",
+        "Mailchimp"
+      ]
+    },
+    {
+      "domain": "cpoclub.com",
+      "total_citations": 11,
+      "brands_count": 1,
+      "categories_count": 1,
+      "rival_citations": 11,
+      "brand_citations": 0,
+      "neutral_citations": 0,
+      "rival_share_pct": 100,
+      "sample_brands": [
+        "Figma"
+      ]
+    },
+    {
+      "domain": "zdnet.com",
+      "total_citations": 11,
+      "brands_count": 1,
+      "categories_count": 1,
+      "rival_citations": 11,
+      "brand_citations": 0,
+      "neutral_citations": 0,
+      "rival_share_pct": 100,
+      "sample_brands": [
+        "Pipedrive"
+      ]
+    },
+    {
+      "domain": "linkedin.com",
+      "total_citations": 10,
+      "brands_count": 3,
+      "categories_count": 2,
+      "rival_citations": 6,
+      "brand_citations": 4,
+      "neutral_citations": 0,
+      "rival_share_pct": 60,
+      "sample_brands": [
+        "PostHog",
+        "Salesforce",
+        "Zoho CRM"
+      ]
+    },
+    {
+      "domain": "exa.ai",
+      "total_citations": 10,
+      "brands_count": 1,
+      "categories_count": 1,
+      "rival_citations": 10,
+      "brand_citations": 0,
+      "neutral_citations": 0,
+      "rival_share_pct": 100,
+      "sample_brands": [
+        "DeepSeek"
+      ]
+    },
+    {
+      "domain": "qovery.com",
+      "total_citations": 10,
+      "brands_count": 1,
+      "categories_count": 1,
+      "rival_citations": 0,
+      "brand_citations": 10,
+      "neutral_citations": 0,
+      "rival_share_pct": 0,
+      "sample_brands": [
+        "Vercel"
+      ]
+    },
+    {
+      "domain": "spotsaas.com",
+      "total_citations": 9,
+      "brands_count": 2,
+      "categories_count": 2,
+      "rival_citations": 9,
+      "brand_citations": 0,
+      "neutral_citations": 0,
+      "rival_share_pct": 100,
+      "sample_brands": [
+        "PostHog",
+        "ActiveCampaign"
+      ]
+    },
+    {
+      "domain": "developer.baidu.com",
+      "total_citations": 9,
+      "brands_count": 1,
+      "categories_count": 1,
+      "rival_citations": 9,
+      "brand_citations": 0,
+      "neutral_citations": 0,
+      "rival_share_pct": 100,
+      "sample_brands": [
+        "DeepSeek"
+      ]
+    },
+    {
+      "domain": "hedrick.io",
+      "total_citations": 9,
+      "brands_count": 1,
+      "categories_count": 1,
+      "rival_citations": 9,
+      "brand_citations": 0,
+      "neutral_citations": 0,
+      "rival_share_pct": 100,
+      "sample_brands": [
+        "Figma"
+      ]
+    },
+    {
+      "domain": "nimbalyst.com",
+      "total_citations": 9,
+      "brands_count": 1,
+      "categories_count": 1,
+      "rival_citations": 9,
+      "brand_citations": 0,
+      "neutral_citations": 0,
+      "rival_share_pct": 100,
+      "sample_brands": [
+        "Cursor"
+      ]
+    },
+    {
+      "domain": "pcmag.com",
+      "total_citations": 9,
+      "brands_count": 1,
+      "categories_count": 1,
+      "rival_citations": 9,
+      "brand_citations": 0,
+      "neutral_citations": 0,
+      "rival_share_pct": 100,
+      "sample_brands": [
+        "Pipedrive"
+      ]
+    },
+    {
+      "domain": "sobot.io",
+      "total_citations": 9,
+      "brands_count": 1,
+      "categories_count": 1,
+      "rival_citations": 0,
+      "brand_citations": 0,
+      "neutral_citations": 9,
+      "rival_share_pct": 0,
+      "sample_brands": [
+        "OpenAI ChatGPT"
+      ]
+    },
+    {
+      "domain": "techrepublic.com",
+      "total_citations": 8,
+      "brands_count": 2,
+      "categories_count": 1,
+      "rival_citations": 8,
+      "brand_citations": 0,
+      "neutral_citations": 0,
+      "rival_share_pct": 100,
+      "sample_brands": [
+        "Linear",
+        "Asana"
+      ]
+    },
+    {
+      "domain": "blog.hubspot.com",
+      "total_citations": 8,
+      "brands_count": 1,
+      "categories_count": 1,
+      "rival_citations": 8,
+      "brand_citations": 0,
+      "neutral_citations": 0,
+      "rival_share_pct": 100,
+      "sample_brands": [
+        "Moz"
+      ]
+    },
+    {
+      "domain": "clickhouse.com",
+      "total_citations": 8,
+      "brands_count": 1,
+      "categories_count": 1,
+      "rival_citations": 8,
+      "brand_citations": 0,
+      "neutral_citations": 0,
+      "rival_share_pct": 100,
+      "sample_brands": [
+        "Supabase"
+      ]
+    },
+    {
+      "domain": "digitalocean.com",
+      "total_citations": 8,
+      "brands_count": 1,
+      "categories_count": 1,
+      "rival_citations": 8,
+      "brand_citations": 0,
+      "neutral_citations": 0,
+      "rival_share_pct": 100,
+      "sample_brands": [
+        "Claude"
+      ]
+    },
+    {
+      "domain": "fungies.io",
+      "total_citations": 8,
+      "brands_count": 1,
+      "categories_count": 1,
+      "rival_citations": 8,
+      "brand_citations": 0,
+      "neutral_citations": 0,
+      "rival_share_pct": 100,
+      "sample_brands": [
+        "Stripe"
+      ]
+    },
+    {
+      "domain": "productexplained.com",
+      "total_citations": 8,
+      "brands_count": 1,
+      "categories_count": 1,
+      "rival_citations": 8,
+      "brand_citations": 0,
+      "neutral_citations": 0,
+      "rival_share_pct": 100,
+      "sample_brands": [
+        "Figma"
+      ]
+    },
+    {
+      "domain": "wordpress.com",
+      "total_citations": 8,
+      "brands_count": 1,
+      "categories_count": 1,
+      "rival_citations": 8,
+      "brand_citations": 0,
+      "neutral_citations": 0,
+      "rival_share_pct": 100,
+      "sample_brands": [
+        "Surfer SEO"
+      ]
+    },
+    {
+      "domain": "writesonic.com",
+      "total_citations": 8,
+      "brands_count": 1,
+      "categories_count": 1,
+      "rival_citations": 8,
+      "brand_citations": 0,
+      "neutral_citations": 0,
+      "rival_share_pct": 100,
+      "sample_brands": [
+        "Peec AI"
+      ]
+    },
+    {
+      "domain": "alibabacloud.com",
+      "total_citations": 7,
+      "brands_count": 1,
+      "categories_count": 1,
+      "rival_citations": 7,
+      "brand_citations": 0,
+      "neutral_citations": 0,
+      "rival_share_pct": 100,
+      "sample_brands": [
+        "DeepSeek"
+      ]
+    },
+    {
+      "domain": "cloud.baidu.com",
+      "total_citations": 7,
+      "brands_count": 1,
+      "categories_count": 1,
+      "rival_citations": 0,
+      "brand_citations": 7,
+      "neutral_citations": 0,
+      "rival_share_pct": 0,
+      "sample_brands": [
+        "DeepSeek"
+      ]
+    },
+    {
+      "domain": "cloud.tencent.com",
+      "total_citations": 7,
+      "brands_count": 1,
+      "categories_count": 1,
+      "rival_citations": 0,
+      "brand_citations": 7,
+      "neutral_citations": 0,
+      "rival_share_pct": 0,
+      "sample_brands": [
+        "DeepSeek"
+      ]
+    },
+    {
+      "domain": "docs.aws.amazon.com",
+      "total_citations": 7,
+      "brands_count": 1,
+      "categories_count": 1,
+      "rival_citations": 0,
+      "brand_citations": 0,
+      "neutral_citations": 7,
+      "rival_share_pct": 0,
+      "sample_brands": [
+        "Vercel"
+      ]
+    },
+    {
+      "domain": "ecomm.design",
+      "total_citations": 7,
+      "brands_count": 1,
+      "categories_count": 1,
+      "rival_citations": 7,
+      "brand_citations": 0,
+      "neutral_citations": 0,
+      "rival_share_pct": 100,
+      "sample_brands": [
+        "Shopify"
+      ]
+    },
+    {
+      "domain": "nerdwallet.com",
+      "total_citations": 7,
+      "brands_count": 1,
+      "categories_count": 1,
+      "rival_citations": 7,
+      "brand_citations": 0,
+      "neutral_citations": 0,
+      "rival_share_pct": 100,
+      "sample_brands": [
+        "Stripe"
+      ]
+    },
+    {
+      "domain": "railway.com",
+      "total_citations": 7,
+      "brands_count": 1,
+      "categories_count": 1,
+      "rival_citations": 0,
+      "brand_citations": 0,
+      "neutral_citations": 7,
+      "rival_share_pct": 0,
+      "sample_brands": [
+        "Supabase"
+      ]
+    },
+    {
+      "domain": "tembo.io",
+      "total_citations": 7,
+      "brands_count": 1,
+      "categories_count": 1,
+      "rival_citations": 7,
+      "brand_citations": 0,
+      "neutral_citations": 0,
+      "rival_share_pct": 100,
+      "sample_brands": [
+        "Cursor"
+      ]
+    },
+    {
+      "domain": "fabric.so",
+      "total_citations": 6,
+      "brands_count": 1,
+      "categories_count": 1,
+      "rival_citations": 6,
+      "brand_citations": 0,
+      "neutral_citations": 0,
+      "rival_share_pct": 100,
+      "sample_brands": [
+        "Framer"
+      ]
+    },
+    {
+      "domain": "fastly.com",
+      "total_citations": 6,
+      "brands_count": 1,
+      "categories_count": 1,
+      "rival_citations": 0,
+      "brand_citations": 0,
+      "neutral_citations": 6,
+      "rival_share_pct": 0,
+      "sample_brands": [
+        "Vercel"
+      ]
+    },
+    {
+      "domain": "getapp.com",
+      "total_citations": 6,
+      "brands_count": 1,
+      "categories_count": 1,
+      "rival_citations": 6,
+      "brand_citations": 0,
+      "neutral_citations": 0,
+      "rival_share_pct": 100,
+      "sample_brands": [
+        "Notion"
+      ]
+    },
+    {
+      "domain": "pug.sh",
+      "total_citations": 6,
+      "brands_count": 1,
+      "categories_count": 1,
+      "rival_citations": 0,
+      "brand_citations": 6,
+      "neutral_citations": 0,
+      "rival_share_pct": 0,
+      "sample_brands": [
+        "PostHog"
+      ]
+    },
+    {
+      "domain": "sourceforge.net",
+      "total_citations": 6,
+      "brands_count": 1,
+      "categories_count": 1,
+      "rival_citations": 6,
+      "brand_citations": 0,
+      "neutral_citations": 0,
+      "rival_share_pct": 100,
+      "sample_brands": [
+        "Claude"
+      ]
+    },
+    {
+      "domain": "bubble.io",
+      "total_citations": 5,
+      "brands_count": 1,
+      "categories_count": 1,
+      "rival_citations": 5,
+      "brand_citations": 0,
+      "neutral_citations": 0,
+      "rival_share_pct": 100,
+      "sample_brands": [
+        "Figma"
+      ]
+    },
+    {
+      "domain": "elmohq.com",
+      "total_citations": 5,
+      "brands_count": 1,
+      "categories_count": 1,
+      "rival_citations": 0,
+      "brand_citations": 0,
+      "neutral_citations": 5,
+      "rival_share_pct": 0,
+      "sample_brands": [
+        "Otterly.AI"
+      ]
+    },
+    {
+      "domain": "freevector.co",
+      "total_citations": 5,
+      "brands_count": 1,
+      "categories_count": 1,
+      "rival_citations": 5,
+      "brand_citations": 0,
+      "neutral_citations": 0,
+      "rival_share_pct": 100,
+      "sample_brands": [
+        "Figma"
+      ]
+    },
+    {
+      "domain": "geosoftwarerankings.com",
+      "total_citations": 5,
+      "brands_count": 1,
+      "categories_count": 1,
+      "rival_citations": 5,
+      "brand_citations": 0,
+      "neutral_citations": 0,
+      "rival_share_pct": 100,
+      "sample_brands": [
+        "Peec AI"
+      ]
+    },
+    {
+      "domain": "parse.gl",
+      "total_citations": 5,
+      "brands_count": 1,
+      "categories_count": 1,
+      "rival_citations": 5,
+      "brand_citations": 0,
+      "neutral_citations": 0,
+      "rival_share_pct": 100,
+      "sample_brands": [
+        "Stripe"
+      ]
+    },
+    {
+      "domain": "plivo.com",
+      "total_citations": 5,
+      "brands_count": 1,
+      "categories_count": 1,
+      "rival_citations": 5,
+      "brand_citations": 0,
+      "neutral_citations": 0,
+      "rival_share_pct": 100,
+      "sample_brands": [
+        "Klaviyo"
+      ]
+    },
+    {
+      "domain": "pypi.org",
+      "total_citations": 5,
+      "brands_count": 1,
+      "categories_count": 1,
+      "rival_citations": 5,
+      "brand_citations": 0,
+      "neutral_citations": 0,
+      "rival_share_pct": 100,
+      "sample_brands": [
+        "Scrunch AI"
+      ]
+    },
+    {
+      "domain": "saascritique.com",
+      "total_citations": 5,
+      "brands_count": 1,
+      "categories_count": 1,
+      "rival_citations": 5,
+      "brand_citations": 0,
+      "neutral_citations": 0,
+      "rival_share_pct": 100,
+      "sample_brands": [
+        "Brevo"
+      ]
+    },
+    {
+      "domain": "seomonitor.com",
+      "total_citations": 5,
+      "brands_count": 1,
+      "categories_count": 1,
+      "rival_citations": 5,
+      "brand_citations": 0,
+      "neutral_citations": 0,
+      "rival_share_pct": 100,
+      "sample_brands": [
+        "Otterly.AI"
+      ]
+    },
+    {
+      "domain": "siftly.ai",
+      "total_citations": 5,
+      "brands_count": 1,
+      "categories_count": 1,
+      "rival_citations": 5,
+      "brand_citations": 0,
+      "neutral_citations": 0,
+      "rival_share_pct": 100,
+      "sample_brands": [
+        "Profound"
+      ]
+    },
+    {
+      "domain": "swell.is",
+      "total_citations": 5,
+      "brands_count": 1,
+      "categories_count": 1,
+      "rival_citations": 5,
+      "brand_citations": 0,
+      "neutral_citations": 0,
+      "rival_share_pct": 100,
+      "sample_brands": [
+        "Shopify"
+      ]
+    },
+    {
+      "domain": "tech.co",
+      "total_citations": 5,
+      "brands_count": 1,
+      "categories_count": 1,
+      "rival_citations": 0,
+      "brand_citations": 5,
+      "neutral_citations": 0,
+      "rival_share_pct": 0,
+      "sample_brands": [
+        "ClickUp"
+      ]
+    },
+    {
+      "domain": "yotpo.com",
+      "total_citations": 5,
+      "brands_count": 1,
+      "categories_count": 1,
+      "rival_citations": 5,
+      "brand_citations": 0,
+      "neutral_citations": 0,
+      "rival_share_pct": 100,
+      "sample_brands": [
+        "AthenaHQ"
+      ]
+    },
+    {
+      "domain": "aeo-rankings.com",
+      "total_citations": 4,
+      "brands_count": 1,
+      "categories_count": 1,
+      "rival_citations": 4,
+      "brand_citations": 0,
+      "neutral_citations": 0,
+      "rival_share_pct": 100,
+      "sample_brands": [
+        "Scrunch AI"
+      ]
+    },
+    {
+      "domain": "ai-sdk.dev",
+      "total_citations": 4,
+      "brands_count": 1,
+      "categories_count": 1,
+      "rival_citations": 4,
+      "brand_citations": 0,
+      "neutral_citations": 0,
+      "rival_share_pct": 100,
+      "sample_brands": [
+        "OpenAI ChatGPT"
+      ]
+    },
+    {
+      "domain": "altaitools.com",
+      "total_citations": 4,
+      "brands_count": 1,
+      "categories_count": 1,
+      "rival_citations": 4,
+      "brand_citations": 0,
+      "neutral_citations": 0,
+      "rival_share_pct": 100,
+      "sample_brands": [
+        "Shopify"
+      ]
+    },
+    {
+      "domain": "artificialanalysis.ai",
+      "total_citations": 4,
+      "brands_count": 1,
+      "categories_count": 1,
+      "rival_citations": 4,
+      "brand_citations": 0,
+      "neutral_citations": 0,
+      "rival_share_pct": 100,
+      "sample_brands": [
+        "OpenAI ChatGPT"
+      ]
+    },
+    {
+      "domain": "asana.com",
+      "total_citations": 4,
+      "brands_count": 1,
+      "categories_count": 1,
+      "rival_citations": 4,
+      "brand_citations": 0,
+      "neutral_citations": 0,
+      "rival_share_pct": 100,
+      "sample_brands": [
+        "Google Gemini"
+      ]
+    },
+    {
+      "domain": "bootstrap.build",
+      "total_citations": 4,
+      "brands_count": 1,
+      "categories_count": 1,
+      "rival_citations": 4,
+      "brand_citations": 0,
+      "neutral_citations": 0,
+      "rival_share_pct": 100,
+      "sample_brands": [
+        "Framer"
+      ]
+    },
+    {
+      "domain": "constantcontact.com",
+      "total_citations": 4,
+      "brands_count": 1,
+      "categories_count": 1,
+      "rival_citations": 4,
+      "brand_citations": 0,
+      "neutral_citations": 0,
+      "rival_share_pct": 100,
+      "sample_brands": [
+        "Brevo"
+      ]
+    },
+    {
+      "domain": "creem.io",
+      "total_citations": 4,
+      "brands_count": 1,
+      "categories_count": 1,
+      "rival_citations": 4,
+      "brand_citations": 0,
+      "neutral_citations": 0,
+      "rival_share_pct": 100,
+      "sample_brands": [
+        "Stripe"
+      ]
+    },
+    {
+      "domain": "cysoro.com",
+      "total_citations": 4,
+      "brands_count": 1,
+      "categories_count": 1,
+      "rival_citations": 4,
+      "brand_citations": 0,
+      "neutral_citations": 0,
+      "rival_share_pct": 100,
+      "sample_brands": [
+        "Peec AI"
+      ]
+    },
+    {
+      "domain": "forrester.com",
+      "total_citations": 4,
+      "brands_count": 1,
+      "categories_count": 1,
+      "rival_citations": 0,
+      "brand_citations": 0,
+      "neutral_citations": 4,
+      "rival_share_pct": 0,
+      "sample_brands": [
+        "Salesforce"
+      ]
+    },
+    {
+      "domain": "geocitely.com",
+      "total_citations": 4,
+      "brands_count": 1,
+      "categories_count": 1,
+      "rival_citations": 4,
+      "brand_citations": 0,
+      "neutral_citations": 0,
+      "rival_share_pct": 100,
+      "sample_brands": [
+        "Otterly.AI"
+      ]
+    },
+    {
+      "domain": "hackernoon.com",
+      "total_citations": 4,
+      "brands_count": 1,
+      "categories_count": 1,
+      "rival_citations": 4,
+      "brand_citations": 0,
+      "neutral_citations": 0,
+      "rival_share_pct": 100,
+      "sample_brands": [
+        "Supabase"
+      ]
+    },
+    {
+      "domain": "infobip.com",
+      "total_citations": 4,
+      "brands_count": 1,
+      "categories_count": 1,
+      "rival_citations": 4,
+      "brand_citations": 0,
+      "neutral_citations": 0,
+      "rival_share_pct": 100,
+      "sample_brands": [
+        "Mailchimp"
+      ]
+    },
+    {
+      "domain": "insiderone.com",
+      "total_citations": 4,
+      "brands_count": 1,
+      "categories_count": 1,
+      "rival_citations": 4,
+      "brand_citations": 0,
+      "neutral_citations": 0,
+      "rival_share_pct": 100,
+      "sample_brands": [
+        "Mailchimp"
+      ]
+    },
+    {
+      "domain": "irisagent.com",
+      "total_citations": 4,
+      "brands_count": 1,
+      "categories_count": 1,
+      "rival_citations": 4,
+      "brand_citations": 0,
+      "neutral_citations": 0,
+      "rival_share_pct": 100,
+      "sample_brands": [
+        "Intercom"
+      ]
+    },
+    {
+      "domain": "localfalcon.com",
+      "total_citations": 4,
+      "brands_count": 1,
+      "categories_count": 1,
+      "rival_citations": 4,
+      "brand_citations": 0,
+      "neutral_citations": 0,
+      "rival_share_pct": 100,
+      "sample_brands": [
+        "Profound"
+      ]
+    },
+    {
+      "domain": "moda.app",
+      "total_citations": 4,
+      "brands_count": 1,
+      "categories_count": 1,
+      "rival_citations": 4,
+      "brand_citations": 0,
+      "neutral_citations": 0,
+      "rival_share_pct": 100,
+      "sample_brands": [
+        "Framer"
+      ]
+    },
+    {
+      "domain": "mojolin.com",
+      "total_citations": 4,
+      "brands_count": 1,
+      "categories_count": 1,
+      "rival_citations": 4,
+      "brand_citations": 0,
+      "neutral_citations": 0,
+      "rival_share_pct": 100,
+      "sample_brands": [
+        "Ahrefs"
+      ]
+    },
+    {
+      "domain": "nogood.io",
+      "total_citations": 4,
+      "brands_count": 1,
+      "categories_count": 1,
+      "rival_citations": 4,
+      "brand_citations": 0,
+      "neutral_citations": 0,
+      "rival_share_pct": 100,
+      "sample_brands": [
+        "AthenaHQ"
+      ]
+    },
+    {
+      "domain": "omr.com",
+      "total_citations": 4,
+      "brands_count": 1,
+      "categories_count": 1,
+      "rival_citations": 4,
+      "brand_citations": 0,
+      "neutral_citations": 0,
+      "rival_share_pct": 100,
+      "sample_brands": [
+        "Moz"
+      ]
+    },
+    {
+      "domain": "pixis.ai",
+      "total_citations": 4,
+      "brands_count": 1,
+      "categories_count": 1,
+      "rival_citations": 4,
+      "brand_citations": 0,
+      "neutral_citations": 0,
+      "rival_share_pct": 100,
+      "sample_brands": [
+        "Profound"
+      ]
+    },
+    {
+      "domain": "slatehq.com",
+      "total_citations": 4,
+      "brands_count": 1,
+      "categories_count": 1,
+      "rival_citations": 4,
+      "brand_citations": 0,
+      "neutral_citations": 0,
+      "rival_share_pct": 100,
+      "sample_brands": [
+        "AthenaHQ"
+      ]
+    },
+    {
+      "domain": "supergood.ai",
+      "total_citations": 4,
+      "brands_count": 1,
+      "categories_count": 1,
+      "rival_citations": 4,
+      "brand_citations": 0,
+      "neutral_citations": 0,
+      "rival_share_pct": 100,
+      "sample_brands": [
+        "PostHog"
+      ]
+    },
+    {
+      "domain": "taskade.com",
+      "total_citations": 4,
+      "brands_count": 1,
+      "categories_count": 1,
+      "rival_citations": 4,
+      "brand_citations": 0,
+      "neutral_citations": 0,
+      "rival_share_pct": 100,
+      "sample_brands": [
+        "Framer"
+      ]
+    },
+    {
+      "domain": "technologyadvice.com",
+      "total_citations": 4,
+      "brands_count": 1,
+      "categories_count": 1,
+      "rival_citations": 4,
+      "brand_citations": 0,
+      "neutral_citations": 0,
+      "rival_share_pct": 100,
+      "sample_brands": [
+        "Shopify"
+      ]
+    },
+    {
+      "domain": "thetechedvocate.org",
+      "total_citations": 4,
+      "brands_count": 1,
+      "categories_count": 1,
+      "rival_citations": 4,
+      "brand_citations": 0,
+      "neutral_citations": 0,
+      "rival_share_pct": 100,
+      "sample_brands": [
+        "Klaviyo"
+      ]
+    },
+    {
+      "domain": "unthread.io",
+      "total_citations": 4,
+      "brands_count": 1,
+      "categories_count": 1,
+      "rival_citations": 4,
+      "brand_citations": 0,
+      "neutral_citations": 0,
+      "rival_share_pct": 100,
+      "sample_brands": [
+        "Linear"
+      ]
+    },
+    {
+      "domain": "vezadigital.com",
+      "total_citations": 4,
+      "brands_count": 1,
+      "categories_count": 1,
+      "rival_citations": 4,
+      "brand_citations": 0,
+      "neutral_citations": 0,
+      "rival_share_pct": 100,
+      "sample_brands": [
+        "Framer"
+      ]
+    },
+    {
+      "domain": "clickup.com",
+      "total_citations": 3,
+      "brands_count": 1,
+      "categories_count": 1,
+      "rival_citations": 3,
+      "brand_citations": 0,
+      "neutral_citations": 0,
+      "rival_share_pct": 100,
+      "sample_brands": [
+        "Zoho CRM"
+      ]
+    },
+    {
+      "domain": "jetbrains.com",
+      "total_citations": 3,
+      "brands_count": 1,
+      "categories_count": 1,
+      "rival_citations": 3,
+      "brand_citations": 0,
+      "neutral_citations": 0,
+      "rival_share_pct": 100,
+      "sample_brands": [
+        "Linear"
+      ]
+    },
+    {
+      "domain": "learn.g2.com",
+      "total_citations": 3,
+      "brands_count": 1,
+      "categories_count": 1,
+      "rival_citations": 3,
+      "brand_citations": 0,
+      "neutral_citations": 0,
+      "rival_share_pct": 100,
+      "sample_brands": [
+        "Mailchimp"
+      ]
+    },
+    {
+      "domain": "raisemast.com",
+      "total_citations": 3,
+      "brands_count": 1,
+      "categories_count": 1,
+      "rival_citations": 3,
+      "brand_citations": 0,
+      "neutral_citations": 0,
+      "rival_share_pct": 100,
+      "sample_brands": [
+        "Mailchimp"
+      ]
+    },
+    {
+      "domain": "seobesttools.org",
+      "total_citations": 3,
+      "brands_count": 1,
+      "categories_count": 1,
+      "rival_citations": 0,
+      "brand_citations": 3,
+      "neutral_citations": 0,
+      "rival_share_pct": 0,
+      "sample_brands": [
+        "Semrush"
+      ]
+    },
+    {
+      "domain": "solutionsreview.com",
+      "total_citations": 3,
+      "brands_count": 1,
+      "categories_count": 1,
+      "rival_citations": 3,
+      "brand_citations": 0,
+      "neutral_citations": 0,
+      "rival_share_pct": 100,
+      "sample_brands": [
+        "Zoho CRM"
+      ]
     }
   ]
 }

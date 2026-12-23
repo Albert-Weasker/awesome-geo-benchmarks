@@ -1,0 +1,10 @@
+sector_code,category_slug,category_name,brands,evaluated_responses,mean_mention_pct,median_mention_pct,mean_top1_pct,median_top1_pct,total_cited_urls,total_brand_urls,total_rival_urls,mean_rival_pressure_pct
+GEO,geo-tools,GEO Tools,5,139,58.9,64.3,31.0,39.3,1010,101,794,79.8
+LLM,ai-models,AI Models,4,119,54.8,58.3,14.4,10.0,904,58,449,49.8
+CRM,crm,CRM & Support,5,144,66.9,65.5,23.1,28.6,896,145,477,53.6
+SEO,seo-tools,SEO Tools,4,109,64.6,60.9,17.1,18.4,846,110,466,55.0
+DEV,developer-tools,Developer Tools,4,116,54.0,48.4,18.9,16.1,824,139,376,44.3
+PM,project-management,Project Management,4,89,67.1,69.1,24.2,29.9,565,67,298,51.5
+MKT,marketing-tools,Marketing Tools,4,118,66.7,69.2,24.2,21.8,822,104,487,58.5
+COM,ecommerce-payments,Commerce & Payments,2,53,98.2,98.2,52.8,52.8,390,78,273,69.9
+DSN,design-tools,Design & Collaboration,2,58,93.3,93.3,46.6,46.6,437,72,332,76.4
