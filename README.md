@@ -1,3 +1,12 @@
+<p align="center">
+  <a href="https://niubigeo.ai/research?utm_source=github&utm_medium=awesome_geo_banner">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/banner-telemetry-dark.svg">
+      <img src="assets/banner-telemetry-light.svg" width="880" alt="Awesome GEO &amp; AI Visibility Benchmarks: 34 Verified Brands, 9 Categories, 6,694 Cited External URLs">
+    </picture>
+  </a>
+</p>
+
 # Awesome GEO & AI Visibility Benchmarks
 
 [![License: Apache-2.0](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
