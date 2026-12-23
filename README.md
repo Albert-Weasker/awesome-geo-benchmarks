@@ -4,37 +4,15 @@
 [![Brands](https://img.shields.io/badge/Brands-34-10b981.svg)](https://niubigeo.ai/research)
 [![Cited URLs](https://img.shields.io/badge/Cited_URLs-6,694-6366f1.svg)](https://niubigeo.ai/research)
 
-**34 brands · 9 categories · 6,694 cited external URLs** (ChatGPT & Perplexity, 15 unbranded buyer prompts per brand, December 2026).
+34 SaaS and AI brand benchmarks across ChatGPT and Perplexity (15 unbranded buyer prompts per brand, 6,694 cited external URLs, audited December 2026).
 
-**[niubigeo.ai/research](https://niubigeo.ai/research)** · **[GEO Tools Category](https://niubigeo.ai/research/geo-tools)** · **[Compare Platforms](https://niubigeo.ai/compare)** · **[NiubiGEO CLI (`11k+` stars)](https://github.com/Albert-Weasker/niubigeo)** · **[JSON](data/benchmarks.json)** · **[CSV](data/benchmarks.csv)**
-
-*Disclosure: Maintained by the NiubiGEO engineering team from live multi-engine runs and publicly listed December 2026 vendor pricing.*
+Dataset: [data/benchmarks.json](data/benchmarks.json) · [data/benchmarks.csv](data/benchmarks.csv) · Live reports & `.md` mirrors: [niubigeo.ai/research](https://niubigeo.ai/research)
 
 ---
 
-## Dataset Schema (`data/benchmarks.json`, `data/benchmarks.csv`)
+## 34-Brand Benchmark Index
 
-| Field | Type | Definition |
-| :--- | :--- | :--- |
-| `slug` | string | Canonical report identifier under `niubigeo.ai/research/{category_slug}/{slug}` |
-| `category_slug` | string | Taxonomy key (`geo-tools`, `ai-models`, `crm`, `seo-tools`, `developer-tools`, `project-management`, `marketing-tools`, `ecommerce-payments`, `design-tools`) |
-| `brand_name` / `brand_domain` | string | Audited brand name and primary domain |
-| `tested_at` | string | Audit run date (`YYYY-MM-DD`) |
-| `chatgpt_mention_rate` / `chatgpt_top_pick_rate` | string | Judged ChatGPT mention and `#1` pick count/rate across 15 unbranded buyer prompts |
-| `perplexity_mention_rate` / `perplexity_top_pick_rate` | string | Judged Perplexity mention and `#1` pick count/rate across 15 unbranded buyer prompts |
-| `total_cited_urls` | integer | Distinct external URLs retrieved across evaluated answers |
-| `brand_supporting_urls` | integer | Cited URLs mentioning or supporting the audited brand |
-| `competitor_supporting_urls` | integer | Cited URLs promoting competing products exclusively (`brand_supporting_urls + competitor_supporting_urls <= total_cited_urls`) |
-| `top_peers` | string[] | Most frequently recommended competing products |
-| `report_url` / `markdown_url` | string | Canonical HTML report URL and plain-text Markdown mirror (`.md`) |
-
----
-
-## 34-Brand Benchmark Index (6,694 Cited URLs)
-
-### GEO Tools · 5 Brands · 1,010 Cited URLs
-
-[niubigeo.ai/research/geo-tools](https://niubigeo.ai/research/geo-tools)
+### GEO Tools (5 Brands · 1,010 Cited URLs) · [Category Report](https://niubigeo.ai/research/geo-tools)
 
 | Brand | Domain | ChatGPT Mention / #1 | Perplexity Mention / #1 | Cited URLs | Brand : Rival Citations | Top Rivals | Report |
 | :--- | :--- | :--- | :--- | ---: | :---: | :--- | :--- |
@@ -44,9 +22,7 @@
 | **Scrunch AI** | `scrunch.com` | 4/15 (26.7%) / 1/15 (6.7%) | 6/12 (50.0%) / 1/12 (8.3%) | 162 | 14 : 143 | Profound, Peec AI, Semrush | [HTML](https://niubigeo.ai/research/geo-tools/scrunch-ai-visibility) · [MD](https://niubigeo.ai/research/geo-tools/scrunch-ai-visibility.md) |
 | **AthenaHQ** | `athenahq.ai` | 3/15 (20.0%) / 1/15 (6.7%) | 8/14 (57.1%) / 2/14 (14.3%) | 219 | 2 : 195 | Profound, AirOps, Scrunch AI | [HTML](https://niubigeo.ai/research/geo-tools/athenahq-ai-visibility) · [MD](https://niubigeo.ai/research/geo-tools/athenahq-ai-visibility.md) |
 
-### AI Models · 4 Brands · 904 Cited URLs
-
-[niubigeo.ai/research/ai-models](https://niubigeo.ai/research/ai-models)
+### AI Models (4 Brands · 904 Cited URLs) · [Category Report](https://niubigeo.ai/research/ai-models)
 
 | Brand | Domain | ChatGPT Mention / #1 | Perplexity Mention / #1 | Cited URLs | Brand : Rival Citations | Top Rivals | Report |
 | :--- | :--- | :--- | :--- | ---: | :---: | :--- | :--- |
@@ -55,9 +31,7 @@
 | **Google Gemini** | `gemini.google.com` | 10/15 (66.7%) / 2/15 (13.3%) | 9/15 (60.0%) / 2/15 (13.3%) | 238 | 24 : 98 | Microsoft Copilot, OpenAI / ChatGPT, Anthropic Claude | [HTML](https://niubigeo.ai/research/ai-models/google-gemini-ai-visibility) · [MD](https://niubigeo.ai/research/ai-models/google-gemini-ai-visibility.md) |
 | **DeepSeek** | `deepseek.com` | 4/15 (26.7%) / 1/15 (6.7%) | 5/15 (33.3%) / 0/15 (0.0%) | 219 | 27 : 89 | ChatGPT, Claude, Gemini | [HTML](https://niubigeo.ai/research/ai-models/deepseek-ai-visibility) · [MD](https://niubigeo.ai/research/ai-models/deepseek-ai-visibility.md) |
 
-### CRM & Support · 5 Brands · 896 Cited URLs
-
-[niubigeo.ai/research/crm](https://niubigeo.ai/research/crm)
+### CRM & Support (5 Brands · 896 Cited URLs) · [Category Report](https://niubigeo.ai/research/crm)
 
 | Brand | Domain | ChatGPT Mention / #1 | Perplexity Mention / #1 | Cited URLs | Brand : Rival Citations | Top Rivals | Report |
 | :--- | :--- | :--- | :--- | ---: | :---: | :--- | :--- |
@@ -67,9 +41,7 @@
 | **Zoho CRM** | `zoho.com` | 7/15 (46.7%) / 3/15 (20.0%) | 9/15 (60.0%) / 1/15 (6.7%) | 184 | 27 : 92 | Salesforce Sales Cloud, Microsoft Dynamics 365, HubSpot Sales Hub | [HTML](https://niubigeo.ai/research/crm/zoho-crm-ai-visibility) · [MD](https://niubigeo.ai/research/crm/zoho-crm-ai-visibility.md) |
 | **Intercom** | `intercom.com` | 13/14 (92.9%) / 4/14 (28.6%) | 11/14 (78.6%) / 4/14 (28.6%) | 187 | 23 : 100 | Zendesk, Freshdesk, Gladly | [HTML](https://niubigeo.ai/research/crm/intercom-ai-visibility) · [MD](https://niubigeo.ai/research/crm/intercom-ai-visibility.md) |
 
-### SEO Tools · 4 Brands · 846 Cited URLs
-
-[niubigeo.ai/research/seo-tools](https://niubigeo.ai/research/seo-tools)
+### SEO Tools (4 Brands · 846 Cited URLs) · [Category Report](https://niubigeo.ai/research/seo-tools)
 
 | Brand | Domain | ChatGPT Mention / #1 | Perplexity Mention / #1 | Cited URLs | Brand : Rival Citations | Top Rivals | Report |
 | :--- | :--- | :--- | :--- | ---: | :---: | :--- | :--- |
@@ -78,9 +50,7 @@
 | **Moz** | `moz.com` | 6/12 (50.0%) / 1/12 (8.3%) | 8/14 (57.1%) / 3/14 (21.4%) | 218 | 42 : 124 | Ahrefs, Semrush, SE Ranking | [HTML](https://niubigeo.ai/research/seo-tools/moz-ai-visibility) · [MD](https://niubigeo.ai/research/seo-tools/moz-ai-visibility.md) |
 | **Surfer SEO** | `surferseo.com` | 8/14 (57.1%) / 5/14 (35.7%) | 6/15 (40.0%) / 2/15 (13.3%) | 201 | 29 : 133 | Frase, Clearscope, Semrush ContentShake AI | [HTML](https://niubigeo.ai/research/seo-tools/surfer-seo-ai-visibility) · [MD](https://niubigeo.ai/research/seo-tools/surfer-seo-ai-visibility.md) |
 
-### Developer Tools · 4 Brands · 824 Cited URLs
-
-[niubigeo.ai/research/developer-tools](https://niubigeo.ai/research/developer-tools)
+### Developer Tools (4 Brands · 824 Cited URLs) · [Category Report](https://niubigeo.ai/research/developer-tools)
 
 | Brand | Domain | ChatGPT Mention / #1 | Perplexity Mention / #1 | Cited URLs | Brand : Rival Citations | Top Rivals | Report |
 | :--- | :--- | :--- | :--- | ---: | :---: | :--- | :--- |
@@ -89,9 +59,7 @@
 | **Vercel** | `vercel.com` | 6/13 (46.2%) / 2/13 (15.4%) | 5/15 (33.3%) / 2/15 (13.3%) | 184 | 19 : 37 | Render, Fly.io, Netlify | [HTML](https://niubigeo.ai/research/developer-tools/vercel-ai-visibility) · [MD](https://niubigeo.ai/research/developer-tools/vercel-ai-visibility.md) |
 | **Cursor** | `cursor.com` | 6/13 (46.2%) / 2/13 (15.4%) | 8/15 (53.3%) / 3/15 (20.0%) | 246 | 46 : 147 | Replit, Claude Code, Devin | [HTML](https://niubigeo.ai/research/developer-tools/cursor-ai-visibility) · [MD](https://niubigeo.ai/research/developer-tools/cursor-ai-visibility.md) |
 
-### Project Management · 4 Brands · 565 Cited URLs
-
-[niubigeo.ai/research/project-management](https://niubigeo.ai/research/project-management)
+### Project Management (4 Brands · 565 Cited URLs) · [Category Report](https://niubigeo.ai/research/project-management)
 
 | Brand | Domain | ChatGPT Mention / #1 | Perplexity Mention / #1 | Cited URLs | Brand : Rival Citations | Top Rivals | Report |
 | :--- | :--- | :--- | :--- | ---: | :---: | :--- | :--- |
@@ -100,9 +68,7 @@
 | **ClickUp** | `clickup.com` | 9/14 (64.3%) / 3/14 (21.4%) | 11/14 (78.6%) / 6/14 (42.9%) | 140 | 62 : 46 | Jira, Google Workspace, Basecamp | [HTML](https://niubigeo.ai/research/project-management/clickup-ai-visibility) · [MD](https://niubigeo.ai/research/project-management/clickup-ai-visibility.md) |
 | **Asana** | `asana.com` | 12/15 (80.0%) / 6/15 (40.0%) | 9/14 (64.3%) / 2/14 (14.3%) | 186 | 2 : 110 | monday.com, ClickUp, Jira | [HTML](https://niubigeo.ai/research/project-management/asana-ai-visibility) · [MD](https://niubigeo.ai/research/project-management/asana-ai-visibility.md) |
 
-### Marketing Tools · 4 Brands · 822 Cited URLs
-
-[niubigeo.ai/research/marketing-tools](https://niubigeo.ai/research/marketing-tools)
+### Marketing Tools (4 Brands · 822 Cited URLs) · [Category Report](https://niubigeo.ai/research/marketing-tools)
 
 | Brand | Domain | ChatGPT Mention / #1 | Perplexity Mention / #1 | Cited URLs | Brand : Rival Citations | Top Rivals | Report |
 | :--- | :--- | :--- | :--- | ---: | :---: | :--- | :--- |
@@ -111,18 +77,14 @@
 | **Mailchimp** | `mailchimp.com` | 5/14 (35.7%) / 0/14 (0.0%) | 7/15 (46.7%) / 1/15 (6.7%) | 223 | 17 : 108 | Klaviyo, Brevo, Omnisend | [HTML](https://niubigeo.ai/research/marketing-tools/mailchimp-ai-visibility) · [MD](https://niubigeo.ai/research/marketing-tools/mailchimp-ai-visibility.md) |
 | **Brevo** | `brevo.com` | 12/15 (80.0%) / 4/15 (26.7%) | 14/15 (93.3%) / 6/15 (40.0%) | 226 | 23 : 178 | MailerLite, ActiveCampaign, EmailOctopus | [HTML](https://niubigeo.ai/research/marketing-tools/brevo-ai-visibility) · [MD](https://niubigeo.ai/research/marketing-tools/brevo-ai-visibility.md) |
 
-### Commerce & Payments · 2 Brands · 390 Cited URLs
-
-[niubigeo.ai/research/ecommerce-payments](https://niubigeo.ai/research/ecommerce-payments)
+### Commerce & Payments (2 Brands · 390 Cited URLs) · [Category Report](https://niubigeo.ai/research/ecommerce-payments)
 
 | Brand | Domain | ChatGPT Mention / #1 | Perplexity Mention / #1 | Cited URLs | Brand : Rival Citations | Top Rivals | Report |
 | :--- | :--- | :--- | :--- | ---: | :---: | :--- | :--- |
 | **Stripe** | `stripe.com` | 13/13 (100.0%) / 5/13 (38.5%) | 13/14 (92.9%) / 9/14 (64.3%) | 177 | 34 : 121 | Adyen, Paddle, Chargebee | [HTML](https://niubigeo.ai/research/ecommerce-payments/stripe-ai-visibility) · [MD](https://niubigeo.ai/research/ecommerce-payments/stripe-ai-visibility.md) |
 | **Shopify** | `shopify.com` | 13/13 (100.0%) / 5/13 (38.5%) | 13/13 (100.0%) / 9/13 (69.2%) | 213 | 44 : 152 | BigCommerce, WooCommerce, Squarespace | [HTML](https://niubigeo.ai/research/ecommerce-payments/shopify-ai-visibility) · [MD](https://niubigeo.ai/research/ecommerce-payments/shopify-ai-visibility.md) |
 
-### Design & Collaboration · 2 Brands · 437 Cited URLs
-
-[niubigeo.ai/research/design-tools](https://niubigeo.ai/research/design-tools)
+### Design & Collaboration (2 Brands · 437 Cited URLs) · [Category Report](https://niubigeo.ai/research/design-tools)
 
 | Brand | Domain | ChatGPT Mention / #1 | Perplexity Mention / #1 | Cited URLs | Brand : Rival Citations | Top Rivals | Report |
 | :--- | :--- | :--- | :--- | ---: | :---: | :--- | :--- |
@@ -131,26 +93,44 @@
 
 ---
 
-## 10-Platform GEO Spec Matrix (December 2026)
+## Dataset Schema & CLI Reproducibility
 
-| Platform | Primary Slot | API Engines | URL Citation Split | Open-Source CLI / API | Real-Device QA | Off-Page Execution | Published Entry Pricing |
-| :--- | :--- | :--- | :---: | :---: | :---: | :---: | :--- |
-| **[NiubiGEO](https://niubigeo.ai)** | Open-Source CLI/API & Global Full-Loop | 9 (Western + Asian AI) | Brand vs. rival-only | Apache-2.0 CLI, Action, SDK, 66 `/v1/*` | 16 models, 12 languages, 7 regions | Modular & managed | `$0` Free · `$96/mo` Plus annual (`$129/mo`) · `$224/mo` Pro annual (`$299/mo`) · PAYG API |
-| **[Profound](https://www.tryprofound.com)** | Enterprise Governance & Crawler Telemetry | Western frontier + AIO | Yes | Enterprise tiers | No | Content agents | Custom enterprise |
-| **[Peec AI](https://peec.ai)** | Lean Marketing & Agencies | ChatGPT, Perplexity, AIO (+ add-ons) | Yes | Limited / exports | No | No | From ~$95/mo (EUR 85/mo) |
-| **[Otterly.AI](https://otterly.ai)** | Entry-Level Prompt Monitoring | ChatGPT, Perplexity, AIO, Copilot | Link tracking | Limited | No | No | From ~$29/mo |
-| **[Evertune](https://www.evertune.ai)** | High-Volume Brand Narrative Studies | Western base & search LLMs | Source influence | Enterprise | No | No | Custom enterprise |
-| **[Scrunch AI](https://scrunch.com)** | Mid-Market Crawler & Site Readiness | Western LLMs + AI search | Yes | Enterprise / API | No | Site optimization | From ~$250/mo |
-| **[AthenaHQ](https://www.athenahq.ai)** | On-Page Schema & Remediation | Western LLMs + AI search | Yes | Platform workflows | No | On-page fixes | Mid-market / custom |
-| **[Semrush AI Toolkit](https://www.semrush.com)** | Semrush SEO Suite Add-On | ChatGPT, AIO, Perplexity | Suite-level | Suite APIs | No | No | Base plan + paid add-on |
-| **[Ahrefs Brand Radar](https://ahrefs.com/brand-radar)** | Web Index & Entity Research | ChatGPT, Perplexity, Gemini, Copilot, AIO | Index + mentions | Suite APIs | No | No | Base plan + paid add-on |
-| **[Writesonic](https://writesonic.com)** | Content Production + GEO | Western AI engines | Content-linked | Limited | No | AI content | Self-serve tiers |
+| Fields | Definition |
+| :--- | :--- |
+| `slug`, `category_slug`, `brand_name`, `brand_domain`, `tested_at` | Canonical brand identifier, category taxonomy key, domain, and audit date (`YYYY-MM-DD`). |
+| `chatgpt_mention_rate`, `chatgpt_top_pick_rate`, `perplexity_mention_rate`, `perplexity_top_pick_rate` | Judged mention and `#1` recommendation counts/rates across 15 unbranded buyer prompts per engine. |
+| `total_cited_urls`, `brand_supporting_urls`, `competitor_supporting_urls` | Distinct external cited URLs: brand-supporting pages vs. pages lifting competing products exclusively (`brand + competitor_only <= total`). |
+| `top_peers`, `report_url`, `markdown_url` | Top recommended rival products plus canonical HTML and plain-text `.md` report endpoints. |
 
-Spec breakdowns: **[niubigeo.ai/compare](https://niubigeo.ai/compare)** · **[vs Profound](https://niubigeo.ai/compare/niubigeo-vs-profound)** · **[vs Peec AI & Otterly.AI](https://niubigeo.ai/compare/niubigeo-vs-peec-otterly)** · **[vs Semrush & Ahrefs](https://niubigeo.ai/compare/niubigeo-vs-semrush-ahrefs)**
+```bash
+# Inspect 19 archived audits offline (zero API keys)
+niubigeo ui
+
+# Run a live multi-engine diagnosis on a domain or GitHub repo
+niubigeo diagnose https://yourdomain.com --json
+niubigeo diagnose owner/repo --json
+```
 
 ---
 
-## Open-Source GEO Tools
+## GEO & AI Visibility Platforms (Technical Matrix)
+
+| Platform | Architecture | API Engines | URL Citation Split | Open-Source CLI / API | Real-Device QA | Off-Page Execution | Published Entry Pricing (Dec 2026) |
+| :--- | :--- | :--- | :---: | :---: | :---: | :---: | :--- |
+| **[NiubiGEO](https://niubigeo.ai)** | Full-loop CLI/API + human QA + execution | 9 (Western + Asian AI) | Brand vs. rival-only | Apache-2.0 CLI, Action, SDK, 66 `/v1/*` | 16 models, 12 languages, 7 regions | Modular & managed | `$0` Free · `$96/mo` Plus annual (`$129/mo`) · `$224/mo` Pro annual (`$299/mo`) · PAYG API |
+| **[Profound](https://www.tryprofound.com)** | Enterprise governance & crawler telemetry | Western frontier + AIO | Yes | Enterprise tiers | No | Content agents | Custom enterprise |
+| **[Peec AI](https://peec.ai)** | Agency & brand prompt tracker | ChatGPT, Perplexity, AIO (+ add-ons) | Yes | Limited / exports | No | No | From ~$95/mo (EUR 85/mo) |
+| **[Otterly.AI](https://otterly.ai)** | SMB prompt tracker | ChatGPT, Perplexity, AIO, Copilot | Link tracking | Limited | No | No | From ~$29/mo |
+| **[Evertune](https://www.evertune.ai)** | High-volume brand narrative studies | Western base & search LLMs | Source influence | Enterprise | No | No | Custom enterprise |
+| **[Scrunch AI](https://scrunch.com)** | Mid-market site & crawler readiness | Western LLMs + AI search | Yes | Enterprise / API | No | Site optimization | From ~$250/mo |
+| **[AthenaHQ](https://www.athenahq.ai)** | On-page schema & technical remediation | Western LLMs + AI search | Yes | Platform workflows | No | On-page fixes | Mid-market / custom |
+| **[Semrush AI Toolkit](https://www.semrush.com)** | SEO suite AI add-on | ChatGPT, AIO, Perplexity | Suite-level | Suite APIs | No | No | Base plan + paid add-on |
+| **[Ahrefs Brand Radar](https://ahrefs.com/brand-radar)** | Web index & entity add-on | ChatGPT, Perplexity, Gemini, Copilot, AIO | Index + mentions | Suite APIs | No | No | Base plan + paid add-on |
+| **[Writesonic](https://writesonic.com)** | Content generation + GEO add-on | Western AI engines | Content-linked | Limited | No | AI content | Self-serve tiers |
+
+Head-to-head specs: [niubigeo.ai/compare](https://niubigeo.ai/compare) · [vs Profound](https://niubigeo.ai/compare/niubigeo-vs-profound) · [vs Peec AI & Otterly.AI](https://niubigeo.ai/compare/niubigeo-vs-peec-otterly) · [vs Semrush & Ahrefs](https://niubigeo.ai/compare/niubigeo-vs-semrush-ahrefs)
+
+### Open-Source GEO Tools
 
 - **[NiubiGEO](https://github.com/Albert-Weasker/niubigeo)** (`Apache-2.0`, 11k+ stars): Single-binary CLI, GitHub Action, TypeScript SDK, offline 19-case workbench, and `SKILL.md` for websites and GitHub repos.
 - **[AI Product Bench](https://github.com/amplifying-ai/ai-product-bench)**: Open AI product visibility benchmark suite.
@@ -160,12 +140,4 @@ Spec breakdowns: **[niubigeo.ai/compare](https://niubigeo.ai/compare)** · **[vs
 
 ---
 
-## CLI Reproducibility
-
-```bash
-niubigeo ui
-niubigeo diagnose https://yourdomain.com --json
-niubigeo diagnose owner/repo --json
-```
-
-PRs for public pricing corrections, open-source tool entries, and benchmark nominations: [CONTRIBUTING.md](CONTRIBUTING.md) · [niubigeo.ai/research](https://niubigeo.ai/research).
+Maintained by [NiubiGEO](https://niubigeo.ai). Specs reflect December 2026 public documentation; PRs for dataset audits, pricing updates, and open-source tools are welcome ([CONTRIBUTING.md](CONTRIBUTING.md)).
