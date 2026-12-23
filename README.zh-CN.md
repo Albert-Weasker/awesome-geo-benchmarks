@@ -1,0 +1,212 @@
+[English](README.md) · **简体中文**
+
+# Awesome GEO 与 AI 搜索可见性公开实测库（`v2026.12`）
+
+覆盖 9 大热门赛道 34 个主流 SaaS 与 AI 品牌：共采集 945 次 ChatGPT 与 Perplexity 真实回答、拆解 6,694 条被引用外部网页；整体来看，推高竞争对手的外部引用数量是支持品牌自家的 4.5 倍（3,952 条推竞品 vs 874 条支持自家，实测时间 2026 年 12 月）。
+
+原始数据下载：[`benchmarks.json`](data/benchmarks.json) · [`benchmarks.csv`](data/benchmarks.csv) · [`top-cited-domains.csv`](data/top-cited-domains.csv) · [`category-summary.csv`](data/category-summary.csv) · 在线完整实测报告：[niubigeo.ai/zh-CN/research](https://niubigeo.ai/zh-CN/research?utm_source=github&utm_medium=awesome_geo_zh_top)
+
+<p align="center">
+  <a href="https://niubigeo.ai/zh-CN/research?utm_source=github&utm_medium=awesome_geo_zh_spectrum">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/spectrum-34brands-zh-dark.svg">
+      <img src="assets/spectrum-34brands-zh-light.svg" width="960" alt="34 个主流品牌 AI 推荐率与竞品引用实测全景图（2026.12）：945 次 AI 真实回答，6,694 条被引用外部网页，竞品引用是自家的 4.5 倍">
+    </picture>
+  </a>
+</p>
+
+---
+
+## ChatGPT 与 Perplexity 最常引用的 20 个外部网站
+
+完整域名统计见 [`data/top-cited-domains.csv`](data/top-cited-domains.csv)。
+
+| # | 外部网站 | 网站类型 | 被引用次数 | 涉及品牌数 | 跨品类数 | 推高竞品比例 |
+| :---: | :--- | :--- | ---: | ---: | ---: | ---: |
+| `01` | `g2.com` | B2B 软件点评目录 | **84** | 11 | 6 | 80% |
+| `02` | `zapier.com` | SaaS 盘点评测专栏 | **55** | 10 | 4 | 100% |
+| `03` | `larksuite.com` | 竞品横评内容站 | **46** | 6 | 2 | 89% |
+| `04` | `dev.to` | 开发者技术社区 | **45** | 5 | 3 | 100% |
+| `05` | `aws.amazon.com` | 云厂商官方文档 | **29** | 5 | 2 | 86% |
+| `06` | `fitsmallbusiness.com` | 中小企业评测媒体 | **29** | 3 | 2 | 100% |
+| `07` | `spacelift.io` | 技术厂商专栏 | **27** | 1 | 1 | 100% |
+| `08` | `rankite.com` | SaaS 对比榜单站 | **26** | 4 | 2 | 100% |
+| `09` | `capterra.com` | B2B 软件点评目录 | **25** | 4 | 3 | 84% |
+| `10` | `monday.com` | 竞品横评内容站 | **23** | 3 | 3 | 100% |
+| `11` | `github.com` | 开源代码平台 | **21** | 4 | 3 | 57% |
+| `12` | `guideflow.com` | 软件盘点博客 | **20** | 5 | 2 | 100% |
+| `13` | `toolnimba.com` | AI 工具目录站 | **19** | 3 | 3 | 100% |
+| `14` | `thedigitalprojectmanager.com` | 垂直行业评测媒体 | **18** | 3 | 1 | 72% |
+| `15` | `f6s.com` | 创业软件目录 | **17** | 3 | 2 | 41% |
+| `16` | `goodday.work` | 竞品横评内容站 | **17** | 3 | 1 | 71% |
+| `17` | `getmaxim.ai` | AI 工程技术博客 | **16** | 2 | 1 | 100% |
+| `18` | `usefini.com` | 竞品横评内容站 | **14** | 1 | 1 | 100% |
+| `19` | `metehan.ai` | 从业者研究专栏 | **13** | 2 | 1 | 100% |
+| `20` | `blog.google` | 搜索引擎官方博客 | **13** | 1 | 1 | 0% |
+
+---
+
+## 同一品牌在不同 AI 里的推荐温差（差距 ≥ 20%）
+
+使用完全相同的 15 组无品牌买手提问，同一品牌在 ChatGPT 与 Perplexity 中的提及率或首推率相差 20% 以上的典型案例。
+
+<p align="center">
+  <a href="https://niubigeo.ai/zh-CN/research?utm_source=github&utm_medium=awesome_geo_zh_divergence">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/engine-divergence-zh-dark.svg">
+      <img src="assets/engine-divergence-zh-light.svg" width="960" alt="同一品牌在 ChatGPT 与 Perplexity 中的推荐温差对比（差距大于等于 20%）">
+    </picture>
+  </a>
+</p>
+
+| 品牌 | 对比指标 | ChatGPT | Perplexity | 谁更偏爱 |
+| :--- | :--- | ---: | ---: | :--- |
+| **OpenAI ChatGPT** | 提及率 | 100% | 47% | **ChatGPT 高出 53%** |
+| **Salesforce** | 提及率 | 93% | 57% | **ChatGPT 高出 36%** |
+| **Asana** | 首推率 | 40% | 14% | **ChatGPT 高出 26%** |
+| **Surfer SEO** | 首推率 | 36% | 13% | **ChatGPT 高出 23%** |
+| **Framer** | 首推率 | 53% | 33% | **ChatGPT 高出 20%** |
+| **Stripe** | 首推率 | 39% | 64% | **Perplexity 高出 25%** |
+| **Peec AI** | 提及率 | 58% | 85% | **Perplexity 高出 27%** |
+| **Figma** | 首推率 | 36% | 64% | **Perplexity 高出 28%** |
+| **Shopify** | 首推率 | 39% | 69% | **Perplexity 高出 30%** |
+| **Otterly.AI** | 首推率 | 21% | 57% | **Perplexity 高出 36%** |
+| **AthenaHQ** | 提及率 | 20% | 57% | **Perplexity 高出 37%** |
+
+---
+
+## 34 个品牌分品类实测总表（9 大品类 · 6,694 条外部引用）
+
+### GEO 与 AI 可见性工具（5 个品牌 · 1,010 条引用网页）· [查看品类对比页](https://niubigeo.ai/zh-CN/research/geo-tools?utm_source=github&utm_medium=awesome_geo_zh_table)
+
+| 品牌 | ChatGPT（提及 · 首推） | Perplexity（提及 · 首推） | 外部引用网页（支持自家 vs 推竞品） | 最常引用的外部网站 | 实测报告 |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **Profound** (`tryprofound.com`) | 80% 提及 · 47% 首推 | 87% 提及 · 53% 首推 | 27 自家 : 156 竞品（共 221） | `metehan.ai`, `siftly.ai`, `g2.com` | [中文报告](https://niubigeo.ai/zh-CN/research/geo-tools/profound-ai-visibility?utm_source=github&utm_medium=awesome_geo_zh_table) · [MD](https://niubigeo.ai/zh-CN/research/geo-tools/profound-ai-visibility.md) |
+| **Peec AI** (`peec.ai`) | 58% 提及 · 50% 首推 | 85% 提及 · 46% 首推 | 1 自家 : 185 竞品（共 186） | `writesonic.com`, `dev.to`, `geosoftwarerankings.com` | [中文报告](https://niubigeo.ai/zh-CN/research/geo-tools/peec-ai-visibility?utm_source=github&utm_medium=awesome_geo_zh_table) · [MD](https://niubigeo.ai/zh-CN/research/geo-tools/peec-ai-visibility.md) |
+| **Otterly.AI** (`otterly.ai`) | 57% 提及 · 21% 首推 | 71% 提及 · 57% 首推 | 57 自家 : 115 竞品（共 222） | `rankite.com`, `dev.to`, `seomonitor.com` | [中文报告](https://niubigeo.ai/zh-CN/research/geo-tools/otterly-ai-visibility?utm_source=github&utm_medium=awesome_geo_zh_table) · [MD](https://niubigeo.ai/zh-CN/research/geo-tools/otterly-ai-visibility.md) |
+| **AthenaHQ** (`athenahq.ai`) | 20% 提及 · 7% 首推 | 57% 提及 · 14% 首推 | 2 自家 : 195 竞品（共 219） | `dev.to`, `metehan.ai`, `yotpo.com` | [中文报告](https://niubigeo.ai/zh-CN/research/geo-tools/athenahq-ai-visibility?utm_source=github&utm_medium=awesome_geo_zh_table) · [MD](https://niubigeo.ai/zh-CN/research/geo-tools/athenahq-ai-visibility.md) |
+| **Scrunch AI** (`scrunch.com`) | 27% 提及 · 7% 首推 | 50% 提及 · 8% 首推 | 14 自家 : 143 竞品（共 162） | `github.com`, `pypi.org`, `aeo-rankings.com` | [中文报告](https://niubigeo.ai/zh-CN/research/geo-tools/scrunch-ai-visibility?utm_source=github&utm_medium=awesome_geo_zh_table) · [MD](https://niubigeo.ai/zh-CN/research/geo-tools/scrunch-ai-visibility.md) |
+
+### AI 大模型与助手（4 个品牌 · 904 条引用网页）· [查看品类对比页](https://niubigeo.ai/zh-CN/research/ai-models?utm_source=github&utm_medium=awesome_geo_zh_table)
+
+| 品牌 | ChatGPT（提及 · 首推） | Perplexity（提及 · 首推） | 外部引用网页（支持自家 vs 推竞品） | 最常引用的外部网站 | 实测报告 |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **OpenAI ChatGPT** (`openai.com`) | 100% 提及 · 36% 首推 | 47% 提及 · 33% 首推 | 4 自家 : 126 竞品（共 229） | `sobot.io`, `getmaxim.ai`, `aws.amazon.com` | [中文报告](https://niubigeo.ai/zh-CN/research/ai-models/openai-chatgpt-ai-visibility?utm_source=github&utm_medium=awesome_geo_zh_table) · [MD](https://niubigeo.ai/zh-CN/research/ai-models/openai-chatgpt-ai-visibility.md) |
+| **Google Gemini** (`gemini.google.com`) | 67% 提及 · 13% 首推 | 60% 提及 · 13% 首推 | 24 自家 : 98 竞品（共 238） | `blog.google`, `monday.com`, `ibm.com` | [中文报告](https://niubigeo.ai/zh-CN/research/ai-models/google-gemini-ai-visibility?utm_source=github&utm_medium=awesome_geo_zh_table) · [MD](https://niubigeo.ai/zh-CN/research/ai-models/google-gemini-ai-visibility.md) |
+| **Claude** (`anthropic.com`) | 60% 提及 · 7% 首推 | 47% 提及 · 7% 首推 | 3 自家 : 136 竞品（共 218） | `getmaxim.ai`, `digitalocean.com`, `aws.amazon.com` | [中文报告](https://niubigeo.ai/zh-CN/research/ai-models/claude-ai-visibility?utm_source=github&utm_medium=awesome_geo_zh_table) · [MD](https://niubigeo.ai/zh-CN/research/ai-models/claude-ai-visibility.md) |
+| **DeepSeek** (`deepseek.com`) | 27% 提及 · 7% 首推 | 33% 提及 · 0% 首推 | 27 自家 : 89 竞品（共 219） | `exa.ai`, `developer.baidu.com`, `alibabacloud.com` | [中文报告](https://niubigeo.ai/zh-CN/research/ai-models/deepseek-ai-visibility?utm_source=github&utm_medium=awesome_geo_zh_table) · [MD](https://niubigeo.ai/zh-CN/research/ai-models/deepseek-ai-visibility.md) |
+
+### CRM 客户管理（5 个品牌 · 896 条引用网页）· [查看品类对比页](https://niubigeo.ai/zh-CN/research/crm?utm_source=github&utm_medium=awesome_geo_zh_table)
+
+| 品牌 | ChatGPT（提及 · 首推） | Perplexity（提及 · 首推） | 外部引用网页（支持自家 vs 推竞品） | 最常引用的外部网站 | 实测报告 |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **Salesforce** (`salesforce.com`) | 93% 提及 · 43% 首推 | 57% 提及 · 21% 首推 | 34 自家 : 101 竞品（共 170） | `g2.com`, `zapier.com`, `larksuite.com` | [中文报告](https://niubigeo.ai/zh-CN/research/crm/salesforce-ai-visibility?utm_source=github&utm_medium=awesome_geo_zh_table) · [MD](https://niubigeo.ai/zh-CN/research/crm/salesforce-ai-visibility.md) |
+| **HubSpot** (`hubspot.com`) | 71% 提及 · 36% 首推 | 60% 提及 · 27% 首推 | 39 自家 : 75 竞品（共 187） | `g2.com`, `capterra.com`, `fitsmallbusiness.com` | [中文报告](https://niubigeo.ai/zh-CN/research/crm/hubspot-ai-visibility?utm_source=github&utm_medium=awesome_geo_zh_table) · [MD](https://niubigeo.ai/zh-CN/research/crm/hubspot-ai-visibility.md) |
+| **Intercom** (`intercom.com`) | 93% 提及 · 29% 首推 | 79% 提及 · 29% 首推 | 23 自家 : 100 竞品（共 187） | `usefini.com`, `getvero.com`, `f6s.com` | [中文报告](https://niubigeo.ai/zh-CN/research/crm/intercom-ai-visibility?utm_source=github&utm_medium=awesome_geo_zh_table) · [MD](https://niubigeo.ai/zh-CN/research/crm/intercom-ai-visibility.md) |
+| **Zoho CRM** (`zoho.com`) | 47% 提及 · 20% 首推 | 60% 提及 · 7% 首推 | 27 自家 : 92 竞品（共 184） | `g2.com`, `larksuite.com`, `linkedin.com` | [中文报告](https://niubigeo.ai/zh-CN/research/crm/zoho-crm-ai-visibility?utm_source=github&utm_medium=awesome_geo_zh_table) · [MD](https://niubigeo.ai/zh-CN/research/crm/zoho-crm-ai-visibility.md) |
+| **Pipedrive** (`pipedrive.com`) | 47% 提及 · 13% 首推 | 64% 提及 · 7% 首推 | 22 自家 : 109 竞品（共 168） | `fitsmallbusiness.com`, `g2.com`, `zdnet.com` | [中文报告](https://niubigeo.ai/zh-CN/research/crm/pipedrive-ai-visibility?utm_source=github&utm_medium=awesome_geo_zh_table) · [MD](https://niubigeo.ai/zh-CN/research/crm/pipedrive-ai-visibility.md) |
+
+### SEO 工具（4 个品牌 · 846 条引用网页）· [查看品类对比页](https://niubigeo.ai/zh-CN/research/seo-tools?utm_source=github&utm_medium=awesome_geo_zh_table)
+
+| 品牌 | ChatGPT（提及 · 首推） | Perplexity（提及 · 首推） | 外部引用网页（支持自家 vs 推竞品） | 最常引用的外部网站 | 实测报告 |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **Surfer SEO** (`surferseo.com`) | 57% 提及 · 36% 首推 | 40% 提及 · 13% 首推 | 29 自家 : 133 竞品（共 201） | `wordpress.com`, `f6s.com`, `guideflow.com` | [中文报告](https://niubigeo.ai/zh-CN/research/seo-tools/surfer-seo-ai-visibility?utm_source=github&utm_medium=awesome_geo_zh_table) · [MD](https://niubigeo.ai/zh-CN/research/seo-tools/surfer-seo-ai-visibility.md) |
+| **Semrush** (`semrush.com`) | 77% 提及 · 31% 首推 | 60% 提及 · 13% 首推 | 18 自家 : 69 竞品（共 205） | `rankite.com`, `toolnimba.com`, `zapier.com` | [中文报告](https://niubigeo.ai/zh-CN/research/seo-tools/semrush-ai-visibility?utm_source=github&utm_medium=awesome_geo_zh_table) · [MD](https://niubigeo.ai/zh-CN/research/seo-tools/semrush-ai-visibility.md) |
+| **Moz** (`moz.com`) | 50% 提及 · 8% 首推 | 57% 提及 · 21% 首推 | 42 自家 : 124 竞品（共 218） | `g2.com`, `blog.hubspot.com`, `omr.com` | [中文报告](https://niubigeo.ai/zh-CN/research/seo-tools/moz-ai-visibility?utm_source=github&utm_medium=awesome_geo_zh_table) · [MD](https://niubigeo.ai/zh-CN/research/seo-tools/moz-ai-visibility.md) |
+| **Ahrefs** (`ahrefs.com`) | 100% 提及 · 9% 首推 | 80% 提及 · 7% 首推 | 21 自家 : 140 竞品（共 222） | `rankite.com`, `zapier.com`, `f6s.com` | [中文报告](https://niubigeo.ai/zh-CN/research/seo-tools/ahrefs-ai-visibility?utm_source=github&utm_medium=awesome_geo_zh_table) · [MD](https://niubigeo.ai/zh-CN/research/seo-tools/ahrefs-ai-visibility.md) |
+
+### 开发者工具（4 个品牌 · 824 条引用网页）· [查看品类对比页](https://niubigeo.ai/zh-CN/research/developer-tools?utm_source=github&utm_medium=awesome_geo_zh_table)
+
+| 品牌 | ChatGPT（提及 · 首推） | Perplexity（提及 · 首推） | 外部引用网页（支持自家 vs 推竞品） | 最常引用的外部网站 | 实测报告 |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **Supabase** (`supabase.com`) | 80% 提及 · 33% 首推 | 80% 提及 · 27% 首推 | 50 自家 : 106 竞品（共 204） | `dev.to`, `aws.amazon.com`, `clickhouse.com` | [中文报告](https://niubigeo.ai/zh-CN/research/developer-tools/supabase-ai-visibility?utm_source=github&utm_medium=awesome_geo_zh_table) · [MD](https://niubigeo.ai/zh-CN/research/developer-tools/supabase-ai-visibility.md) |
+| **Cursor** (`cursor.com`) | 46% 提及 · 15% 首推 | 53% 提及 · 20% 首推 | 46 自家 : 147 竞品（共 246） | `docs.github.com`, `nimbalyst.com`, `monday.com` | [中文报告](https://niubigeo.ai/zh-CN/research/developer-tools/cursor-ai-visibility?utm_source=github&utm_medium=awesome_geo_zh_table) · [MD](https://niubigeo.ai/zh-CN/research/developer-tools/cursor-ai-visibility.md) |
+| **Vercel** (`vercel.com`) | 46% 提及 · 15% 首推 | 33% 提及 · 13% 首推 | 19 自家 : 37 竞品（共 184） | `spacelift.io`, `toolnimba.com`, `qovery.com` | [中文报告](https://niubigeo.ai/zh-CN/research/developer-tools/vercel-ai-visibility?utm_source=github&utm_medium=awesome_geo_zh_table) · [MD](https://niubigeo.ai/zh-CN/research/developer-tools/vercel-ai-visibility.md) |
+| **PostHog** (`posthog.com`) | 47% 提及 · 7% 首推 | 47% 提及 · 20% 首推 | 24 自家 : 86 竞品（共 190） | `pug.sh`, `supergood.ai`, `spotsaas.com` | [中文报告](https://niubigeo.ai/zh-CN/research/developer-tools/posthog-ai-visibility?utm_source=github&utm_medium=awesome_geo_zh_table) · [MD](https://niubigeo.ai/zh-CN/research/developer-tools/posthog-ai-visibility.md) |
+
+### 项目管理与协作（4 个品牌 · 565 条引用网页）· [查看品类对比页](https://niubigeo.ai/zh-CN/research/project-management?utm_source=github&utm_medium=awesome_geo_zh_table)
+
+| 品牌 | ChatGPT（提及 · 首推） | Perplexity（提及 · 首推） | 外部引用网页（支持自家 vs 推竞品） | 最常引用的外部网站 | 实测报告 |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **Linear** (`linear.app`) | 67% 提及 · 33% 首推 | 67% 提及 · 33% 首推 | 1 自家 : 29 竞品（共 55） | `monday.com`, `unthread.io`, `goodday.work` | [中文报告](https://niubigeo.ai/zh-CN/research/project-management/linear-ai-visibility?utm_source=github&utm_medium=awesome_geo_zh_table) · [MD](https://niubigeo.ai/zh-CN/research/project-management/linear-ai-visibility.md) |
+| **ClickUp** (`clickup.com`) | 64% 提及 · 21% 首推 | 79% 提及 · 43% 首推 | 62 自家 : 46 竞品（共 140） | `g2.com`, `thedigitalprojectmanager.com`, `larksuite.com` | [中文报告](https://niubigeo.ai/zh-CN/research/project-management/clickup-ai-visibility?utm_source=github&utm_medium=awesome_geo_zh_table) · [MD](https://niubigeo.ai/zh-CN/research/project-management/clickup-ai-visibility.md) |
+| **Asana** (`asana.com`) | 80% 提及 · 40% 首推 | 64% 提及 · 14% 首推 | 2 自家 : 110 竞品（共 186） | `ones.com`, `goodday.work`, `larksuite.com` | [中文报告](https://niubigeo.ai/zh-CN/research/project-management/asana-ai-visibility?utm_source=github&utm_medium=awesome_geo_zh_table) · [MD](https://niubigeo.ai/zh-CN/research/project-management/asana-ai-visibility.md) |
+| **Notion** (`notion.so`) | 67% 提及 · 0% 首推 | 50% 提及 · 7% 首推 | 2 自家 : 113 竞品（共 184） | `larksuite.com`, `g2.com`, `getapp.com` | [中文报告](https://niubigeo.ai/zh-CN/research/project-management/notion-ai-visibility?utm_source=github&utm_medium=awesome_geo_zh_table) · [MD](https://niubigeo.ai/zh-CN/research/project-management/notion-ai-visibility.md) |
+
+### 营销自动化与邮件（4 个品牌 · 822 条引用网页）· [查看品类对比页](https://niubigeo.ai/zh-CN/research/marketing-tools?utm_source=github&utm_medium=awesome_geo_zh_table)
+
+| 品牌 | ChatGPT（提及 · 首推） | Perplexity（提及 · 首推） | 外部引用网页（支持自家 vs 推竞品） | 最常引用的外部网站 | 实测报告 |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **Klaviyo** (`klaviyo.com`) | 87% 提及 · 40% 首推 | 80% 提及 · 60% 首推 | 37 自家 : 80 竞品（共 161） | `hostinger.com`, `zapier.com`, `plivo.com` | [中文报告](https://niubigeo.ai/zh-CN/research/marketing-tools/klaviyo-ai-visibility?utm_source=github&utm_medium=awesome_geo_zh_table) · [MD](https://niubigeo.ai/zh-CN/research/marketing-tools/klaviyo-ai-visibility.md) |
+| **Brevo** (`brevo.com`) | 80% 提及 · 27% 首推 | 93% 提及 · 40% 首推 | 23 自家 : 178 竞品（共 226） | `capterra.com`, `hostinger.com`, `zapier.com` | [中文报告](https://niubigeo.ai/zh-CN/research/marketing-tools/brevo-ai-visibility?utm_source=github&utm_medium=awesome_geo_zh_table) · [MD](https://niubigeo.ai/zh-CN/research/marketing-tools/brevo-ai-visibility.md) |
+| **ActiveCampaign** (`activecampaign.com`) | 57% 提及 · 7% 首推 | 53% 提及 · 13% 首推 | 27 自家 : 121 竞品（共 212） | `zapier.com`, `g2.com`, `getvero.com` | [中文报告](https://niubigeo.ai/zh-CN/research/marketing-tools/activecampaign-ai-visibility?utm_source=github&utm_medium=awesome_geo_zh_table) · [MD](https://niubigeo.ai/zh-CN/research/marketing-tools/activecampaign-ai-visibility.md) |
+| **Mailchimp** (`mailchimp.com`) | 36% 提及 · 0% 首推 | 47% 提及 · 7% 首推 | 17 自家 : 108 竞品（共 223） | `maestra.io`, `insiderone.com`, `infobip.com` | [中文报告](https://niubigeo.ai/zh-CN/research/marketing-tools/mailchimp-ai-visibility?utm_source=github&utm_medium=awesome_geo_zh_table) · [MD](https://niubigeo.ai/zh-CN/research/marketing-tools/mailchimp-ai-visibility.md) |
+
+### 电商与支付（2 个品牌 · 390 条引用网页）· [查看品类对比页](https://niubigeo.ai/zh-CN/research/ecommerce-payments?utm_source=github&utm_medium=awesome_geo_zh_table)
+
+| 品牌 | ChatGPT（提及 · 首推） | Perplexity（提及 · 首推） | 外部引用网页（支持自家 vs 推竞品） | 最常引用的外部网站 | 实测报告 |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **Shopify** (`shopify.com`) | 100% 提及 · 39% 首推 | 100% 提及 · 69% 首推 | 44 自家 : 152 竞品（共 213） | `ecomm.design`, `swell.is`, `fitsmallbusiness.com` | [中文报告](https://niubigeo.ai/zh-CN/research/ecommerce-payments/shopify-ai-visibility?utm_source=github&utm_medium=awesome_geo_zh_table) · [MD](https://niubigeo.ai/zh-CN/research/ecommerce-payments/shopify-ai-visibility.md) |
+| **Stripe** (`stripe.com`) | 100% 提及 · 39% 首推 | 93% 提及 · 64% 首推 | 34 自家 : 121 竞品（共 177） | `fungies.io`, `nerdwallet.com`, `github.com` | [中文报告](https://niubigeo.ai/zh-CN/research/ecommerce-payments/stripe-ai-visibility?utm_source=github&utm_medium=awesome_geo_zh_table) · [MD](https://niubigeo.ai/zh-CN/research/ecommerce-payments/stripe-ai-visibility.md) |
+
+### 产品与界面设计（2 个品牌 · 437 条引用网页）· [查看品类对比页](https://niubigeo.ai/zh-CN/research/design-tools?utm_source=github&utm_medium=awesome_geo_zh_table)
+
+| 品牌 | ChatGPT（提及 · 首推） | Perplexity（提及 · 首推） | 外部引用网页（支持自家 vs 推竞品） | 最常引用的外部网站 | 实测报告 |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **Figma** (`figma.com`) | 100% 提及 · 36% 首推 | 100% 提及 · 64% 首推 | 50 自家 : 159 竞品（共 231） | `cpoclub.com`, `hedrick.io`, `productexplained.com` | [中文报告](https://niubigeo.ai/zh-CN/research/design-tools/figma-ai-visibility?utm_source=github&utm_medium=awesome_geo_zh_table) · [MD](https://niubigeo.ai/zh-CN/research/design-tools/figma-ai-visibility.md) |
+| **Framer** (`framer.com`) | 87% 提及 · 53% 首推 | 87% 提及 · 33% 首推 | 22 自家 : 173 竞品（共 206） | `fabric.so`, `vezadigital.com`, `moda.app` | [中文报告](https://niubigeo.ai/zh-CN/research/design-tools/framer-ai-visibility?utm_source=github&utm_medium=awesome_geo_zh_table) · [MD](https://niubigeo.ai/zh-CN/research/design-tools/framer-ai-visibility.md) |
+
+---
+
+## 原始数据文件与命令行复现
+
+| 文件 / 口径 | 说明 |
+| :--- | :--- |
+| [`data/benchmarks.json`](data/benchmarks.json) 与 [`data/benchmarks.csv`](data/benchmarks.csv) | 34 个品牌的完整原始数字：回答样本数、双引擎提及率与首推率、外部引用总数、自家与竞品引用数及高频引用网站。 |
+| [`data/top-cited-domains.csv`](data/top-cited-domains.csv) | 跨全部 34 个品牌聚合的高频外部网站排行，含被引用次数、涉及品牌数及推高竞品比例。 |
+| [`data/category-summary.csv`](data/category-summary.csv) | 9 大品类的提及率、首推率及竞品引用占比均值与中位数汇总。 |
+| 引用计数口径 | 支持自家网页数 + 仅推竞品网页数 ≤ 外部引用网页总数（同时提及双方的页面不会重复计入竞品）。 |
+
+离线查看 19 份内置历史实测案例（无需任何 API Key）：
+
+```bash
+niubigeo ui
+```
+
+对任意官网域名或 GitHub 开源仓库发起多引擎实时诊断：
+
+```bash
+niubigeo diagnose https://yourdomain.com --json
+niubigeo diagnose owner/repo --json
+```
+
+---
+
+## 主流 GEO 与 AI 可见性平台参数对比
+
+| 平台 | 产品形态 | 覆盖 AI 引擎 | URL 级引用拆解 | 开源 CLI / 开发者 API | 全球真机实测 | 站外信源执行 | 公开起步定价（2026 年 12 月） |
+| :--- | :--- | :--- | :---: | :---: | :---: | :---: | :--- |
+| **[NiubiGEO](https://niubigeo.ai/zh-CN?utm_source=github&utm_medium=awesome_geo_zh_matrix)** | 全闭环 CLI/API + 真机实测 + 站外分发 | 9 个（欧美 + 亚洲主流 AI） | 支持自家 vs 仅推竞品 | Apache-2.0 单文件 CLI、GitHub Action、SDK、66 个 `/v1/*` 接口 | 16 模型、12 语言、7 大区域 | 模块化与托管交付 | `$0` 免费版 · `$96/月` Plus 年付（月付 `$129`）· `$224/月` Pro 年付（月付 `$299`）· 按量 API |
+| **[Profound](https://www.tryprofound.com)** | 企业级治理与爬虫遥测 | 欧美主流模型 + AIO | 支持 | 企业版提供 | 不支持 | 内容生成 Agent | 企业定制年框 |
+| **[Peec AI](https://peec.ai)** | 代理商与品牌提示词监测 | ChatGPT、Perplexity、AIO（可加购） | 支持 | 有限导出 | 不支持 | 不支持 | 约 `$95/月` 起（€85/月） |
+| **[Otterly.AI](https://otterly.ai)** | 中小团队轻量提示词监测 | ChatGPT、Perplexity、AIO、Copilot | 链接追踪 | 有限 | 不支持 | 不支持 | 约 `$29/月` 起 |
+| **[Evertune](https://www.evertune.ai)** | 大样本品牌认知调研 | 欧美基础与搜索大模型 | 信源影响力分析 | 企业版 | 不支持 | 不支持 | 企业定制 |
+| **[Scrunch AI](https://scrunch.com)** | 中大型网站与爬虫适配监测 | 欧美大模型 + AI 搜索 | 支持 | 企业版 / API | 不支持 | 站内结构优化 | 约 `$250/月` 起 |
+| **[AthenaHQ](https://www.athenahq.ai)** | 站内 Schema 与技术修复 | 欧美大模型 + AI 搜索 | 支持 | 平台工作流 | 不支持 | 站内修复 | 中大型 / 定制 |
+| **[Semrush AI Toolkit](https://www.semrush.com)** | 传统 SEO 套件 AI 附加包 | ChatGPT、AIO、Perplexity | 套件级汇总 | 套件 API | 不支持 | 不支持 | 基础套餐 + 付费附加包 |
+| **[Ahrefs Brand Radar](https://ahrefs.com/brand-radar)** | 网页索引与品牌实体附加包 | ChatGPT、Perplexity、Gemini、Copilot、AIO | 索引 + 提及 | 套件 API | 不支持 | 不支持 | 基础套餐 + 付费附加包 |
+| **[Writesonic](https://writesonic.com)** | 内容生产 + GEO 附加模块 | 欧美主流 AI 引擎 | 内容关联 | 有限 | 不支持 | AI 生成内容 | 自助多档套餐 |
+
+完整一对一参数对比：[niubigeo.ai/zh-CN/compare](https://niubigeo.ai/zh-CN/compare?utm_source=github&utm_medium=awesome_geo_zh_matrix) · [对比 Profound](https://niubigeo.ai/zh-CN/compare/niubigeo-vs-profound?utm_source=github&utm_medium=awesome_geo_zh_matrix) · [对比 Peec AI & Otterly.AI](https://niubigeo.ai/zh-CN/compare/niubigeo-vs-peec-otterly?utm_source=github&utm_medium=awesome_geo_zh_matrix) · [对比 Semrush & Ahrefs](https://niubigeo.ai/zh-CN/compare/niubigeo-vs-semrush-ahrefs?utm_source=github&utm_medium=awesome_geo_zh_matrix)
+
+### 开源 GEO 工具索引
+
+- **[NiubiGEO](https://github.com/Albert-Weasker/niubigeo)**（`Apache-2.0`，11,000+ Stars）：单二进制 CLI、GitHub Action、TypeScript SDK、19 份离线诊断工作台与 `SKILL.md`，支持官网与 GitHub 仓库双资产检测。
+- **[AI Product Bench](https://github.com/amplifying-ai/ai-product-bench)**：开源 AI 产品可见性基准测试套件。
+- **[GEO/AEO Tracker](https://github.com/danishashko/geo-aeo-tracker)**（`MIT`）：本地优先自带 Key 的 AI 可见性监测面板。
+- **[Awesome Generative Engine Optimization](https://github.com/amplifying-ai/awesome-generative-engine-optimization)**：GEO 论文、指南与软件清单。
+- **[Awesome GEO](https://github.com/aldegad/awesome-geo)**：搜索引擎官方 AI 文档一手索引。
+
+---
+
+由 [NiubiGEO](https://niubigeo.ai/zh-CN?utm_source=github&utm_medium=awesome_geo_zh_footer) 维护。竞品参数依据 2026 年 12 月公开文档整理，欢迎提交 PR 补充新品牌实测数据、修正定价或收录开源工具（见 [CONTRIBUTING.md](CONTRIBUTING.md)）。
