@@ -1,31 +1,26 @@
 rank,domain,source_type,total_citations,brands_count,categories_count,rival_citations,brand_citations,rival_share_pct,sample_brands
-1,g2.com,B2B Review Directory,99,14,7,82,17,82.8,PostHog; HubSpot; Salesforce; Pipedrive; Zoho CRM
-2,dev.to,Developer Community,86,11,5,86,0,100,Supabase; Claude; Peec AI; Otterly.AI; AthenaHQ
-3,zapier.com,SaaS Editorial Roundups,55,10,4,55,0,100,HubSpot; Salesforce; Ahrefs; Semrush; Moz
-4,larksuite.com,Vendor Comparison Hub,53,7,2,48,5,90.6,HubSpot; Salesforce; Zoho CRM; Notion; ClickUp
-5,aws.amazon.com,Cloud & Official Docs,34,6,2,30,0,88.2,Supabase; PostHog; OpenAI ChatGPT; Claude; Google Gemini
-6,rankite.com,SaaS Comparison Site,30,5,3,30,0,100,Ahrefs; Semrush; Peec AI; Otterly.AI; Canva
-7,thedigitalprojectmanager.com,Vertical Review Media,30,4,1,25,5,83.3,Notion; ClickUp; Asana; Monday.com
-8,fitsmallbusiness.com,SMB Review Media,29,3,2,29,0,100,HubSpot; Pipedrive; Shopify
-9,spacelift.io,Technical Vendor Blog,27,1,1,27,0,100,Vercel
-10,github.com,Open-Source Ecosystem,26,5,4,17,0,65.4,Linear; Notion; Scrunch AI; Stripe; Datadog
-11,capterra.com,B2B Review Directory,25,4,3,21,0,84,HubSpot; Pipedrive; Surfer SEO; Brevo
-12,goodday.work,Vendor Comparison Hub,24,4,1,19,5,79.2,Linear; ClickUp; Asana; Monday.com
-13,monday.com,Vendor Comparison Hub,23,3,3,23,0,100,Linear; Google Gemini; Cursor
-14,guideflow.com,Vendor Roundup Blog,20,5,2,20,0,100,Ahrefs; Semrush; Moz; Surfer SEO; Scrunch AI
-15,toolnimba.com,AI Tool Directory,19,3,3,19,0,100,Semrush; Vercel; Klaviyo
-16,ones.com,Vendor Comparison Hub,19,2,2,19,0,100,Asana; Zendesk
-17,f6s.com,Startup Directory,17,3,2,7,6,41.2,Ahrefs; Surfer SEO; Intercom
-18,getmaxim.ai,AI Engineering Blog,16,2,1,16,0,100,OpenAI ChatGPT; Claude
-19,wordpress.com,CMS & Plugin Ecosystem,16,2,2,16,0,100,Surfer SEO; Writesonic
-20,hostinger.com,Web Hosting Editorial,15,3,2,15,0,100,Klaviyo; Brevo; Writesonic
-21,linkedin.com,Third-Party Web Source,14,4,3,10,4,71.4,PostHog; Salesforce; Zoho CRM; Canva
-22,reddit.com,Third-Party Web Source,14,1,1,14,0,100,Bazzly
-23,usefini.com,Vendor Comparison Hub,14,1,1,14,0,100,Intercom
-24,parse.gl,Third-Party Web Source,13,3,2,13,0,100,Stripe; Cloudflare; Paddle
-25,metehan.ai,Practitioner Research Blog,13,2,1,13,0,100,Profound; AthenaHQ
-26,blog.google,Official Engine Docs,13,1,1,0,13,0,Google Gemini
-27,techrepublic.com,Third-Party Web Source,12,3,1,12,0,100,Linear; Asana; Monday.com
-28,ibm.com,Enterprise Tech Docs,12,2,2,6,6,50,Google Gemini; Cursor
-29,docs.github.com,Third-Party Web Source,12,1,1,12,0,100,Cursor
-30,cysoro.com,Third-Party Web Source,11,2,2,11,0,100,Peec AI; Cloudflare
+1,dev.to,Developer Community,115,15,6,109,6,94.8,Peec AI; Otterly.AI; AthenaHQ; Writesonic; Evertune
+2,g2.com,B2B Review Directory,109,16,7,92,17,84.4,Profound; Zendesk; Salesforce; HubSpot; Zoho CRM
+3,larksuite.com,Vendor Comparison Hub,64,8,2,59,5,92.2,Salesforce; HubSpot; Zoho CRM; Monday.com; Jira
+4,github.com,Open-Source Ecosystem,62,9,5,27,26,43.5,Scrunch AI; Screaming Frog; n8n; Sentry; Datadog
+5,zapier.com,SaaS Editorial Roundups,59,11,5,55,0,93.2,Scrunch AI; Salesforce; HubSpot; Intercom; Semrush
+6,thedigitalprojectmanager.com,Vertical Review Media,38,6,2,28,10,73.7,Monday.com; Jira; ClickUp; Asana; Notion
+7,rankite.com,SaaS Comparison Site,35,6,4,30,5,85.7,Peec AI; Otterly.AI; Semrush; Ahrefs; WooCommerce
+8,aws.amazon.com,Cloud & Official Docs,34,6,2,30,0,88.2,OpenAI ChatGPT; Google Gemini; Claude; Cloudflare; Supabase
+9,ones.com,Vendor Comparison Hub,34,3,3,34,0,100,Zendesk; n8n; Asana
+10,fitsmallbusiness.com,SMB Review Media,29,3,2,29,0,100,HubSpot; Pipedrive; Shopify
+11,msn.com,News & Business Portal,27,3,2,27,0,100,Writesonic; Perplexity; Grok
+12,spacelift.io,Technical Vendor Blog,27,1,1,27,0,100,Vercel
+13,capterra.com,B2B Review Directory,25,4,3,21,0,84,HubSpot; Pipedrive; Surfer SEO; Brevo
+14,goodday.work,Vendor Comparison Hub,24,4,1,19,5,79.2,Monday.com; Linear; ClickUp; Asana
+15,monday.com,Vendor Comparison Hub,23,3,3,23,0,100,Google Gemini; Cursor; Linear
+16,arxiv.org,Preprint Research Archive,22,2,2,22,0,100,Evertune; Grok
+17,guideflow.com,Vendor Roundup Blog,20,5,2,20,0,100,Scrunch AI; Surfer SEO; Semrush; Moz; Ahrefs
+18,toolnimba.com,AI Tool Directory,19,3,3,19,0,100,Semrush; Vercel; Klaviyo
+19,hostinger.com,Web Hosting Editorial,18,4,3,18,0,100,Writesonic; Klaviyo; Brevo; WooCommerce
+20,f6s.com,Startup Directory,17,3,2,7,6,41.2,Intercom; Surfer SEO; Ahrefs
+21,builtin.com,Tech Industry Media,16,3,3,6,0,37.5,Evertune; Jira; Adyen
+22,getmaxim.ai,AI Engineering Blog,16,2,1,16,0,100,OpenAI ChatGPT; Claude
+23,wordpress.com,CMS & Plugin Ecosystem,16,2,2,16,0,100,Writesonic; Surfer SEO
+24,linkedin.com,Professional Network,14,4,3,10,4,71.4,Salesforce; Zoho CRM; Canva
+25,repocloud.io,Cloud & Open-Source Blog,14,2,1,14,0,100,n8n; Sentry

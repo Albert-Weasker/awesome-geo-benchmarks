@@ -1,10 +1,10 @@
 sector_code,category_slug,category_name,brands,evaluated_responses,mean_mention_pct,median_mention_pct,mean_top1_pct,median_top1_pct,total_cited_urls,total_brand_urls,total_rival_urls,mean_rival_pressure_pct
 GEO,geo-tools,GEO Tools,7,198,49.3,37.9,24.1,10.3,1485,101,1143,78.2
-LLM,ai-models,AI Models,5,147,61.7,63.3,17.3,13.3,1138,99,618,54.3
-CRM,crm,CRM & Support,6,169,71.8,70.2,27.2,29.8,1068,175,619,58.4
-SEO,seo-tools,SEO Tools,4,109,64.6,60.9,17.1,18.4,846,110,466,55.0
-DEV,developer-tools,Developer Tools,6,174,68.2,65.0,28.4,18.9,1196,180,655,54.3
-PM,project-management,Project Management,5,119,71.6,71.4,26.7,32.1,702,79,391,54.8
-MKT,marketing-tools,Marketing Tools,5,145,53.3,55.2,19.4,10.3,999,106,611,60.8
-COM,ecommerce-payments,Commerce & Payments,3,81,97.6,96.4,51.9,51.9,535,87,379,71.0
-DSN,design-tools,Design & Collaboration,4,114,95.7,98.1,46.8,46.6,866,155,628,72.7
+LLM,ai-models,AI Models,6,177,61.9,63.3,17.7,16.6,1476,197,769,52.7
+CRM,crm,CRM & Support,7,198,72.9,75,27.8,31,1268,198,747,59.2
+SEO,seo-tools,SEO Tools,5,139,71.0,67.9,22.4,21.4,1069,189,541,50.7
+DEV,developer-tools,Developer Tools,8,230,75.3,86.7,30.6,25.0,1596,308,863,55.0
+PM,project-management,Project Management,6,146,75.8,71.9,27.8,32.7,839,107,446,52.4
+MKT,marketing-tools,Marketing Tools,6,173,59.9,69.2,27.5,21.8,1188,136,766,64.3
+COM,ecommerce-payments,Commerce & Payments,5,137,96.4,96.4,49.7,51.9,917,144,614,67.1
+DSN,design-tools,Design & Collaboration,5,142,95.9,96.4,47.4,50,1029,203,743,72.3
