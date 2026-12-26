@@ -1,13 +1,13 @@
 {
   "summary": {
-    "total_brands": 55,
+    "total_brands": 65,
     "total_categories": 9,
-    "evaluated_responses": 1540,
-    "total_cited_urls": 10867,
-    "total_brand_supporting_urls": 1583,
-    "total_competitor_supporting_urls": 6632,
-    "aggregate_rival_pressure_pct": 61,
-    "aggregate_brand_support_pct": 14.6
+    "evaluated_responses": 1821,
+    "total_cited_urls": 12595,
+    "total_brand_supporting_urls": 1997,
+    "total_competitor_supporting_urls": 7637,
+    "aggregate_rival_pressure_pct": 60.6,
+    "aggregate_brand_support_pct": 15.9
   },
   "categories": [
     {
@@ -50,30 +50,30 @@
       "total_cited_urls": 1069,
       "brand_supporting_urls": 189,
       "competitor_supporting_urls": 541,
-      "avg_mention_pct": 71,
+      "avg_mention_pct": 71.0,
       "avg_top1_pct": 22.4,
       "category_url": "https://niubigeo.ai/research/seo-tools"
     },
     {
       "slug": "developer-tools",
       "name": "Developer Tools",
-      "brand_count": 8,
-      "total_cited_urls": 1596,
-      "brand_supporting_urls": 308,
-      "competitor_supporting_urls": 863,
-      "avg_mention_pct": 75.3,
-      "avg_top1_pct": 30.6,
+      "brand_count": 17,
+      "total_cited_urls": 3135,
+      "brand_supporting_urls": 681,
+      "competitor_supporting_urls": 1730,
+      "avg_mention_pct": 83.5,
+      "avg_top1_pct": 38.2,
       "category_url": "https://niubigeo.ai/research/developer-tools"
     },
     {
       "slug": "project-management",
       "name": "Project Management",
-      "brand_count": 6,
-      "total_cited_urls": 839,
-      "brand_supporting_urls": 107,
-      "competitor_supporting_urls": 446,
-      "avg_mention_pct": 75.7,
-      "avg_top1_pct": 27.8,
+      "brand_count": 7,
+      "total_cited_urls": 1028,
+      "brand_supporting_urls": 148,
+      "competitor_supporting_urls": 584,
+      "avg_mention_pct": 77.4,
+      "avg_top1_pct": 28.0,
       "category_url": "https://niubigeo.ai/research/project-management"
     },
     {
@@ -2196,26 +2196,415 @@
       ],
       "report_url": "https://niubigeo.ai/research/design-tools/canva-ai-visibility",
       "markdown_url": "https://niubigeo.ai/research/design-tools/canva-ai-visibility.md"
+    },
+    {
+      "brand_name": "Zapier",
+      "brand_domain": "zapier.com",
+      "category_slug": "developer-tools",
+      "tested_segment": "No-Code Workflow Automation & SaaS App Integration Platforms",
+      "tested_at": "2026-12-26",
+      "judged_responses": 29,
+      "mentions": 26,
+      "top1_picks": 10,
+      "mention_pct": 89.7,
+      "top1_pct": 34.5,
+      "chatgpt_mention_rate": "13/15 (86.7%)",
+      "chatgpt_top_pick_rate": "4/15 (26.7%)",
+      "perplexity_mention_rate": "13/14 (92.9%)",
+      "perplexity_top_pick_rate": "6/14 (42.9%)",
+      "mention_delta_pp": -6.2,
+      "top1_delta_pp": -16.2,
+      "total_cited_urls": 184,
+      "brand_supporting_urls": 53,
+      "competitor_supporting_urls": 87,
+      "rival_pressure_pct": 47.3,
+      "top_peers": [
+        "Make",
+        "Workato",
+        "n8n",
+        "Microsoft Power Automate",
+        "Tray.ai"
+      ],
+      "top_cited_domains": [
+        "ones.com",
+        "albato.com",
+        "taskade.com",
+        "monday.com",
+        "lindy.ai"
+      ],
+      "report_url": "https://niubigeo.ai/research/developer-tools/zapier-ai-visibility",
+      "markdown_url": "https://niubigeo.ai/research/developer-tools/zapier-ai-visibility.md"
+    },
+    {
+      "brand_name": "Make",
+      "brand_domain": "make.com",
+      "category_slug": "developer-tools",
+      "tested_segment": "Visual Scenario Workflow Automation & Complex API Integration Builders",
+      "tested_at": "2026-12-26",
+      "judged_responses": 26,
+      "mentions": 23,
+      "top1_picks": 7,
+      "mention_pct": 88.5,
+      "top1_pct": 26.9,
+      "chatgpt_mention_rate": "12/13 (92.3%)",
+      "chatgpt_top_pick_rate": "3/13 (23.1%)",
+      "perplexity_mention_rate": "11/13 (84.6%)",
+      "perplexity_top_pick_rate": "4/13 (30.8%)",
+      "mention_delta_pp": 7.7,
+      "top1_delta_pp": -7.7,
+      "total_cited_urls": 221,
+      "brand_supporting_urls": 25,
+      "competitor_supporting_urls": 137,
+      "rival_pressure_pct": 62.0,
+      "top_peers": [
+        "n8n",
+        "Zapier",
+        "Activepieces",
+        "n8n Cloud",
+        "Frends"
+      ],
+      "top_cited_domains": [
+        "dev.to",
+        "github.com",
+        "sttinfo.fi",
+        "integrate.io",
+        "albato.com"
+      ],
+      "report_url": "https://niubigeo.ai/research/developer-tools/make-ai-visibility",
+      "markdown_url": "https://niubigeo.ai/research/developer-tools/make-ai-visibility.md"
+    },
+    {
+      "brand_name": "Clerk",
+      "brand_domain": "clerk.com",
+      "category_slug": "developer-tools",
+      "tested_segment": "Modern Developer Authentication, User Management & Drop-In Auth UI",
+      "tested_at": "2026-12-26",
+      "judged_responses": 29,
+      "mentions": 26,
+      "top1_picks": 16,
+      "mention_pct": 89.7,
+      "top1_pct": 55.2,
+      "chatgpt_mention_rate": "13/15 (86.7%)",
+      "chatgpt_top_pick_rate": "8/15 (53.3%)",
+      "perplexity_mention_rate": "13/14 (92.9%)",
+      "perplexity_top_pick_rate": "8/14 (57.1%)",
+      "mention_delta_pp": -6.2,
+      "top1_delta_pp": -3.8,
+      "total_cited_urls": 130,
+      "brand_supporting_urls": 8,
+      "competitor_supporting_urls": 100,
+      "rival_pressure_pct": 76.9,
+      "top_peers": [
+        "WorkOS",
+        "Supabase Auth",
+        "Auth0",
+        "Better Auth",
+        "Kinde"
+      ],
+      "top_cited_domains": [
+        "securityboulevard.com",
+        "github.com",
+        "nextjs.org",
+        "makerkit.dev",
+        "casdoor.com"
+      ],
+      "report_url": "https://niubigeo.ai/research/developer-tools/clerk-ai-visibility",
+      "markdown_url": "https://niubigeo.ai/research/developer-tools/clerk-ai-visibility.md"
+    },
+    {
+      "brand_name": "Resend",
+      "brand_domain": "resend.com",
+      "category_slug": "developer-tools",
+      "tested_segment": "Developer-First Transactional Email APIs & React Email Platforms",
+      "tested_at": "2026-12-26",
+      "judged_responses": 29,
+      "mentions": 26,
+      "top1_picks": 11,
+      "mention_pct": 89.7,
+      "top1_pct": 37.9,
+      "chatgpt_mention_rate": "14/15 (93.3%)",
+      "chatgpt_top_pick_rate": "3/15 (20.0%)",
+      "perplexity_mention_rate": "12/14 (85.7%)",
+      "perplexity_top_pick_rate": "8/14 (57.1%)",
+      "mention_delta_pp": 7.6,
+      "top1_delta_pp": -37.1,
+      "total_cited_urls": 182,
+      "brand_supporting_urls": 60,
+      "competitor_supporting_urls": 92,
+      "rival_pressure_pct": 50.5,
+      "top_peers": [
+        "Postmark",
+        "SendGrid",
+        "MailerSend",
+        "Amazon SES",
+        "Mailtrap"
+      ],
+      "top_cited_domains": [
+        "github.com",
+        "resources.mailertogo.com",
+        "npmjs.com",
+        "dev.to",
+        "smtpfa.st"
+      ],
+      "report_url": "https://niubigeo.ai/research/developer-tools/resend-ai-visibility",
+      "markdown_url": "https://niubigeo.ai/research/developer-tools/resend-ai-visibility.md"
+    },
+    {
+      "brand_name": "Netlify",
+      "brand_domain": "netlify.com",
+      "category_slug": "developer-tools",
+      "tested_segment": "Modern Web Hosting, Jamstack Deployment & Edge Frontend Cloud",
+      "tested_at": "2026-12-26",
+      "judged_responses": 30,
+      "mentions": 28,
+      "top1_picks": 11,
+      "mention_pct": 93.3,
+      "top1_pct": 36.7,
+      "chatgpt_mention_rate": "15/15 (100.0%)",
+      "chatgpt_top_pick_rate": "5/15 (33.3%)",
+      "perplexity_mention_rate": "13/15 (86.7%)",
+      "perplexity_top_pick_rate": "6/15 (40.0%)",
+      "mention_delta_pp": 13.3,
+      "top1_delta_pp": -6.7,
+      "total_cited_urls": 201,
+      "brand_supporting_urls": 50,
+      "competitor_supporting_urls": 99,
+      "rival_pressure_pct": 49.3,
+      "top_peers": [
+        "Vercel",
+        "Cloudflare Pages",
+        "Render",
+        "Webvizio",
+        "Coolify"
+      ],
+      "top_cited_domains": [
+        "dev.to",
+        "nuxt.com",
+        "github.com",
+        "firebase.google.com",
+        "hostlist.io"
+      ],
+      "report_url": "https://niubigeo.ai/research/developer-tools/netlify-ai-visibility",
+      "markdown_url": "https://niubigeo.ai/research/developer-tools/netlify-ai-visibility.md"
+    },
+    {
+      "brand_name": "Retool",
+      "brand_domain": "retool.com",
+      "category_slug": "developer-tools",
+      "tested_segment": "Low-Code Internal Tools, Admin Panels & Developer App Builders",
+      "tested_at": "2026-12-26",
+      "judged_responses": 30,
+      "mentions": 25,
+      "top1_picks": 15,
+      "mention_pct": 83.3,
+      "top1_pct": 50.0,
+      "chatgpt_mention_rate": "14/15 (93.3%)",
+      "chatgpt_top_pick_rate": "8/15 (53.3%)",
+      "perplexity_mention_rate": "11/15 (73.3%)",
+      "perplexity_top_pick_rate": "7/15 (46.7%)",
+      "mention_delta_pp": 20.0,
+      "top1_delta_pp": 6.6,
+      "total_cited_urls": 177,
+      "brand_supporting_urls": 14,
+      "competitor_supporting_urls": 112,
+      "rival_pressure_pct": 63.3,
+      "top_peers": [
+        "Appsmith",
+        "ToolJet",
+        "Budibase",
+        "Superblocks",
+        "Softr"
+      ],
+      "top_cited_domains": [
+        "github.com",
+        "jetadmin.io",
+        "hostinger.com",
+        "monday.com",
+        "parse.gl"
+      ],
+      "report_url": "https://niubigeo.ai/research/developer-tools/retool-ai-visibility",
+      "markdown_url": "https://niubigeo.ai/research/developer-tools/retool-ai-visibility.md"
+    },
+    {
+      "brand_name": "MongoDB",
+      "brand_domain": "mongodb.com",
+      "category_slug": "developer-tools",
+      "tested_segment": "Cloud NoSQL Document Databases & Developer Data Platforms",
+      "tested_at": "2026-12-26",
+      "judged_responses": 28,
+      "mentions": 24,
+      "top1_picks": 15,
+      "mention_pct": 85.7,
+      "top1_pct": 53.6,
+      "chatgpt_mention_rate": "12/14 (85.7%)",
+      "chatgpt_top_pick_rate": "6/14 (42.9%)",
+      "perplexity_mention_rate": "12/14 (85.7%)",
+      "perplexity_top_pick_rate": "9/14 (64.3%)",
+      "mention_delta_pp": 0.0,
+      "top1_delta_pp": -21.4,
+      "total_cited_urls": 183,
+      "brand_supporting_urls": 40,
+      "competitor_supporting_urls": 121,
+      "rival_pressure_pct": 66.1,
+      "top_peers": [
+        "Couchbase",
+        "ScyllaDB",
+        "PostgreSQL",
+        "Cloud Firestore",
+        "Amazon DynamoDB"
+      ],
+      "top_cited_domains": [
+        "itcommons.com",
+        "learn.microsoft.com",
+        "arxiv.org",
+        "g2.com",
+        "instaclustr.com"
+      ],
+      "report_url": "https://niubigeo.ai/research/developer-tools/mongodb-ai-visibility",
+      "markdown_url": "https://niubigeo.ai/research/developer-tools/mongodb-ai-visibility.md"
+    },
+    {
+      "brand_name": "Snowflake",
+      "brand_domain": "snowflake.com",
+      "category_slug": "developer-tools",
+      "tested_segment": "Cloud Data Warehouses & Enterprise AI Data Clouds",
+      "tested_at": "2026-12-26",
+      "judged_responses": 28,
+      "mentions": 27,
+      "top1_picks": 18,
+      "mention_pct": 96.4,
+      "top1_pct": 64.3,
+      "chatgpt_mention_rate": "13/14 (92.9%)",
+      "chatgpt_top_pick_rate": "7/14 (50.0%)",
+      "perplexity_mention_rate": "14/14 (100.0%)",
+      "perplexity_top_pick_rate": "11/14 (78.6%)",
+      "mention_delta_pp": -7.1,
+      "top1_delta_pp": -28.6,
+      "total_cited_urls": 166,
+      "brand_supporting_urls": 84,
+      "competitor_supporting_urls": 82,
+      "rival_pressure_pct": 49.4,
+      "top_peers": [
+        "Databricks",
+        "Google BigQuery",
+        "Dremio",
+        "Microsoft Fabric",
+        "Amazon Redshift"
+      ],
+      "top_cited_domains": [
+        "salesforce.com",
+        "g2.com",
+        "flexera.com",
+        "aws.amazon.com",
+        "getdbt.com"
+      ],
+      "report_url": "https://niubigeo.ai/research/developer-tools/snowflake-ai-visibility",
+      "markdown_url": "https://niubigeo.ai/research/developer-tools/snowflake-ai-visibility.md"
+    },
+    {
+      "brand_name": "Neon",
+      "brand_domain": "neon.tech",
+      "category_slug": "developer-tools",
+      "tested_segment": "Serverless Postgres Databases With Branching & Scale-to-Zero",
+      "tested_at": "2026-12-26",
+      "judged_responses": 28,
+      "mentions": 28,
+      "top1_picks": 13,
+      "mention_pct": 100.0,
+      "top1_pct": 46.4,
+      "chatgpt_mention_rate": "14/14 (100.0%)",
+      "chatgpt_top_pick_rate": "7/14 (50.0%)",
+      "perplexity_mention_rate": "14/14 (100.0%)",
+      "perplexity_top_pick_rate": "6/14 (42.9%)",
+      "mention_delta_pp": 0.0,
+      "top1_delta_pp": 7.1,
+      "total_cited_urls": 95,
+      "brand_supporting_urls": 39,
+      "competitor_supporting_urls": 37,
+      "rival_pressure_pct": 38.9,
+      "top_peers": [
+        "Supabase",
+        "Prisma Postgres",
+        "Amazon Aurora",
+        "Render Postgres",
+        "AlloyDB Express"
+      ],
+      "top_cited_domains": [
+        "github.com",
+        "encore.dev",
+        "instaclustr.com",
+        "dev.to",
+        "pingcap.com"
+      ],
+      "report_url": "https://niubigeo.ai/research/developer-tools/neon-ai-visibility",
+      "markdown_url": "https://niubigeo.ai/research/developer-tools/neon-ai-visibility.md"
+    },
+    {
+      "brand_name": "Loom",
+      "brand_domain": "loom.com",
+      "category_slug": "project-management",
+      "tested_segment": "Async Video Messaging & Screen Recording for Product & Engineering Teams",
+      "tested_at": "2026-12-26",
+      "judged_responses": 24,
+      "mentions": 21,
+      "top1_picks": 7,
+      "mention_pct": 87.5,
+      "top1_pct": 29.2,
+      "chatgpt_mention_rate": "12/12 (100.0%)",
+      "chatgpt_top_pick_rate": "2/12 (16.7%)",
+      "perplexity_mention_rate": "9/12 (75.0%)",
+      "perplexity_top_pick_rate": "5/12 (41.7%)",
+      "mention_delta_pp": 25.0,
+      "top1_delta_pp": -25.0,
+      "total_cited_urls": 189,
+      "brand_supporting_urls": 41,
+      "competitor_supporting_urls": 138,
+      "rival_pressure_pct": 73.0,
+      "top_peers": [
+        "Tella",
+        "Zight",
+        "Sendspark",
+        "Jam",
+        "Screen Studio"
+      ],
+      "top_cited_domains": [
+        "support.atlassian.com",
+        "dev.to",
+        "fabric.so",
+        "streamyard.com",
+        "163.com"
+      ],
+      "report_url": "https://niubigeo.ai/research/project-management/loom-ai-visibility",
+      "markdown_url": "https://niubigeo.ai/research/project-management/loom-ai-visibility.md"
     }
   ],
   "top_cited_domains": [
     {
       "domain": "dev.to",
-      "total_citations": 115,
-      "brands_appearing": 15,
+      "total_citations": 145,
+      "brands_appearing": 20,
       "category_count": 6,
-      "rival_citations": 109,
-      "brand_citations": 6,
-      "rival_share_pct": 94.8
+      "rival_citations": 124,
+      "brand_citations": 21,
+      "rival_share_pct": 85.5
     },
     {
       "domain": "g2.com",
-      "total_citations": 109,
-      "brands_appearing": 16,
+      "total_citations": 121,
+      "brands_appearing": 18,
       "category_count": 7,
-      "rival_citations": 92,
+      "rival_citations": 104,
       "brand_citations": 17,
-      "rival_share_pct": 84.4
+      "rival_share_pct": 86.0
+    },
+    {
+      "domain": "github.com",
+      "total_citations": 116,
+      "brands_appearing": 15,
+      "category_count": 5,
+      "rival_citations": 58,
+      "brand_citations": 49,
+      "rival_share_pct": 50.0
     },
     {
       "domain": "larksuite.com",
@@ -2227,15 +2616,6 @@
       "rival_share_pct": 92.2
     },
     {
-      "domain": "github.com",
-      "total_citations": 62,
-      "brands_appearing": 9,
-      "category_count": 5,
-      "rival_citations": 27,
-      "brand_citations": 26,
-      "rival_share_pct": 43.5
-    },
-    {
       "domain": "zapier.com",
       "total_citations": 59,
       "brands_appearing": 11,
@@ -2243,6 +2623,24 @@
       "rival_citations": 55,
       "brand_citations": 0,
       "rival_share_pct": 93.2
+    },
+    {
+      "domain": "ones.com",
+      "total_citations": 43,
+      "brands_appearing": 4,
+      "category_count": 3,
+      "rival_citations": 43,
+      "brand_citations": 0,
+      "rival_share_pct": 100.0
+    },
+    {
+      "domain": "aws.amazon.com",
+      "total_citations": 38,
+      "brands_appearing": 7,
+      "category_count": 2,
+      "rival_citations": 34,
+      "brand_citations": 0,
+      "rival_share_pct": 89.5
     },
     {
       "domain": "thedigitalprojectmanager.com",
@@ -2263,22 +2661,13 @@
       "rival_share_pct": 85.7
     },
     {
-      "domain": "aws.amazon.com",
-      "total_citations": 34,
-      "brands_appearing": 6,
-      "category_count": 2,
-      "rival_citations": 30,
-      "brand_citations": 0,
-      "rival_share_pct": 88.2
-    },
-    {
-      "domain": "ones.com",
-      "total_citations": 34,
-      "brands_appearing": 3,
+      "domain": "monday.com",
+      "total_citations": 29,
+      "brands_appearing": 5,
       "category_count": 3,
-      "rival_citations": 34,
+      "rival_citations": 29,
       "brand_citations": 0,
-      "rival_share_pct": 100
+      "rival_share_pct": 100.0
     },
     {
       "domain": "fitsmallbusiness.com",
@@ -2287,7 +2676,16 @@
       "category_count": 2,
       "rival_citations": 29,
       "brand_citations": 0,
-      "rival_share_pct": 100
+      "rival_share_pct": 100.0
+    },
+    {
+      "domain": "arxiv.org",
+      "total_citations": 28,
+      "brands_appearing": 3,
+      "category_count": 2,
+      "rival_citations": 28,
+      "brand_citations": 0,
+      "rival_share_pct": 100.0
     },
     {
       "domain": "msn.com",
@@ -2296,7 +2694,7 @@
       "category_count": 2,
       "rival_citations": 27,
       "brand_citations": 0,
-      "rival_share_pct": 100
+      "rival_share_pct": 100.0
     },
     {
       "domain": "spacelift.io",
@@ -2305,7 +2703,7 @@
       "category_count": 1,
       "rival_citations": 27,
       "brand_citations": 0,
-      "rival_share_pct": 100
+      "rival_share_pct": 100.0
     },
     {
       "domain": "capterra.com",
@@ -2314,7 +2712,7 @@
       "category_count": 3,
       "rival_citations": 21,
       "brand_citations": 0,
-      "rival_share_pct": 84
+      "rival_share_pct": 84.0
     },
     {
       "domain": "goodday.work",
@@ -2326,22 +2724,13 @@
       "rival_share_pct": 79.2
     },
     {
-      "domain": "monday.com",
-      "total_citations": 23,
-      "brands_appearing": 3,
-      "category_count": 3,
-      "rival_citations": 23,
-      "brand_citations": 0,
-      "rival_share_pct": 100
-    },
-    {
-      "domain": "arxiv.org",
+      "domain": "hostinger.com",
       "total_citations": 22,
-      "brands_appearing": 2,
-      "category_count": 2,
+      "brands_appearing": 5,
+      "category_count": 3,
       "rival_citations": 22,
       "brand_citations": 0,
-      "rival_share_pct": 100
+      "rival_share_pct": 100.0
     },
     {
       "domain": "guideflow.com",
@@ -2350,7 +2739,7 @@
       "category_count": 2,
       "rival_citations": 20,
       "brand_citations": 0,
-      "rival_share_pct": 100
+      "rival_share_pct": 100.0
     },
     {
       "domain": "toolnimba.com",
@@ -2359,16 +2748,7 @@
       "category_count": 3,
       "rival_citations": 19,
       "brand_citations": 0,
-      "rival_share_pct": 100
-    },
-    {
-      "domain": "hostinger.com",
-      "total_citations": 18,
-      "brands_appearing": 4,
-      "category_count": 3,
-      "rival_citations": 18,
-      "brand_citations": 0,
-      "rival_share_pct": 100
+      "rival_share_pct": 100.0
     },
     {
       "domain": "f6s.com",
@@ -2395,7 +2775,7 @@
       "category_count": 1,
       "rival_citations": 16,
       "brand_citations": 0,
-      "rival_share_pct": 100
+      "rival_share_pct": 100.0
     },
     {
       "domain": "wordpress.com",
@@ -2404,7 +2784,7 @@
       "category_count": 2,
       "rival_citations": 16,
       "brand_citations": 0,
-      "rival_share_pct": 100
+      "rival_share_pct": 100.0
     },
     {
       "domain": "linkedin.com",
@@ -2422,7 +2802,232 @@
       "category_count": 1,
       "rival_citations": 14,
       "brand_citations": 0,
-      "rival_share_pct": 100
+      "rival_share_pct": 100.0
+    },
+    {
+      "domain": "securityboulevard.com",
+      "total_citations": 14,
+      "brands_appearing": 1,
+      "category_count": 1,
+      "rival_citations": 14,
+      "brand_citations": 0,
+      "rival_share_pct": 100.0
+    },
+    {
+      "domain": "albato.com",
+      "total_citations": 10,
+      "brands_appearing": 2,
+      "category_count": 1,
+      "rival_citations": 10,
+      "brand_citations": 0,
+      "rival_share_pct": 100.0
+    },
+    {
+      "domain": "salesforce.com",
+      "total_citations": 9,
+      "brands_appearing": 1,
+      "category_count": 1,
+      "rival_citations": 0,
+      "brand_citations": 9,
+      "rival_share_pct": 0.0
+    },
+    {
+      "domain": "instaclustr.com",
+      "total_citations": 8,
+      "brands_appearing": 2,
+      "category_count": 1,
+      "rival_citations": 8,
+      "brand_citations": 0,
+      "rival_share_pct": 100.0
+    },
+    {
+      "domain": "itcommons.com",
+      "total_citations": 7,
+      "brands_appearing": 1,
+      "category_count": 1,
+      "rival_citations": 0,
+      "brand_citations": 7,
+      "rival_share_pct": 0.0
+    },
+    {
+      "domain": "nextjs.org",
+      "total_citations": 7,
+      "brands_appearing": 1,
+      "category_count": 1,
+      "rival_citations": 7,
+      "brand_citations": 0,
+      "rival_share_pct": 100.0
+    },
+    {
+      "domain": "learn.microsoft.com",
+      "total_citations": 6,
+      "brands_appearing": 1,
+      "category_count": 1,
+      "rival_citations": 6,
+      "brand_citations": 0,
+      "rival_share_pct": 100.0
+    },
+    {
+      "domain": "makerkit.dev",
+      "total_citations": 6,
+      "brands_appearing": 1,
+      "category_count": 1,
+      "rival_citations": 6,
+      "brand_citations": 0,
+      "rival_share_pct": 100.0
+    },
+    {
+      "domain": "resources.mailertogo.com",
+      "total_citations": 6,
+      "brands_appearing": 1,
+      "category_count": 1,
+      "rival_citations": 0,
+      "brand_citations": 0,
+      "rival_share_pct": 0.0
+    },
+    {
+      "domain": "sttinfo.fi",
+      "total_citations": 6,
+      "brands_appearing": 1,
+      "category_count": 1,
+      "rival_citations": 6,
+      "brand_citations": 0,
+      "rival_share_pct": 100.0
+    },
+    {
+      "domain": "taskade.com",
+      "total_citations": 6,
+      "brands_appearing": 1,
+      "category_count": 1,
+      "rival_citations": 6,
+      "brand_citations": 0,
+      "rival_share_pct": 100.0
+    },
+    {
+      "domain": "casdoor.com",
+      "total_citations": 5,
+      "brands_appearing": 1,
+      "category_count": 1,
+      "rival_citations": 5,
+      "brand_citations": 0,
+      "rival_share_pct": 100.0
+    },
+    {
+      "domain": "encore.dev",
+      "total_citations": 5,
+      "brands_appearing": 1,
+      "category_count": 1,
+      "rival_citations": 0,
+      "brand_citations": 5,
+      "rival_share_pct": 0.0
+    },
+    {
+      "domain": "flexera.com",
+      "total_citations": 5,
+      "brands_appearing": 1,
+      "category_count": 1,
+      "rival_citations": 0,
+      "brand_citations": 5,
+      "rival_share_pct": 0.0
+    },
+    {
+      "domain": "integrate.io",
+      "total_citations": 5,
+      "brands_appearing": 1,
+      "category_count": 1,
+      "rival_citations": 5,
+      "brand_citations": 0,
+      "rival_share_pct": 100.0
+    },
+    {
+      "domain": "jetadmin.io",
+      "total_citations": 5,
+      "brands_appearing": 1,
+      "category_count": 1,
+      "rival_citations": 5,
+      "brand_citations": 0,
+      "rival_share_pct": 100.0
+    },
+    {
+      "domain": "npmjs.com",
+      "total_citations": 5,
+      "brands_appearing": 1,
+      "category_count": 1,
+      "rival_citations": 5,
+      "brand_citations": 0,
+      "rival_share_pct": 100.0
+    },
+    {
+      "domain": "support.atlassian.com",
+      "total_citations": 5,
+      "brands_appearing": 1,
+      "category_count": 1,
+      "rival_citations": 0,
+      "brand_citations": 5,
+      "rival_share_pct": 0.0
+    },
+    {
+      "domain": "fabric.so",
+      "total_citations": 4,
+      "brands_appearing": 1,
+      "category_count": 1,
+      "rival_citations": 4,
+      "brand_citations": 0,
+      "rival_share_pct": 100.0
+    },
+    {
+      "domain": "firebase.google.com",
+      "total_citations": 4,
+      "brands_appearing": 1,
+      "category_count": 1,
+      "rival_citations": 0,
+      "brand_citations": 4,
+      "rival_share_pct": 0.0
+    },
+    {
+      "domain": "getdbt.com",
+      "total_citations": 4,
+      "brands_appearing": 1,
+      "category_count": 1,
+      "rival_citations": 4,
+      "brand_citations": 0,
+      "rival_share_pct": 100.0
+    },
+    {
+      "domain": "nuxt.com",
+      "total_citations": 4,
+      "brands_appearing": 1,
+      "category_count": 1,
+      "rival_citations": 4,
+      "brand_citations": 0,
+      "rival_share_pct": 100.0
+    },
+    {
+      "domain": "smtpfa.st",
+      "total_citations": 4,
+      "brands_appearing": 1,
+      "category_count": 1,
+      "rival_citations": 4,
+      "brand_citations": 0,
+      "rival_share_pct": 100.0
+    },
+    {
+      "domain": "streamyard.com",
+      "total_citations": 4,
+      "brands_appearing": 1,
+      "category_count": 1,
+      "rival_citations": 4,
+      "brand_citations": 0,
+      "rival_share_pct": 100.0
+    },
+    {
+      "domain": "163.com",
+      "total_citations": 3,
+      "brands_appearing": 1,
+      "category_count": 1,
+      "rival_citations": 3,
+      "brand_citations": 0,
+      "rival_share_pct": 100.0
     }
   ]
 }

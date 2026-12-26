@@ -1,8 +1,8 @@
 **English** · [简体中文](README.zh-CN.md)
 
-# Awesome GEO & AI Visibility Benchmarks (`v2026.12.3`)
+# Awesome GEO & AI Visibility Benchmarks (`v2026.12.4`)
 
-55 SaaS and AI brands tested across ChatGPT and Perplexity: 1,540 live AI answers, 10,867 cited external web pages, and 4.2x more cited links promoting competitors than the brand itself (6,632 rival vs. 1,583 own, audited December 2026).
+65 SaaS and AI brands tested across ChatGPT and Perplexity: 1,821 live AI answers, 12,595 cited external web pages, and 3.8x more cited links promoting competitors than the brand itself (7,637 rival vs. 1,997 own, audited December 2026).
 
 Data Downloads: [`benchmarks.json`](data/benchmarks.json) · [`benchmarks.csv`](data/benchmarks.csv) · [`top-cited-domains.csv`](data/top-cited-domains.csv) · [`category-summary.csv`](data/category-summary.csv) · Full Reports: [niubigeo.ai/research](https://niubigeo.ai/research?utm_source=github&utm_medium=awesome_geo_top)
 
@@ -10,7 +10,7 @@ Data Downloads: [`benchmarks.json`](data/benchmarks.json) · [`benchmarks.csv`](
   <a href="https://niubigeo.ai/research?utm_source=github&utm_medium=awesome_geo_spectrum">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="assets/spectrum-all-en-dark.svg">
-      <img src="assets/spectrum-all-en-light.svg" width="1200" alt="55-Brand AI Visibility and Competitor Citation Benchmark (Dec 2026): 1,540 live AI answers, 10,867 cited web pages, 4.2x more competitor links than own-brand links">
+      <img src="assets/spectrum-all-en-light.svg" width="1200" alt="65-Brand AI Visibility and Competitor Citation Benchmark (Dec 2026): 1,821 live AI answers, 12,595 cited web pages, 3.8x more competitor links than own-brand links">
     </picture>
   </a>
 </p>
@@ -23,25 +23,25 @@ Full domain dataset in [`data/top-cited-domains.csv`](data/top-cited-domains.csv
 
 | # | Website | Site Type | Citations | Brands | Categories | Pushing Competitors % |
 | :---: | :--- | :--- | ---: | ---: | ---: | ---: |
-| `01` | `dev.to` | Developer Community | **115** | 15 | 6 | 95% |
-| `02` | `g2.com` | B2B Review Directory | **109** | 16 | 7 | 84% |
-| `03` | `larksuite.com` | Vendor Comparison Hub | **64** | 8 | 2 | 92% |
-| `04` | `github.com` | Open-Source Ecosystem | **62** | 9 | 5 | 44% |
+| `01` | `dev.to` | Developer Community | **145** | 20 | 6 | 86% |
+| `02` | `g2.com` | B2B Review Directory | **121** | 18 | 7 | 86% |
+| `03` | `github.com` | Open-Source Ecosystem | **116** | 15 | 5 | 50% |
+| `04` | `larksuite.com` | Vendor Comparison Hub | **64** | 8 | 2 | 92% |
 | `05` | `zapier.com` | SaaS Editorial Roundups | **59** | 11 | 5 | 93% |
-| `06` | `thedigitalprojectmanager.com` | Vertical Review Media | **38** | 6 | 2 | 74% |
-| `07` | `rankite.com` | SaaS Comparison Site | **35** | 6 | 4 | 86% |
-| `08` | `aws.amazon.com` | Cloud & Official Docs | **34** | 6 | 2 | 88% |
-| `09` | `ones.com` | Vendor Comparison Hub | **34** | 3 | 3 | 100% |
-| `10` | `fitsmallbusiness.com` | SMB Review Media | **29** | 3 | 2 | 100% |
-| `11` | `msn.com` | News & Business Portal | **27** | 3 | 2 | 100% |
-| `12` | `spacelift.io` | Technical Vendor Blog | **27** | 1 | 1 | 100% |
-| `13` | `capterra.com` | B2B Review Directory | **25** | 4 | 3 | 84% |
-| `14` | `goodday.work` | Vendor Comparison Hub | **24** | 4 | 1 | 79% |
-| `15` | `monday.com` | Vendor Comparison Hub | **23** | 3 | 3 | 100% |
-| `16` | `arxiv.org` | Preprint Research Archive | **22** | 2 | 2 | 100% |
-| `17` | `guideflow.com` | Vendor Roundup Blog | **20** | 5 | 2 | 100% |
-| `18` | `toolnimba.com` | AI Tool Directory | **19** | 3 | 3 | 100% |
-| `19` | `hostinger.com` | Web Hosting Editorial | **18** | 4 | 3 | 100% |
+| `06` | `ones.com` | Vendor Comparison Hub | **43** | 4 | 3 | 100% |
+| `07` | `aws.amazon.com` | Cloud & Official Docs | **38** | 7 | 2 | 90% |
+| `08` | `thedigitalprojectmanager.com` | Vertical Review Media | **38** | 6 | 2 | 74% |
+| `09` | `rankite.com` | SaaS Comparison Site | **35** | 6 | 4 | 86% |
+| `10` | `monday.com` | Vendor Comparison Hub | **29** | 5 | 3 | 100% |
+| `11` | `fitsmallbusiness.com` | SMB Review Media | **29** | 3 | 2 | 100% |
+| `12` | `arxiv.org` | Preprint Research Archive | **28** | 3 | 2 | 100% |
+| `13` | `msn.com` | News & Business Portal | **27** | 3 | 2 | 100% |
+| `14` | `spacelift.io` | Technical Vendor Blog | **27** | 1 | 1 | 100% |
+| `15` | `capterra.com` | B2B Review Directory | **25** | 4 | 3 | 84% |
+| `16` | `goodday.work` | Vendor Comparison Hub | **24** | 4 | 1 | 79% |
+| `17` | `hostinger.com` | Web Hosting Editorial | **22** | 5 | 3 | 100% |
+| `18` | `guideflow.com` | Vendor Roundup Blog | **20** | 5 | 2 | 100% |
+| `19` | `toolnimba.com` | AI Tool Directory | **19** | 3 | 3 | 100% |
 | `20` | `f6s.com` | Startup Directory | **17** | 3 | 2 | 41% |
 
 ---
@@ -54,7 +54,7 @@ Brands showing at least a 25% gap between ChatGPT and Perplexity on identical un
   <a href="https://niubigeo.ai/research?utm_source=github&utm_medium=awesome_geo_divergence">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="assets/engine-divergence-en-dark.svg">
-      <img src="assets/engine-divergence-en-light.svg" width="960" alt="Same Brand, Different Winner: ChatGPT vs. Perplexity comparison across 14 brands with >= 25% gap">
+      <img src="assets/engine-divergence-en-light.svg" width="960" alt="Same Brand, Different Winner: ChatGPT vs. Perplexity comparison across 18 brands with >= 25% gap">
     </picture>
   </a>
 </p>
@@ -65,20 +65,24 @@ Brands showing at least a 25% gap between ChatGPT and Perplexity on identical un
 | **Salesforce** | Mention % | 93% | 57% | **ChatGPT +36% higher** |
 | **WooCommerce** | #1 Pick % | 71% | 43% | **ChatGPT +28% higher** |
 | **Asana** | #1 Pick % | 40% | 14% | **ChatGPT +26% higher** |
+| **Loom** | Mention % | 100% | 75% | **ChatGPT +25% higher** |
+| **Loom** | #1 Pick % | 17% | 42% | **Perplexity +25% higher** |
 | **Stripe** | #1 Pick % | 39% | 64% | **Perplexity +25% higher** |
 | **Peec AI** | Mention % | 58% | 85% | **Perplexity +27% higher** |
 | **Figma** | #1 Pick % | 36% | 64% | **Perplexity +28% higher** |
 | **Miro** | #1 Pick % | 36% | 64% | **Perplexity +28% higher** |
+| **Snowflake** | #1 Pick % | 50% | 79% | **Perplexity +29% higher** |
 | **Shopify** | #1 Pick % | 39% | 69% | **Perplexity +30% higher** |
 | **Webflow** | #1 Pick % | 39% | 69% | **Perplexity +30% higher** |
 | **Writesonic** | Mention % | 20% | 53% | **Perplexity +33% higher** |
 | **Otterly.AI** | #1 Pick % | 21% | 57% | **Perplexity +36% higher** |
 | **AthenaHQ** | Mention % | 20% | 57% | **Perplexity +37% higher** |
+| **Resend** | #1 Pick % | 20% | 57% | **Perplexity +37% higher** |
 | **Canva** | #1 Pick % | 20% | 60% | **Perplexity +40% higher** |
 
 ---
 
-## 55-Brand Benchmark Index (9 Categories · 10,867 Cited Web Pages)
+## 65-Brand Benchmark Index (9 Categories · 12,595 Cited Web Pages)
 
 ### GEO Tools (7 Brands · 1,485 Cited Web Pages) · [Category Report](https://niubigeo.ai/research/geo-tools?utm_source=github&utm_medium=awesome_geo_table)
 
@@ -125,20 +129,29 @@ Brands showing at least a 25% gap between ChatGPT and Perplexity on identical un
 | **Moz** (`moz.com`) | 50% · 8% #1 | 57% · 21% #1 | 42 own : 124 rival (218 total) | `g2.com`, `blog.hubspot.com`, `omr.com` | [HTML](https://niubigeo.ai/research/seo-tools/moz-ai-visibility?utm_source=github&utm_medium=awesome_geo_table) · [MD](https://niubigeo.ai/research/seo-tools/moz-ai-visibility.md) |
 | **Ahrefs** (`ahrefs.com`) | 100% · 9% #1 | 80% · 7% #1 | 21 own : 140 rival (222 total) | `rankite.com`, `zapier.com`, `f6s.com` | [HTML](https://niubigeo.ai/research/seo-tools/ahrefs-ai-visibility?utm_source=github&utm_medium=awesome_geo_table) · [MD](https://niubigeo.ai/research/seo-tools/ahrefs-ai-visibility.md) |
 
-### Developer Tools (8 Brands · 1,596 Cited Web Pages) · [Category Report](https://niubigeo.ai/research/developer-tools?utm_source=github&utm_medium=awesome_geo_table)
+### Developer Tools (17 Brands · 3,135 Cited Web Pages) · [Category Report](https://niubigeo.ai/research/developer-tools?utm_source=github&utm_medium=awesome_geo_table)
 
 | Brand | ChatGPT (Mention · #1 Pick) | Perplexity (Mention · #1 Pick) | Cited Web Pages (Own vs. Rival) | Top Cited Websites | Report |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | **Cloudflare** (`cloudflare.com`) | 100% · 71% #1 | 100% · 79% #1 | 29 own : 181 rival (235 total) | `dev.to`, `cysoro.com`, `appgradeo.com` | [HTML](https://niubigeo.ai/research/developer-tools/cloudflare-ai-visibility?utm_source=github&utm_medium=awesome_geo_table) · [MD](https://niubigeo.ai/research/developer-tools/cloudflare-ai-visibility.md) |
+| **Snowflake** (`snowflake.com`) | 93% · 50% #1 | 100% · 79% #1 | 84 own : 82 rival (166 total) | `salesforce.com`, `g2.com`, `flexera.com` | [HTML](https://niubigeo.ai/research/developer-tools/snowflake-ai-visibility?utm_source=github&utm_medium=awesome_geo_table) · [MD](https://niubigeo.ai/research/developer-tools/snowflake-ai-visibility.md) |
+| **Clerk** (`clerk.com`) | 87% · 53% #1 | 93% · 57% #1 | 8 own : 100 rival (130 total) | `securityboulevard.com`, `github.com`, `nextjs.org` | [HTML](https://niubigeo.ai/research/developer-tools/clerk-ai-visibility?utm_source=github&utm_medium=awesome_geo_table) · [MD](https://niubigeo.ai/research/developer-tools/clerk-ai-visibility.md) |
+| **MongoDB** (`mongodb.com`) | 86% · 43% #1 | 86% · 64% #1 | 40 own : 121 rival (183 total) | `itcommons.com`, `learn.microsoft.com`, `arxiv.org` | [HTML](https://niubigeo.ai/research/developer-tools/mongodb-ai-visibility?utm_source=github&utm_medium=awesome_geo_table) · [MD](https://niubigeo.ai/research/developer-tools/mongodb-ai-visibility.md) |
+| **Retool** (`retool.com`) | 93% · 53% #1 | 73% · 47% #1 | 14 own : 112 rival (177 total) | `github.com`, `jetadmin.io`, `hostinger.com` | [HTML](https://niubigeo.ai/research/developer-tools/retool-ai-visibility?utm_source=github&utm_medium=awesome_geo_table) · [MD](https://niubigeo.ai/research/developer-tools/retool-ai-visibility.md) |
+| **Neon** (`neon.tech`) | 100% · 50% #1 | 100% · 43% #1 | 39 own : 37 rival (95 total) | `github.com`, `encore.dev`, `instaclustr.com` | [HTML](https://niubigeo.ai/research/developer-tools/neon-ai-visibility?utm_source=github&utm_medium=awesome_geo_table) · [MD](https://niubigeo.ai/research/developer-tools/neon-ai-visibility.md) |
 | **n8n** (`n8n.io`) | 93% · 40% #1 | 93% · 47% #1 | 98 own : 106 rival (261 total) | `github.com`, `ones.com`, `repocloud.io` | [HTML](https://niubigeo.ai/research/developer-tools/n8n-ai-visibility?utm_source=github&utm_medium=awesome_geo_table) · [MD](https://niubigeo.ai/research/developer-tools/n8n-ai-visibility.md) |
+| **Resend** (`resend.com`) | 93% · 20% #1 | 86% · 57% #1 | 60 own : 92 rival (182 total) | `github.com`, `resources.mailertogo.com`, `npmjs.com` | [HTML](https://niubigeo.ai/research/developer-tools/resend-ai-visibility?utm_source=github&utm_medium=awesome_geo_table) · [MD](https://niubigeo.ai/research/developer-tools/resend-ai-visibility.md) |
+| **Netlify** (`netlify.com`) | 100% · 33% #1 | 87% · 40% #1 | 50 own : 99 rival (201 total) | `dev.to`, `nuxt.com`, `github.com` | [HTML](https://niubigeo.ai/research/developer-tools/netlify-ai-visibility?utm_source=github&utm_medium=awesome_geo_table) · [MD](https://niubigeo.ai/research/developer-tools/netlify-ai-visibility.md) |
+| **Zapier** (`zapier.com`) | 87% · 27% #1 | 93% · 43% #1 | 53 own : 87 rival (184 total) | `ones.com`, `albato.com`, `taskade.com` | [HTML](https://niubigeo.ai/research/developer-tools/zapier-ai-visibility?utm_source=github&utm_medium=awesome_geo_table) · [MD](https://niubigeo.ai/research/developer-tools/zapier-ai-visibility.md) |
 | **Sentry** (`sentry.io`) | 100% · 31% #1 | 100% · 31% #1 | 30 own : 102 rival (139 total) | `dev.to`, `github.com`, `repocloud.io` | [HTML](https://niubigeo.ai/research/developer-tools/sentry-ai-visibility?utm_source=github&utm_medium=awesome_geo_table) · [MD](https://niubigeo.ai/research/developer-tools/sentry-ai-visibility.md) |
 | **Supabase** (`supabase.com`) | 80% · 33% #1 | 80% · 27% #1 | 50 own : 106 rival (204 total) | `dev.to`, `aws.amazon.com`, `clickhouse.com` | [HTML](https://niubigeo.ai/research/developer-tools/supabase-ai-visibility?utm_source=github&utm_medium=awesome_geo_table) · [MD](https://niubigeo.ai/research/developer-tools/supabase-ai-visibility.md) |
+| **Make** (`make.com`) | 92% · 23% #1 | 85% · 31% #1 | 25 own : 137 rival (221 total) | `dev.to`, `github.com`, `sttinfo.fi` | [HTML](https://niubigeo.ai/research/developer-tools/make-ai-visibility?utm_source=github&utm_medium=awesome_geo_table) · [MD](https://niubigeo.ai/research/developer-tools/make-ai-visibility.md) |
 | **Datadog** (`datadoghq.com`) | 100% · 20% #1 | 87% · 20% #1 | 12 own : 98 rival (137 total) | `g2.com`, `github.com`, `middleware.io` | [HTML](https://niubigeo.ai/research/developer-tools/datadog-ai-visibility?utm_source=github&utm_medium=awesome_geo_table) · [MD](https://niubigeo.ai/research/developer-tools/datadog-ai-visibility.md) |
 | **Cursor** (`cursor.com`) | 46% · 15% #1 | 53% · 20% #1 | 46 own : 147 rival (246 total) | `docs.github.com`, `nimbalyst.com`, `monday.com` | [HTML](https://niubigeo.ai/research/developer-tools/cursor-ai-visibility?utm_source=github&utm_medium=awesome_geo_table) · [MD](https://niubigeo.ai/research/developer-tools/cursor-ai-visibility.md) |
 | **Vercel** (`vercel.com`) | 46% · 15% #1 | 33% · 13% #1 | 19 own : 37 rival (184 total) | `spacelift.io`, `toolnimba.com`, `qovery.com` | [HTML](https://niubigeo.ai/research/developer-tools/vercel-ai-visibility?utm_source=github&utm_medium=awesome_geo_table) · [MD](https://niubigeo.ai/research/developer-tools/vercel-ai-visibility.md) |
 | **PostHog** (`posthog.com`) | 47% · 7% #1 | 47% · 20% #1 | 24 own : 86 rival (190 total) | `pug.sh`, `supergood.ai`, `spotsaas.com` | [HTML](https://niubigeo.ai/research/developer-tools/posthog-ai-visibility?utm_source=github&utm_medium=awesome_geo_table) · [MD](https://niubigeo.ai/research/developer-tools/posthog-ai-visibility.md) |
 
-### Project Management (6 Brands · 839 Cited Web Pages) · [Category Report](https://niubigeo.ai/research/project-management?utm_source=github&utm_medium=awesome_geo_table)
+### Project Management (7 Brands · 1,028 Cited Web Pages) · [Category Report](https://niubigeo.ai/research/project-management?utm_source=github&utm_medium=awesome_geo_table)
 
 | Brand | ChatGPT (Mention · #1 Pick) | Perplexity (Mention · #1 Pick) | Cited Web Pages (Own vs. Rival) | Top Cited Websites | Report |
 | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -146,6 +159,7 @@ Brands showing at least a 25% gap between ChatGPT and Perplexity on identical un
 | **Jira** (`atlassian.com`) | 100% · 29% #1 | 92% · 39% #1 | 28 own : 55 rival (137 total) | `larksuite.com`, `builtin.com`, `zapier.com` | [HTML](https://niubigeo.ai/research/project-management/jira-ai-visibility?utm_source=github&utm_medium=awesome_geo_table) · [MD](https://niubigeo.ai/research/project-management/jira-ai-visibility.md) |
 | **Linear** (`linear.app`) | 67% · 33% #1 | 67% · 33% #1 | 1 own : 29 rival (55 total) | `monday.com`, `unthread.io`, `goodday.work` | [HTML](https://niubigeo.ai/research/project-management/linear-ai-visibility?utm_source=github&utm_medium=awesome_geo_table) · [MD](https://niubigeo.ai/research/project-management/linear-ai-visibility.md) |
 | **ClickUp** (`clickup.com`) | 64% · 21% #1 | 79% · 43% #1 | 62 own : 46 rival (140 total) | `g2.com`, `thedigitalprojectmanager.com`, `larksuite.com` | [HTML](https://niubigeo.ai/research/project-management/clickup-ai-visibility?utm_source=github&utm_medium=awesome_geo_table) · [MD](https://niubigeo.ai/research/project-management/clickup-ai-visibility.md) |
+| **Loom** (`loom.com`) | 100% · 17% #1 | 75% · 42% #1 | 41 own : 138 rival (189 total) | `support.atlassian.com`, `dev.to`, `fabric.so` | [HTML](https://niubigeo.ai/research/project-management/loom-ai-visibility?utm_source=github&utm_medium=awesome_geo_table) · [MD](https://niubigeo.ai/research/project-management/loom-ai-visibility.md) |
 | **Asana** (`asana.com`) | 80% · 40% #1 | 64% · 14% #1 | 2 own : 110 rival (186 total) | `ones.com`, `goodday.work`, `larksuite.com` | [HTML](https://niubigeo.ai/research/project-management/asana-ai-visibility?utm_source=github&utm_medium=awesome_geo_table) · [MD](https://niubigeo.ai/research/project-management/asana-ai-visibility.md) |
 | **Notion** (`notion.so`) | 67% · 0% #1 | 50% · 7% #1 | 2 own : 113 rival (184 total) | `larksuite.com`, `g2.com`, `getapp.com` | [HTML](https://niubigeo.ai/research/project-management/notion-ai-visibility?utm_source=github&utm_medium=awesome_geo_table) · [MD](https://niubigeo.ai/research/project-management/notion-ai-visibility.md) |
 
@@ -186,8 +200,8 @@ Brands showing at least a 25% gap between ChatGPT and Perplexity on identical un
 
 | File / Rule | What It Contains |
 | :--- | :--- |
-| [`data/benchmarks.json`](data/benchmarks.json) & [`data/benchmarks.csv`](data/benchmarks.csv) | Exact response counts, per-engine mention and #1 pick rates, cited web page totals, own vs. rival counts, and top cited websites for all 55 brands. |
-| [`data/top-cited-domains.csv`](data/top-cited-domains.csv) | Most-cited third-party websites ranked across all 55 brands, including how often each site pushes competitors. |
+| [`data/benchmarks.json`](data/benchmarks.json) & [`data/benchmarks.csv`](data/benchmarks.csv) | Exact response counts, per-engine mention and #1 pick rates, cited web page totals, own vs. rival counts, and top cited websites for all 65 brands. |
+| [`data/top-cited-domains.csv`](data/top-cited-domains.csv) | Most-cited third-party websites ranked across all 65 brands, including how often each site pushes competitors. |
 | [`data/category-summary.csv`](data/category-summary.csv) | Mean and median mention rate, #1 pick rate, and competitor citation share for each of the 9 categories. |
 | Citation counting rule | Own-brand links + competitor-only links never exceed total cited web pages (pages mentioning both are never double-counted). |
 
