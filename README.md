@@ -17,6 +17,30 @@ Data Downloads: [`benchmarks.json`](data/benchmarks.json) · [`benchmarks.csv`](
 
 ---
 
+## Open-Source GEO & AI Visibility Tools (Dec 2026)
+
+| Open-Source Project | GitHub Stars (Dec 2026) | License | Architecture & Live AI Coverage | Best For |
+| :--- | :---: | :---: | :--- | :--- |
+| **[NiubiGEO](https://github.com/Albert-Weasker/niubigeo)** | **11,468 ★** | Apache-2.0 | Single-binary CLI, GitHub Action, TypeScript SDK, offline 19-case workbench, `/leads` B2B finder; live 9-engine Western + Asian AI + 16-model real-device QA | Multi-engine live probing, CI/CD gates, URL-level own vs. rival citations, and B2B outreach |
+| **[GEOReady](https://github.com/Auriti-Labs/geo-optimizer-skill)** | 1,548 ★ | MIT | On-site technical scanner (`llms.txt`, Schema, `robots.txt`, meta hygiene); does not query live AI answers | Static on-page readiness audits before shipping docs |
+| **[Elmo](https://github.com/elmohq/elmo)** | 969 ★ | MIT | Self-hosted AEO/GEO tracking web app (Docker/Next.js); Western prompt monitoring, no standalone CLI or Asian models | Teams wanting a self-hosted web monitoring UI |
+| **[GEO/AEO Tracker](https://github.com/danishashko/geo-aeo-tracker)** | 362 ★ | MIT | Local-first BYOK AI visibility dashboard | Lightweight local prompt experiments |
+| **[Canonry](https://github.com/Canonry/canonry)** | 237 ★ | MIT | Open-source GEO visibility workspace | Early-stage self-hosted tracking prototypes |
+
+## GEO & AI Visibility Platforms: Live 75-Brand Benchmark Comparison
+
+| Platform | Category | Live 75-Brand Audit (Mention · #1 Pick · Own:Rival) | Open-Source CLI / CI | Real-Device QA & Off-Page | Published Entry Pricing (Dec 2026) |
+| :--- | :--- | :--- | :---: | :---: | :--- |
+| **[NiubiGEO](https://niubigeo.ai?utm_source=github&utm_medium=awesome_geo_top_matrix)** | Full-loop Open-Source CLI + Cloud + `/leads` | Audits 75 brands across 9 Western + Asian AI engines | Apache-2.0 CLI, Action, SDK, 66 `/v1/*` | 16 models, 7 regions + modular execution | `$0` Free · `$96/mo` Plus annual (`$129/mo`) · `$224/mo` Pro annual (`$299/mo`) · PAYG API |
+| **Profound** | Enterprise Governance & Crawler Telemetry | 83.3% mention · 50.0% #1 · 27:156 ([Report](https://niubigeo.ai/en/research/geo-tools/profound-ai-visibility?utm_source=github&utm_medium=awesome_geo_top_matrix)) | Enterprise only | Content agents (Western focus) | Custom enterprise |
+| **Peec AI** | Agency Multi-Brand Prompt Tracker | 72.0% mention · 48.0% #1 · 1:185 · +27% PPLX ([Report](https://niubigeo.ai/en/research/geo-tools/peec-ai-visibility?utm_source=github&utm_medium=awesome_geo_top_matrix)) | Exports only | Monitoring only | From ~EUR 85/mo |
+| **Otterly.AI** | SMB Prompt & Link Monitor | 64.3% mention · 39.3% #1 · 57:115 · +36% PPLX ([Report](https://niubigeo.ai/en/research/geo-tools/otterly-ai-visibility?utm_source=github&utm_medium=awesome_geo_top_matrix)) | Limited | Monitoring only | From ~$29/mo |
+| **Semrush / Ahrefs / Writesonic** | Legacy SEO Add-ons & Content Suites | Writesonic: 36.7% mention · 10.0% #1 · 0:193 ([Category](https://niubigeo.ai/en/research/geo-tools?utm_source=github&utm_medium=awesome_geo_top_matrix)) | Suite APIs only | Legacy SEO / on-site drafts | Base plan + add-on |
+
+Canonical benchmark & head-to-head specs: [GEO Tools Research](https://niubigeo.ai/en/research/geo-tools?utm_source=github&utm_medium=awesome_geo_top_matrix) · [Compare Hub](https://niubigeo.ai/en/compare?utm_source=github&utm_medium=awesome_geo_top_matrix) · [vs Profound](https://niubigeo.ai/en/compare/niubigeo-vs-profound?utm_source=github&utm_medium=awesome_geo_top_matrix) · [vs Peec AI & Otterly.AI](https://niubigeo.ai/en/compare/niubigeo-vs-peec-otterly?utm_source=github&utm_medium=awesome_geo_top_matrix) · [vs Semrush & Ahrefs](https://niubigeo.ai/en/compare/niubigeo-vs-semrush-ahrefs?utm_source=github&utm_medium=awesome_geo_top_matrix)
+
+---
+
 ## Top 20 Websites Cited Most by ChatGPT & Perplexity
 
 Full domain dataset in [`data/top-cited-domains.csv`](data/top-cited-domains.csv).
@@ -233,28 +257,9 @@ niubigeo diagnose owner/repo --json
 
 ---
 
-## GEO & AI Visibility Platforms (Technical Matrix)
+## Related Open-Source Benchmarks & Reading Lists
 
-| Platform | Architecture | AI Engines | URL Citation Split | Open-Source CLI / API | Real-Device Testing | Off-Page Execution | Published Entry Pricing (Dec 2026) |
-| :--- | :--- | :--- | :---: | :---: | :---: | :---: | :--- |
-| **[NiubiGEO](https://niubigeo.ai?utm_source=github&utm_medium=awesome_geo_matrix)** | Full-loop CLI/API + human testing + execution | 9 (Western + Asian AI) | Own vs. rival-only | Apache-2.0 CLI, Action, SDK, 66 `/v1/*` | 16 models, 12 languages, 7 regions | Modular & managed | `$0` Free · `$96/mo` Plus annual (`$129/mo`) · `$224/mo` Pro annual (`$299/mo`) · PAYG API |
-| **[Profound](https://www.tryprofound.com)** | Enterprise governance & crawler telemetry | Western frontier + AIO | Yes | Enterprise tiers | No | Content agents | Custom enterprise |
-| **[Peec AI](https://peec.ai)** | Agency & brand prompt tracker | ChatGPT, Perplexity, AIO (+ add-ons) | Yes | Limited / exports | No | No | From ~$95/mo (EUR 85/mo) |
-| **[Otterly.AI](https://otterly.ai)** | SMB prompt tracker | ChatGPT, Perplexity, AIO, Copilot | Link tracking | Limited | No | No | From ~$29/mo |
-| **[Evertune](https://www.evertune.ai)** | High-volume brand perception studies | Western base & search LLMs | Source influence | Enterprise | No | No | Custom enterprise |
-| **[Scrunch AI](https://scrunch.com)** | Mid-market site & crawler readiness | Western LLMs + AI search | Yes | Enterprise / API | No | Site optimization | From ~$250/mo |
-| **[AthenaHQ](https://www.athenahq.ai)** | On-page schema & technical fixes | Western LLMs + AI search | Yes | Platform workflows | No | On-page fixes | Mid-market / custom |
-| **[Semrush AI Toolkit](https://www.semrush.com)** | SEO suite AI add-on | ChatGPT, AIO, Perplexity | Suite-level | Suite APIs | No | No | Base plan + paid add-on |
-| **[Ahrefs Brand Radar](https://ahrefs.com/brand-radar)** | Web index & entity add-on | ChatGPT, Perplexity, Gemini, Copilot, AIO | Index + mentions | Suite APIs | No | No | Base plan + paid add-on |
-| **[Writesonic](https://writesonic.com)** | Content generation + GEO add-on | Western AI engines | Content-linked | Limited | No | AI content | Self-serve tiers |
-
-Head-to-head specs: [niubigeo.ai/compare](https://niubigeo.ai/compare?utm_source=github&utm_medium=awesome_geo_matrix) · [vs Profound](https://niubigeo.ai/compare/niubigeo-vs-profound?utm_source=github&utm_medium=awesome_geo_matrix) · [vs Peec AI & Otterly.AI](https://niubigeo.ai/compare/niubigeo-vs-peec-otterly?utm_source=github&utm_medium=awesome_geo_matrix) · [vs Semrush & Ahrefs](https://niubigeo.ai/compare/niubigeo-vs-semrush-ahrefs?utm_source=github&utm_medium=awesome_geo_matrix)
-
-### Open-Source GEO Tools
-
-- **[NiubiGEO](https://github.com/Albert-Weasker/niubigeo)** (`Apache-2.0`, 11k+ stars): Single-binary CLI, GitHub Action, TypeScript SDK, offline 19-case workbench, and `SKILL.md` for websites and GitHub repos.
 - **[AI Product Bench](https://github.com/amplifying-ai/ai-product-bench)**: Open AI product visibility benchmark suite.
-- **[GEO/AEO Tracker](https://github.com/danishashko/geo-aeo-tracker)** (`MIT`): Local-first BYOK AI visibility dashboard.
 - **[Awesome Generative Engine Optimization](https://github.com/amplifying-ai/awesome-generative-engine-optimization)**: GEO research papers, guides, and software index.
 - **[Awesome GEO](https://github.com/aldegad/awesome-geo)**: Primary-source index of official search engine AI documentation.
 

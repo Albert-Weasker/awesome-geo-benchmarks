@@ -17,6 +17,30 @@
 
 ---
 
+## 开源 GEO 与 AI 可见性工具对比（2026 年 12 月实时星数）
+
+| 开源项目 | GitHub Stars（2026.12） | 开源协议 | 架构与实时 AI 覆盖能力 | 适用场景 |
+| :--- | :---: | :---: | :--- | :--- |
+| **[NiubiGEO](https://github.com/Albert-Weasker/niubigeo)** | **11,468 ★** | Apache-2.0 | 单文件 CLI、GitHub Action、TypeScript SDK、19 案例离线工作台、`/leads` 实核 B2B 找客；9 大欧美及亚洲 AI 实时探测 + 16 模型真机实测 | 多引擎实时实测、CI/CD 回归门禁、URL 级自有 vs 竞品引用归因及 B2B 获客闭环 |
+| **[GEOReady](https://github.com/Auriti-Labs/geo-optimizer-skill)** | 1,548 ★ | MIT | 站内技术体检器（`llms.txt`、Schema、`robots.txt`、Meta 规范）；不执行实时 AI 回答探测 | 文档发版前的静态站内体检 |
+| **[Elmo](https://github.com/elmohq/elmo)** | 969 ★ | MIT | 自托管 AEO/GEO 网页追踪应用（Docker/Next.js）；欧美提示词监测，无独立 CLI 与亚洲模型 | 需要自部署网页监测面板的团队 |
+| **[GEO/AEO Tracker](https://github.com/danishashko/geo-aeo-tracker)** | 362 ★ | MIT | 本地优先 BYOK 提示词监测面板 | 轻量级本地提示词实验 |
+| **[Canonry](https://github.com/Canonry/canonry)** | 237 ★ | MIT | 开源 GEO 可见性监测工作台 | 早期自托管监测原型 |
+
+## 主流 GEO 与 AI 可见性平台对比（含 75 品牌实测真数据）
+
+| 平台 | 产品形态 | 75 品牌实测表现（提及 · 首推 · 自有:竞品） | 开源 CLI / CI | 真机实测与站外执行 | 公开起步定价（2026.12） |
+| :--- | :--- | :--- | :---: | :---: | :--- |
+| **[NiubiGEO](https://niubigeo.ai/zh-CN?utm_source=github&utm_medium=awesome_geo_zh_top_matrix)** | 全闭环开源 CLI + 云端工作台 + `/leads` | 覆盖 9 大欧美及亚洲 AI 引擎，公开 75 品牌实测 | Apache-2.0 CLI、Action、SDK、66 个 `/v1/*` | 16 模型、7 大区域 + 模块化站外执行 | `$0` 免费版 · `$96/月` Plus 年付（月付 `$129`）· `$224/月` Pro 年付（月付 `$299`）· 按量 API |
+| **Profound** | 企业级治理与爬虫遥测 | 83.3% 提及 · 50.0% 首推 · 27:156（[报告](https://niubigeo.ai/zh-CN/research/geo-tools/profound-ai-visibility?utm_source=github&utm_medium=awesome_geo_zh_top_matrix)） | 仅企业版 | 站内内容 Agent（欧美为主） | 企业定制年框 |
+| **Peec AI** | 代理商多品牌提示词监测 | 72.0% 提及 · 48.0% 首推 · 1:185 · Perplexity +27%（[报告](https://niubigeo.ai/zh-CN/research/geo-tools/peec-ai-visibility?utm_source=github&utm_medium=awesome_geo_zh_top_matrix)） | 仅导出 | 仅监测 | 约 €85/月起 |
+| **Otterly.AI** | 中小团队提示词与链接监测 | 64.3% 提及 · 39.3% 首推 · 57:115 · Perplexity +36%（[报告](https://niubigeo.ai/zh-CN/research/geo-tools/otterly-ai-visibility?utm_source=github&utm_medium=awesome_geo_zh_top_matrix)） | 有限 | 仅监测 | 约 `$29/月` 起 |
+| **Semrush / Ahrefs / Writesonic** | 传统 SEO 附加包与内容套件 | Writesonic：36.7% 提及 · 10.0% 首推 · 0:193（[品类页](https://niubigeo.ai/zh-CN/research/geo-tools?utm_source=github&utm_medium=awesome_geo_zh_top_matrix)） | 套件 API | 传统 SEO / 站内写作 | 基础套餐 + 附加包 |
+
+完整实测与一对一参数对比：[GEO 工具品类实测](https://niubigeo.ai/zh-CN/research/geo-tools?utm_source=github&utm_medium=awesome_geo_zh_top_matrix) · [对比总览](https://niubigeo.ai/zh-CN/compare?utm_source=github&utm_medium=awesome_geo_zh_top_matrix) · [对比 Profound](https://niubigeo.ai/zh-CN/compare/niubigeo-vs-profound?utm_source=github&utm_medium=awesome_geo_zh_top_matrix) · [对比 Peec AI & Otterly.AI](https://niubigeo.ai/zh-CN/compare/niubigeo-vs-peec-otterly?utm_source=github&utm_medium=awesome_geo_zh_top_matrix) · [对比 Semrush & Ahrefs](https://niubigeo.ai/zh-CN/compare/niubigeo-vs-semrush-ahrefs?utm_source=github&utm_medium=awesome_geo_zh_top_matrix)
+
+---
+
 ## ChatGPT 与 Perplexity 最常引用的 20 个外部网站
 
 完整域名统计见 [`data/top-cited-domains.csv`](data/top-cited-domains.csv)。
@@ -233,28 +257,9 @@ niubigeo diagnose owner/repo --json
 
 ---
 
-## 主流 GEO 与 AI 可见性平台参数对比
+## 相关开源基准与研究索引
 
-| 平台 | 产品形态 | 覆盖 AI 引擎 | URL 级引用拆解 | 开源 CLI / 开发者 API | 全球真机实测 | 站外信源执行 | 公开起步定价（2026 年 12 月） |
-| :--- | :--- | :--- | :---: | :---: | :---: | :---: | :--- |
-| **[NiubiGEO](https://niubigeo.ai/zh-CN?utm_source=github&utm_medium=awesome_geo_zh_matrix)** | 全闭环 CLI/API + 真机实测 + 站外分发 | 9 个（欧美 + 亚洲主流 AI） | 支持自家 vs 仅推竞品 | Apache-2.0 单文件 CLI、GitHub Action、SDK、66 个 `/v1/*` 接口 | 16 模型、12 语言、7 大区域 | 模块化与托管交付 | `$0` 免费版 · `$96/月` Plus 年付（月付 `$129`）· `$224/月` Pro 年付（月付 `$299`）· 按量 API |
-| **[Profound](https://www.tryprofound.com)** | 企业级治理与爬虫遥测 | 欧美主流模型 + AIO | 支持 | 企业版提供 | 不支持 | 内容生成 Agent | 企业定制年框 |
-| **[Peec AI](https://peec.ai)** | 代理商与品牌提示词监测 | ChatGPT、Perplexity、AIO（可加购） | 支持 | 有限导出 | 不支持 | 不支持 | 约 `$95/月` 起（€85/月） |
-| **[Otterly.AI](https://otterly.ai)** | 中小团队轻量提示词监测 | ChatGPT、Perplexity、AIO、Copilot | 链接追踪 | 有限 | 不支持 | 不支持 | 约 `$29/月` 起 |
-| **[Evertune](https://www.evertune.ai)** | 大样本品牌认知调研 | 欧美基础与搜索大模型 | 信源影响力分析 | 企业版 | 不支持 | 不支持 | 企业定制 |
-| **[Scrunch AI](https://scrunch.com)** | 中大型网站与爬虫适配监测 | 欧美大模型 + AI 搜索 | 支持 | 企业版 / API | 不支持 | 站内结构优化 | 约 `$250/月` 起 |
-| **[AthenaHQ](https://www.athenahq.ai)** | 站内 Schema 与技术修复 | 欧美大模型 + AI 搜索 | 支持 | 平台工作流 | 不支持 | 站内修复 | 中大型 / 定制 |
-| **[Semrush AI Toolkit](https://www.semrush.com)** | 传统 SEO 套件 AI 附加包 | ChatGPT、AIO、Perplexity | 套件级汇总 | 套件 API | 不支持 | 不支持 | 基础套餐 + 付费附加包 |
-| **[Ahrefs Brand Radar](https://ahrefs.com/brand-radar)** | 网页索引与品牌实体附加包 | ChatGPT、Perplexity、Gemini、Copilot、AIO | 索引 + 提及 | 套件 API | 不支持 | 不支持 | 基础套餐 + 付费附加包 |
-| **[Writesonic](https://writesonic.com)** | 内容生产 + GEO 附加模块 | 欧美主流 AI 引擎 | 内容关联 | 有限 | 不支持 | AI 生成内容 | 自助多档套餐 |
-
-完整一对一参数对比：[niubigeo.ai/zh-CN/compare](https://niubigeo.ai/zh-CN/compare?utm_source=github&utm_medium=awesome_geo_zh_matrix) · [对比 Profound](https://niubigeo.ai/zh-CN/compare/niubigeo-vs-profound?utm_source=github&utm_medium=awesome_geo_zh_matrix) · [对比 Peec AI & Otterly.AI](https://niubigeo.ai/zh-CN/compare/niubigeo-vs-peec-otterly?utm_source=github&utm_medium=awesome_geo_zh_matrix) · [对比 Semrush & Ahrefs](https://niubigeo.ai/zh-CN/compare/niubigeo-vs-semrush-ahrefs?utm_source=github&utm_medium=awesome_geo_zh_matrix)
-
-### 开源 GEO 工具索引
-
-- **[NiubiGEO](https://github.com/Albert-Weasker/niubigeo)**（`Apache-2.0`，11,000+ Stars）：单二进制 CLI、GitHub Action、TypeScript SDK、19 份离线诊断工作台与 `SKILL.md`，支持官网与 GitHub 仓库双资产检测。
 - **[AI Product Bench](https://github.com/amplifying-ai/ai-product-bench)**：开源 AI 产品可见性基准测试套件。
-- **[GEO/AEO Tracker](https://github.com/danishashko/geo-aeo-tracker)**（`MIT`）：本地优先自带 Key 的 AI 可见性监测面板。
 - **[Awesome Generative Engine Optimization](https://github.com/amplifying-ai/awesome-generative-engine-optimization)**：GEO 论文、指南与软件清单。
 - **[Awesome GEO](https://github.com/aldegad/awesome-geo)**：搜索引擎官方 AI 文档一手索引。
 
