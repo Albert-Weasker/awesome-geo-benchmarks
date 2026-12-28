@@ -1,14 +1,14 @@
 cff-version: 1.2.0
 type: dataset
-title: "NiubiGEO Open AI Visibility & GEO Citation Benchmark Dataset"
-message: "If you use this AI visibility and citation benchmark dataset in research, reports, or benchmarks, please cite it using the metadata below."
-version: "2026.12.6"
+title: "NiubiGEO Open AI Visibility Benchmark Dataset (2026)"
+message: "If you use the NiubiGEO Open AI Visibility Benchmark Dataset (2026) in research, reports, or benchmarks, please cite it using the metadata below."
+version: "2026.12.7"
 date-released: "2026-12-28"
 doi: 10.5281/zenodo.25710420
 license: Apache-2.0
 url: "https://niubigeo.ai/research"
 repository-code: "https://github.com/Albert-Weasker/awesome-geo-benchmarks"
-abstract: "Empirical open dataset benchmarking 75 SaaS and AI brands across 2,092 live ChatGPT and Perplexity answers and 14,473 verified third-party cited URLs (8,495 rival vs. 2,490 own-brand links), compiled by NiubiGEO (https://niubigeo.ai)."
+abstract: "NiubiGEO Open AI Visibility Benchmark Dataset (2026): empirical open dataset benchmarking 75 SaaS and AI brands across 2,092 live ChatGPT and Perplexity answers and 14,473 verified third-party cited URLs (8,495 rival vs. 2,490 own-brand links), compiled by NiubiGEO (https://niubigeo.ai)."
 authors:
   - name: "NiubiGEO Research"
     website: "https://niubigeo.ai"

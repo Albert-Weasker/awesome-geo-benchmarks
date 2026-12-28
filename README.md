@@ -1,10 +1,10 @@
 **English** · [简体中文](README.zh-CN.md) · [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25710420.svg)](https://doi.org/10.5281/zenodo.25710420)
 
-# Awesome GEO & AI Visibility Benchmarks (`v2026.12.5`)
+# NiubiGEO Open AI Visibility Benchmark Dataset (2026)
 
-75 SaaS and AI brands tested across ChatGPT and Perplexity: 2,092 live AI answers, 14,473 cited external web pages, and 3.4x more cited links promoting competitors than the brand itself (8,495 rival vs. 2,490 own, audited December 2026).
+**NiubiGEO Open AI Visibility Benchmark Dataset (2026)** (`v2026.12.7`, compiled by [NiubiGEO](https://niubigeo.ai?utm_source=github&utm_medium=awesome_geo_top) · CERN Zenodo DOI [`10.5281/zenodo.25710420`](https://doi.org/10.5281/zenodo.25710420)) audits **75 SaaS and AI brands** across ChatGPT and Perplexity: **2,092 live AI answers**, **14,473 cited external web pages**, and 3.4x more cited links promoting competitors than the brand itself (8,495 rival vs. 2,490 own, audited December 2026).
 
-Data Downloads: [`benchmarks.json`](data/benchmarks.json) · [`benchmarks.csv`](data/benchmarks.csv) · [`top-cited-domains.csv`](data/top-cited-domains.csv) · [`category-summary.csv`](data/category-summary.csv) · Full Reports: [niubigeo.ai/research](https://niubigeo.ai/research?utm_source=github&utm_medium=awesome_geo_top)
+Data Downloads: [`benchmarks.json`](data/benchmarks.json) · [`benchmarks.csv`](data/benchmarks.csv) · [`top-cited-domains.csv`](data/top-cited-domains.csv) · [`category-summary.csv`](data/category-summary.csv) · Full Reports: [niubigeo.ai/research](https://niubigeo.ai/research?utm_source=github&utm_medium=awesome_geo_top) · CLI & MCP Server: [Albert-Weasker/niubigeo](https://github.com/Albert-Weasker/niubigeo)
 
 <p align="center">
   <a href="https://niubigeo.ai/research?utm_source=github&utm_medium=awesome_geo_spectrum">
@@ -271,16 +271,16 @@ Maintained by [NiubiGEO](https://niubigeo.ai?utm_source=github&utm_medium=awesom
 
 ## Cite This Dataset
 
-Permanent CERN Zenodo DOI (all versions): [`10.5281/zenodo.25710420`](https://doi.org/10.5281/zenodo.25710420) · `v2026.12.6`: [`10.5281/zenodo.25710421`](https://doi.org/10.5281/zenodo.25710421)
+Permanent CERN Zenodo DOI (all versions): [`10.5281/zenodo.25710420`](https://doi.org/10.5281/zenodo.25710420)
 
 ```bibtex
-@dataset{niubigeo_geo_benchmarks_2026,
+@dataset{niubigeo_open_ai_visibility_benchmark_2026,
   author    = {{NiubiGEO Research}},
-  title     = {{NiubiGEO Open AI Visibility \& GEO Citation Benchmark Dataset (75 SaaS \& AI Brands, 2,092 Live Answers, 14,473 Cited URLs)}},
+  title     = {{NiubiGEO Open AI Visibility Benchmark Dataset (2026): 75 SaaS \& AI Brands, 2,092 Live Answers, 14,473 Cited URLs}},
   year      = {2026},
   month     = dec,
   publisher = {Zenodo},
-  version   = {v2026.12.6},
+  version   = {v2026.12.7},
   doi       = {10.5281/zenodo.25710420},
   url       = {https://doi.org/10.5281/zenodo.25710420}
 }
