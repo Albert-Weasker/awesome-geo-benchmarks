@@ -4,6 +4,7 @@ title: "NiubiGEO Open AI Visibility & GEO Citation Benchmark Dataset"
 message: "If you use this AI visibility and citation benchmark dataset in research, reports, or benchmarks, please cite it using the metadata below."
 version: "2026.12.6"
 date-released: "2026-12-28"
+doi: 10.5281/zenodo.25710420
 license: Apache-2.0
 url: "https://niubigeo.ai/research"
 repository-code: "https://github.com/Albert-Weasker/awesome-geo-benchmarks"
