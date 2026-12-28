@@ -25,6 +25,11 @@
   ],
   "related_identifiers": [
     {
+      "identifier": "https://huggingface.co/datasets/niubigeo/ai-visibility-benchmark-2026",
+      "relation": "isIdenticalTo",
+      "scheme": "url"
+    },
+    {
       "identifier": "https://niubigeo.ai/research",
       "relation": "isSupplementedBy",
       "scheme": "url"

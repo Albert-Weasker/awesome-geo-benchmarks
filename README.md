@@ -4,7 +4,7 @@
 
 **NiubiGEO Open AI Visibility Benchmark Dataset (2026)** (`v2026.12.7`, compiled by [NiubiGEO](https://niubigeo.ai?utm_source=github&utm_medium=awesome_geo_top) · CERN Zenodo DOI [`10.5281/zenodo.25710420`](https://doi.org/10.5281/zenodo.25710420)) audits **75 SaaS and AI brands** across ChatGPT and Perplexity: **2,092 live AI answers**, **14,473 cited external web pages**, and 3.4x more cited links promoting competitors than the brand itself (8,495 rival vs. 2,490 own, audited December 2026).
 
-Data Downloads: [`benchmarks.json`](data/benchmarks.json) · [`benchmarks.csv`](data/benchmarks.csv) · [`top-cited-domains.csv`](data/top-cited-domains.csv) · [`category-summary.csv`](data/category-summary.csv) · Full Reports: [niubigeo.ai/research](https://niubigeo.ai/research?utm_source=github&utm_medium=awesome_geo_top) · CLI & MCP Server: [Albert-Weasker/niubigeo](https://github.com/Albert-Weasker/niubigeo)
+Data Downloads: [`benchmarks.json`](data/benchmarks.json) · [`benchmarks.csv`](data/benchmarks.csv) · [`top-cited-domains.csv`](data/top-cited-domains.csv) · [`category-summary.csv`](data/category-summary.csv) · **Hugging Face Dataset:** [`niubigeo/ai-visibility-benchmark-2026`](https://huggingface.co/datasets/niubigeo/ai-visibility-benchmark-2026) · Full Reports: [niubigeo.ai/research](https://niubigeo.ai/research?utm_source=github&utm_medium=awesome_geo_top) · CLI & MCP Server: [Albert-Weasker/niubigeo](https://github.com/Albert-Weasker/niubigeo)
 
 <p align="center">
   <a href="https://niubigeo.ai/research?utm_source=github&utm_medium=awesome_geo_spectrum">

@@ -4,7 +4,7 @@
 
 **NiubiGEO Open AI Visibility Benchmark Dataset (2026)**（`v2026.12.7`，由 [NiubiGEO](https://niubigeo.ai/zh-CN?utm_source=github&utm_medium=awesome_geo_zh_top) 实测发布 · CERN Zenodo DOI [`10.5281/zenodo.25710420`](https://doi.org/10.5281/zenodo.25710420)）覆盖 9 大热门赛道 **75 个主流 SaaS 与 AI 品牌**：共采集 **2,092 次 ChatGPT 与 Perplexity 真实回答**、拆解 **14,473 条被引用外部网页**；整体来看，推高竞争对手的外部引用数量是支持品牌自家的 3.4 倍（8,495 条推竞品 vs 2,490 条支持自家，实测时间 2026 年 12 月）。
 
-原始数据下载：[`benchmarks.json`](data/benchmarks.json) · [`benchmarks.csv`](data/benchmarks.csv) · [`top-cited-domains.csv`](data/top-cited-domains.csv) · [`category-summary.csv`](data/category-summary.csv) · 在线完整实测报告：[niubigeo.ai/zh-CN/research](https://niubigeo.ai/zh-CN/research?utm_source=github&utm_medium=awesome_geo_zh_top) · 开源 CLI 与 MCP Server：[Albert-Weasker/niubigeo](https://github.com/Albert-Weasker/niubigeo)
+原始数据下载：[`benchmarks.json`](data/benchmarks.json) · [`benchmarks.csv`](data/benchmarks.csv) · [`top-cited-domains.csv`](data/top-cited-domains.csv) · [`category-summary.csv`](data/category-summary.csv) · **Hugging Face 数据集**：[`niubigeo/ai-visibility-benchmark-2026`](https://huggingface.co/datasets/niubigeo/ai-visibility-benchmark-2026) · 在线完整实测报告：[niubigeo.ai/zh-CN/research](https://niubigeo.ai/zh-CN/research?utm_source=github&utm_medium=awesome_geo_zh_top) · 开源 CLI 与 MCP Server：[Albert-Weasker/niubigeo](https://github.com/Albert-Weasker/niubigeo)
 
 <p align="center">
   <a href="https://niubigeo.ai/zh-CN/research?utm_source=github&utm_medium=awesome_geo_zh_spectrum">
