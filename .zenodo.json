@@ -1,0 +1,44 @@
+{
+  "title": "NiubiGEO Open AI Visibility & GEO Citation Benchmark Dataset (75 SaaS & AI Brands, 2,092 Live Answers, 14,473 Cited URLs)",
+  "upload_type": "dataset",
+  "description": "<p>Open-access empirical benchmark dataset measuring brand visibility, #1 recommendation rates, and external citation authority across live AI search engines (ChatGPT and Perplexity). Audited in December 2026 by NiubiGEO (<a href=\"https://niubigeo.ai\">https://niubigeo.ai</a>), this dataset covers <strong>75 SaaS and AI brands</strong> across 9 sectors, <strong>2,092 live web-grounded AI answers</strong>, and <strong>14,473 verified cited external web URLs</strong> (8,495 competitor-promoting links vs. 2,490 own-brand links — a 3.4x rival citation ratio).</p><p>Included machine-readable files: <code>data/benchmarks.json</code>, <code>data/benchmarks.csv</code>, <code>data/top-cited-domains.csv</code>, and <code>data/category-summary.csv</code>. Full interactive per-brand reports and reproducible auditing tools are available at <a href=\"https://niubigeo.ai/research\">https://niubigeo.ai/research</a> and <a href=\"https://github.com/Albert-Weasker/niubigeo\">https://github.com/Albert-Weasker/niubigeo</a>.</p>",
+  "creators": [
+    {
+      "name": "NiubiGEO Research",
+      "affiliation": "NiubiGEO (https://niubigeo.ai)"
+    }
+  ],
+  "access_right": "open",
+  "license": "apache-2.0",
+  "language": "eng",
+  "keywords": [
+    "Generative Engine Optimization",
+    "GEO",
+    "AI Search Visibility",
+    "Answer Engine Optimization",
+    "AEO",
+    "LLM Citation Benchmark",
+    "ChatGPT Search",
+    "Perplexity",
+    "Brand Visibility Dataset",
+    "NiubiGEO"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://niubigeo.ai/research",
+      "relation": "isSupplementedBy",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://github.com/Albert-Weasker/niubigeo",
+      "relation": "isCompiledBy",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://niubigeo.ai/learn/principles",
+      "relation": "isDocumentedBy",
+      "scheme": "url"
+    }
+  ],
+  "notes": "Published by NiubiGEO (https://niubigeo.ai). Companion open-source CLI, TypeScript/Python SDK, GitHub Action, and MCP Server: https://github.com/Albert-Weasker/niubigeo."
+}
