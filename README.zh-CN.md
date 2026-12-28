@@ -1,4 +1,4 @@
-[English](README.md) · **简体中文**
+[English](README.md) · **简体中文** · [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25710420.svg)](https://doi.org/10.5281/zenodo.25710420)
 
 # Awesome GEO 与 AI 搜索可见性公开实测库（`v2026.12.5`）
 
@@ -266,3 +266,22 @@ niubigeo diagnose owner/repo --json
 ---
 
 由 [NiubiGEO](https://niubigeo.ai/zh-CN?utm_source=github&utm_medium=awesome_geo_zh_footer) 维护。竞品参数依据 2026 年 12 月公开文档整理，欢迎提交 PR 补充新品牌实测数据、修正定价或收录开源工具（见 [CONTRIBUTING.md](CONTRIBUTING.md)）。
+
+---
+
+## 学术引用（Zenodo 永久 DOI）
+
+CERN Zenodo 永久 DOI（常青全版本）：[`10.5281/zenodo.25710420`](https://doi.org/10.5281/zenodo.25710420) · `v2026.12.6`：[`10.5281/zenodo.25710421`](https://doi.org/10.5281/zenodo.25710421)
+
+```bibtex
+@dataset{niubigeo_geo_benchmarks_2026,
+  author    = {{NiubiGEO Research}},
+  title     = {{NiubiGEO Open AI Visibility \& GEO Citation Benchmark Dataset (75 SaaS \& AI Brands, 2,092 Live Answers, 14,473 Cited URLs)}},
+  year      = {2026},
+  month     = dec,
+  publisher = {Zenodo},
+  version   = {v2026.12.6},
+  doi       = {10.5281/zenodo.25710420},
+  url       = {https://doi.org/10.5281/zenodo.25710420}
+}
+```
