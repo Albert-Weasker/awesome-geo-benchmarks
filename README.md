@@ -1,4 +1,4 @@
-**English** · [简体中文](README.zh-CN.md)
+**English** · [简体中文](README.zh-CN.md) · [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25710420.svg)](https://doi.org/10.5281/zenodo.25710420)
 
 # Awesome GEO & AI Visibility Benchmarks (`v2026.12.5`)
 
@@ -266,3 +266,22 @@ niubigeo diagnose owner/repo --json
 ---
 
 Maintained by [NiubiGEO](https://niubigeo.ai?utm_source=github&utm_medium=awesome_geo_footer). Specs reflect December 2026 public documentation; PRs for dataset audits, pricing updates, and open-source tools are welcome ([CONTRIBUTING.md](CONTRIBUTING.md)).
+
+---
+
+## Cite This Dataset
+
+Permanent CERN Zenodo DOI (all versions): [`10.5281/zenodo.25710420`](https://doi.org/10.5281/zenodo.25710420) · `v2026.12.6`: [`10.5281/zenodo.25710421`](https://doi.org/10.5281/zenodo.25710421)
+
+```bibtex
+@dataset{niubigeo_geo_benchmarks_2026,
+  author    = {{NiubiGEO Research}},
+  title     = {{NiubiGEO Open AI Visibility \& GEO Citation Benchmark Dataset (75 SaaS \& AI Brands, 2,092 Live Answers, 14,473 Cited URLs)}},
+  year      = {2026},
+  month     = dec,
+  publisher = {Zenodo},
+  version   = {v2026.12.6},
+  doi       = {10.5281/zenodo.25710420},
+  url       = {https://doi.org/10.5281/zenodo.25710420}
+}
+```
