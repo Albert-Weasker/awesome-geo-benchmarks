@@ -1,10 +1,10 @@
 sector_code,category_slug,category_name,brands,evaluated_responses,mean_mention_pct,median_mention_pct,mean_top1_pct,median_top1_pct,total_cited_urls,total_brand_urls,total_rival_urls,mean_rival_pressure_pct
-GEO,geo-tools,GEO Tools,7,198,49.3,37.9,24.1,10.3,1485,101,1143,78.2
-LLM,ai-models,AI Models,6,177,61.9,63.3,17.7,16.6,1476,197,769,52.7
-CRM,crm,CRM & Support,7,198,72.9,75,27.8,31,1268,198,747,59.2
-SEO,seo-tools,SEO Tools,5,139,71.0,67.9,22.4,21.4,1069,189,541,50.7
+GEO,geo-tools,GEO Tools,8,226,49.4,44.0,22.8,12.3,1605,105,1193,73.6
+LLM,ai-models,AI Models,7,206,61.5,63.3,19.1,20,1626,210,853,53.2
+CRM,crm,CRM & Support,8,227,75.8,77.2,32.0,31.0,1384,239,801,57.6
+SEO,seo-tools,SEO Tools,7,193,74.9,79.2,29.2,24.1,1326,239,671,50.9
 DEV,developer-tools,Developer Tools,26,732,82.9,89.1,37.8,37.3,4851,1137,2496,52.2
 PM,project-management,Project Management,8,196,76.9,72.8,27.4,30.6,1190,185,676,55.5
-MKT,marketing-tools,Marketing Tools,6,173,59.9,69.2,27.5,21.8,1188,136,766,64.3
-COM,ecommerce-payments,Commerce & Payments,5,137,96.4,96.4,49.7,51.9,917,144,614,67.1
-DSN,design-tools,Design & Collaboration,5,142,95.9,96.4,47.4,50,1029,203,743,72.3
+MKT,marketing-tools,Marketing Tools,8,232,66.9,81.3,31.2,35.6,1460,205,924,62.9
+COM,ecommerce-payments,Commerce & Payments,7,193,88.2,96.3,42.6,50,1111,198,741,66.7
+DSN,design-tools,Design & Collaboration,6,172,91.5,96.3,42.9,46.6,1167,225,802,67.4

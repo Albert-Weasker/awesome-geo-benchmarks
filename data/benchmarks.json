@@ -1,57 +1,57 @@
 {
   "summary": {
-    "total_brands": 75,
+    "total_brands": 85,
     "total_categories": 9,
-    "evaluated_responses": 2092,
-    "total_cited_urls": 14473,
-    "total_brand_supporting_urls": 2490,
-    "total_competitor_supporting_urls": 8495,
-    "aggregate_rival_pressure_pct": 58.7,
-    "aggregate_brand_support_pct": 17.2
+    "evaluated_responses": 2377,
+    "total_cited_urls": 15720,
+    "total_brand_supporting_urls": 2743,
+    "total_competitor_supporting_urls": 9157,
+    "aggregate_rival_pressure_pct": 58.3,
+    "aggregate_brand_support_pct": 17.4
   },
   "categories": [
     {
       "slug": "geo-tools",
       "name": "GEO Tools",
-      "brand_count": 7,
-      "total_cited_urls": 1485,
-      "brand_supporting_urls": 101,
-      "competitor_supporting_urls": 1143,
-      "avg_mention_pct": 49.3,
-      "avg_top1_pct": 24.1,
+      "brand_count": 8,
+      "total_cited_urls": 1605,
+      "brand_supporting_urls": 105,
+      "competitor_supporting_urls": 1193,
+      "avg_mention_pct": 49.4,
+      "avg_top1_pct": 22.8,
       "category_url": "https://niubigeo.ai/research/geo-tools"
     },
     {
       "slug": "ai-models",
       "name": "AI Models",
-      "brand_count": 6,
-      "total_cited_urls": 1476,
-      "brand_supporting_urls": 197,
-      "competitor_supporting_urls": 769,
-      "avg_mention_pct": 61.9,
-      "avg_top1_pct": 17.7,
+      "brand_count": 7,
+      "total_cited_urls": 1626,
+      "brand_supporting_urls": 210,
+      "competitor_supporting_urls": 853,
+      "avg_mention_pct": 61.5,
+      "avg_top1_pct": 19.1,
       "category_url": "https://niubigeo.ai/research/ai-models"
     },
     {
       "slug": "crm",
       "name": "CRM & Support",
-      "brand_count": 7,
-      "total_cited_urls": 1268,
-      "brand_supporting_urls": 198,
-      "competitor_supporting_urls": 747,
-      "avg_mention_pct": 72.9,
-      "avg_top1_pct": 27.8,
+      "brand_count": 8,
+      "total_cited_urls": 1384,
+      "brand_supporting_urls": 239,
+      "competitor_supporting_urls": 801,
+      "avg_mention_pct": 75.8,
+      "avg_top1_pct": 32.1,
       "category_url": "https://niubigeo.ai/research/crm"
     },
     {
       "slug": "seo-tools",
       "name": "SEO Tools",
-      "brand_count": 5,
-      "total_cited_urls": 1069,
-      "brand_supporting_urls": 189,
-      "competitor_supporting_urls": 541,
-      "avg_mention_pct": 71.0,
-      "avg_top1_pct": 22.4,
+      "brand_count": 7,
+      "total_cited_urls": 1326,
+      "brand_supporting_urls": 239,
+      "competitor_supporting_urls": 671,
+      "avg_mention_pct": 74.9,
+      "avg_top1_pct": 29.2,
       "category_url": "https://niubigeo.ai/research/seo-tools"
     },
     {
@@ -79,34 +79,34 @@
     {
       "slug": "marketing-tools",
       "name": "Marketing Tools",
-      "brand_count": 6,
-      "total_cited_urls": 1188,
-      "brand_supporting_urls": 136,
-      "competitor_supporting_urls": 766,
-      "avg_mention_pct": 59.9,
-      "avg_top1_pct": 27.5,
+      "brand_count": 8,
+      "total_cited_urls": 1460,
+      "brand_supporting_urls": 205,
+      "competitor_supporting_urls": 924,
+      "avg_mention_pct": 66.9,
+      "avg_top1_pct": 31.2,
       "category_url": "https://niubigeo.ai/research/marketing-tools"
     },
     {
       "slug": "ecommerce-payments",
       "name": "Commerce & Payments",
-      "brand_count": 5,
-      "total_cited_urls": 917,
-      "brand_supporting_urls": 144,
-      "competitor_supporting_urls": 614,
-      "avg_mention_pct": 96.4,
-      "avg_top1_pct": 49.7,
+      "brand_count": 7,
+      "total_cited_urls": 1111,
+      "brand_supporting_urls": 198,
+      "competitor_supporting_urls": 741,
+      "avg_mention_pct": 88.2,
+      "avg_top1_pct": 42.6,
       "category_url": "https://niubigeo.ai/research/ecommerce-payments"
     },
     {
       "slug": "design-tools",
       "name": "Design & Collaboration",
-      "brand_count": 5,
-      "total_cited_urls": 1029,
-      "brand_supporting_urls": 203,
-      "competitor_supporting_urls": 743,
-      "avg_mention_pct": 95.9,
-      "avg_top1_pct": 47.4,
+      "brand_count": 6,
+      "total_cited_urls": 1167,
+      "brand_supporting_urls": 225,
+      "competitor_supporting_urls": 802,
+      "avg_mention_pct": 91.5,
+      "avg_top1_pct": 42.9,
       "category_url": "https://niubigeo.ai/research/design-tools"
     }
   ],
@@ -2956,26 +2956,406 @@
       ],
       "report_url": "https://niubigeo.ai/research/project-management/cal-com-ai-visibility",
       "markdown_url": "https://niubigeo.ai/research/project-management/cal-com-ai-visibility.md"
+    },
+    {
+      "brand_name": "Clay",
+      "brand_domain": "clay.com",
+      "category_slug": "marketing-tools",
+      "tested_segment": "AI GTM Data Enrichment & Outbound Waterfall Automation Platforms",
+      "tested_at": "2026-12-29",
+      "judged_responses": 29,
+      "mentions": 23,
+      "top1_picks": 11,
+      "mention_pct": 79.3,
+      "top1_pct": 37.9,
+      "chatgpt_mention_rate": "12/14 (85.7%)",
+      "chatgpt_top_pick_rate": "4/14 (28.6%)",
+      "perplexity_mention_rate": "11/15 (73.3%)",
+      "perplexity_top_pick_rate": "7/15 (46.7%)",
+      "mention_delta_pp": 12.4,
+      "top1_delta_pp": -18.1,
+      "total_cited_urls": 127,
+      "brand_supporting_urls": 6,
+      "competitor_supporting_urls": 84,
+      "rival_pressure_pct": 66.1,
+      "top_peers": [
+        "Apollo.io",
+        "Waterfall.io",
+        "Instantly.ai",
+        "6sense",
+        "Cognism"
+      ],
+      "top_cited_domains": [
+        "app.dealroom.co",
+        "docs.syncgtm.com",
+        "docs.revops.io",
+        "scrupp.com",
+        "theglobeandmail.com"
+      ],
+      "report_url": "https://niubigeo.ai/en/research/marketing-tools/clay-ai-visibility",
+      "markdown_url": "https://niubigeo.ai/research/marketing-tools/clay-ai-visibility.md"
+    },
+    {
+      "brand_name": "Beehiiv",
+      "brand_domain": "beehiiv.com",
+      "category_slug": "marketing-tools",
+      "tested_segment": "Creator & Media Newsletter Growth, Monetization & Ad Network Platforms",
+      "tested_at": "2026-12-29",
+      "judged_responses": 30,
+      "mentions": 29,
+      "top1_picks": 14,
+      "mention_pct": 96.7,
+      "top1_pct": 46.7,
+      "chatgpt_mention_rate": "14/15 (93.3%)",
+      "chatgpt_top_pick_rate": "7/15 (46.7%)",
+      "perplexity_mention_rate": "15/15 (100.0%)",
+      "perplexity_top_pick_rate": "7/15 (46.7%)",
+      "mention_delta_pp": -6.7,
+      "top1_delta_pp": 0.0,
+      "total_cited_urls": 145,
+      "brand_supporting_urls": 63,
+      "competitor_supporting_urls": 74,
+      "rival_pressure_pct": 51.0,
+      "top_peers": [
+        "Ghost",
+        "Substack",
+        "Kit",
+        "MailerLite",
+        "Buttondown"
+      ],
+      "top_cited_domains": [
+        "substack.com",
+        "aeolists.com",
+        "fabric.so",
+        "sparkloop.app",
+        "tryletterhead.com"
+      ],
+      "report_url": "https://niubigeo.ai/en/research/marketing-tools/beehiiv-ai-visibility",
+      "markdown_url": "https://niubigeo.ai/research/marketing-tools/beehiiv-ai-visibility.md"
+    },
+    {
+      "brand_name": "Lemon Squeezy",
+      "brand_domain": "lemonsqueezy.com",
+      "category_slug": "ecommerce-payments",
+      "tested_segment": "Merchant of Record Billing Platforms for SaaS, AI Apps & Digital Products",
+      "tested_at": "2026-12-29",
+      "judged_responses": 28,
+      "mentions": 15,
+      "top1_picks": 1,
+      "mention_pct": 53.6,
+      "top1_pct": 3.6,
+      "chatgpt_mention_rate": "10/14 (71.4%)",
+      "chatgpt_top_pick_rate": "0/14 (0.0%)",
+      "perplexity_mention_rate": "5/14 (35.7%)",
+      "perplexity_top_pick_rate": "1/14 (7.1%)",
+      "mention_delta_pp": 35.7,
+      "top1_delta_pp": -7.1,
+      "total_cited_urls": 96,
+      "brand_supporting_urls": 11,
+      "competitor_supporting_urls": 76,
+      "rival_pressure_pct": 79.2,
+      "top_peers": [
+        "Paddle",
+        "Stripe",
+        "Creem",
+        "FastSpring",
+        "Dodo Payments"
+      ],
+      "top_cited_domains": [
+        "dev.to",
+        "hauntboard.com",
+        "app.dealroom.co",
+        "inflowpay.com",
+        "velavix.com"
+      ],
+      "report_url": "https://niubigeo.ai/en/research/ecommerce-payments/lemon-squeezy-ai-visibility",
+      "markdown_url": "https://niubigeo.ai/research/ecommerce-payments/lemon-squeezy-ai-visibility.md"
+    },
+    {
+      "brand_name": "BigCommerce",
+      "brand_domain": "bigcommerce.com",
+      "category_slug": "ecommerce-payments",
+      "tested_segment": "Open SaaS Mid-Market & Enterprise Ecommerce Platforms",
+      "tested_at": "2026-12-29",
+      "judged_responses": 28,
+      "mentions": 23,
+      "top1_picks": 13,
+      "mention_pct": 82.1,
+      "top1_pct": 46.4,
+      "chatgpt_mention_rate": "12/14 (85.7%)",
+      "chatgpt_top_pick_rate": "4/14 (28.6%)",
+      "perplexity_mention_rate": "11/14 (78.6%)",
+      "perplexity_top_pick_rate": "9/14 (64.3%)",
+      "mention_delta_pp": 7.1,
+      "top1_delta_pp": -35.7,
+      "total_cited_urls": 98,
+      "brand_supporting_urls": 43,
+      "competitor_supporting_urls": 51,
+      "rival_pressure_pct": 52.0,
+      "top_peers": [
+        "Shopify",
+        "Adobe Commerce",
+        "Shopware",
+        "commercetools",
+        "Spree Commerce"
+      ],
+      "top_cited_domains": [
+        "oroinc.com",
+        "rankite.com",
+        "elasticpath.com",
+        "iwdagency.com",
+        "shadowdigital.cc"
+      ],
+      "report_url": "https://niubigeo.ai/en/research/ecommerce-payments/bigcommerce-ai-visibility",
+      "markdown_url": "https://niubigeo.ai/research/ecommerce-payments/bigcommerce-ai-visibility.md"
+    },
+    {
+      "brand_name": "Gamma",
+      "brand_domain": "gamma.app",
+      "category_slug": "design-tools",
+      "tested_segment": "AI Presentation, Pitch Deck & Interactive Document Design Platforms",
+      "tested_at": "2026-12-29",
+      "judged_responses": 30,
+      "mentions": 21,
+      "top1_picks": 6,
+      "mention_pct": 70.0,
+      "top1_pct": 20.0,
+      "chatgpt_mention_rate": "11/15 (73.3%)",
+      "chatgpt_top_pick_rate": "2/15 (13.3%)",
+      "perplexity_mention_rate": "10/15 (66.7%)",
+      "perplexity_top_pick_rate": "4/15 (26.7%)",
+      "mention_delta_pp": 6.6,
+      "top1_delta_pp": -13.4,
+      "total_cited_urls": 138,
+      "brand_supporting_urls": 22,
+      "competitor_supporting_urls": 59,
+      "rival_pressure_pct": 42.8,
+      "top_peers": [
+        "Pitch",
+        "Beautiful.ai",
+        "Prezi",
+        "Canva",
+        "PandaDoc"
+      ],
+      "top_cited_domains": [
+        "dev.to",
+        "app.dealroom.co",
+        "ppt.ai",
+        "affine.pro",
+        "citehawk.com"
+      ],
+      "report_url": "https://niubigeo.ai/en/research/design-tools/gamma-ai-visibility",
+      "markdown_url": "https://niubigeo.ai/research/design-tools/gamma-ai-visibility.md"
+    },
+    {
+      "brand_name": "Similarweb",
+      "brand_domain": "similarweb.com",
+      "category_slug": "seo-tools",
+      "tested_segment": "Digital Market Intelligence, Web Traffic & Competitive SEO Analytics Platforms",
+      "tested_at": "2026-12-29",
+      "judged_responses": 30,
+      "mentions": 27,
+      "top1_picks": 14,
+      "mention_pct": 90.0,
+      "top1_pct": 46.7,
+      "chatgpt_mention_rate": "15/15 (100.0%)",
+      "chatgpt_top_pick_rate": "6/15 (40.0%)",
+      "perplexity_mention_rate": "12/15 (80.0%)",
+      "perplexity_top_pick_rate": "8/15 (53.3%)",
+      "mention_delta_pp": 20.0,
+      "top1_delta_pp": -13.3,
+      "total_cited_urls": 135,
+      "brand_supporting_urls": 35,
+      "competitor_supporting_urls": 48,
+      "rival_pressure_pct": 35.6,
+      "top_peers": [
+        "Semrush",
+        "Ahrefs",
+        "Crayon",
+        "Sensor Tower",
+        "AdPlexity"
+      ],
+      "top_cited_domains": [
+        "appterly.com",
+        "pocketsquare.io",
+        "thecmo.com",
+        "wplegible.com",
+        "blog.udonis.co"
+      ],
+      "report_url": "https://niubigeo.ai/en/research/seo-tools/similarweb-ai-visibility",
+      "markdown_url": "https://niubigeo.ai/research/seo-tools/similarweb-ai-visibility.md"
+    },
+    {
+      "brand_name": "SE Ranking",
+      "brand_domain": "seranking.com",
+      "category_slug": "seo-tools",
+      "tested_segment": "All-in-One Agency SEO Suites, Rank Trackers & AI Overview Monitors",
+      "tested_at": "2026-12-29",
+      "judged_responses": 24,
+      "mentions": 19,
+      "top1_picks": 11,
+      "mention_pct": 79.2,
+      "top1_pct": 45.8,
+      "chatgpt_mention_rate": "9/11 (81.8%)",
+      "chatgpt_top_pick_rate": "6/11 (54.5%)",
+      "perplexity_mention_rate": "10/13 (76.9%)",
+      "perplexity_top_pick_rate": "5/13 (38.5%)",
+      "mention_delta_pp": 4.9,
+      "top1_delta_pp": 16.0,
+      "total_cited_urls": 122,
+      "brand_supporting_urls": 15,
+      "competitor_supporting_urls": 82,
+      "rival_pressure_pct": 67.2,
+      "top_peers": [
+        "Ahrefs",
+        "Semrush",
+        "Mangools",
+        "AgencyAnalytics",
+        "Keyword.com"
+      ],
+      "top_cited_domains": [
+        "dev.to",
+        "appterly.com",
+        "gaugius.com",
+        "getautoseo.com",
+        "openpr.com"
+      ],
+      "report_url": "https://niubigeo.ai/en/research/seo-tools/se-ranking-ai-visibility",
+      "markdown_url": "https://niubigeo.ai/research/seo-tools/se-ranking-ai-visibility.md"
+    },
+    {
+      "brand_name": "Close",
+      "brand_domain": "close.com",
+      "category_slug": "crm",
+      "tested_segment": "Inside Sales CRMs with Built-In Calling, SMS & Outbound Sequences",
+      "tested_at": "2026-12-29",
+      "judged_responses": 29,
+      "mentions": 28,
+      "top1_picks": 18,
+      "mention_pct": 96.6,
+      "top1_pct": 62.1,
+      "chatgpt_mention_rate": "13/14 (92.9%)",
+      "chatgpt_top_pick_rate": "10/14 (71.4%)",
+      "perplexity_mention_rate": "15/15 (100.0%)",
+      "perplexity_top_pick_rate": "8/15 (53.3%)",
+      "mention_delta_pp": -7.1,
+      "top1_delta_pp": 18.1,
+      "total_cited_urls": 116,
+      "brand_supporting_urls": 41,
+      "competitor_supporting_urls": 54,
+      "rival_pressure_pct": 46.6,
+      "top_peers": [
+        "Pipedrive",
+        "Attio",
+        "Strkr",
+        "Apollo",
+        "Nutshell"
+      ],
+      "top_cited_domains": [
+        "weekcrm.com",
+        "pipelinecrm.com",
+        "clarify.ai",
+        "growwithba.com",
+        "parse.gl"
+      ],
+      "report_url": "https://niubigeo.ai/en/research/crm/close-ai-visibility",
+      "markdown_url": "https://niubigeo.ai/research/crm/close-ai-visibility.md"
+    },
+    {
+      "brand_name": "Mistral AI",
+      "brand_domain": "mistral.ai",
+      "category_slug": "ai-models",
+      "tested_segment": "Open-Weight Frontier LLMs, European Sovereign AI & Enterprise Model APIs",
+      "tested_at": "2026-12-29",
+      "judged_responses": 29,
+      "mentions": 17,
+      "top1_picks": 8,
+      "mention_pct": 58.6,
+      "top1_pct": 27.6,
+      "chatgpt_mention_rate": "8/15 (53.3%)",
+      "chatgpt_top_pick_rate": "3/15 (20.0%)",
+      "perplexity_mention_rate": "9/14 (64.3%)",
+      "perplexity_top_pick_rate": "5/14 (35.7%)",
+      "mention_delta_pp": -11.0,
+      "top1_delta_pp": -15.7,
+      "total_cited_urls": 150,
+      "brand_supporting_urls": 13,
+      "competitor_supporting_urls": 84,
+      "rival_pressure_pct": 56.0,
+      "top_peers": [
+        "Qwen",
+        "DeepSeek",
+        "Gemini",
+        "Aleph Alpha/Schwarz Digits",
+        "LightOn"
+      ],
+      "top_cited_domains": [
+        "github.com",
+        "arxiv.org",
+        "euvetted.com",
+        "benchlm.ai",
+        "noometry.com"
+      ],
+      "report_url": "https://niubigeo.ai/en/research/ai-models/mistral-ai-visibility",
+      "markdown_url": "https://niubigeo.ai/research/ai-models/mistral-ai-visibility.md"
+    },
+    {
+      "brand_name": "AirOps",
+      "brand_domain": "airops.com",
+      "category_slug": "geo-tools",
+      "tested_segment": "AI Content Engineering, SEO Refresh Workflows & GEO Visibility Platforms",
+      "tested_at": "2026-12-29",
+      "judged_responses": 28,
+      "mentions": 14,
+      "top1_picks": 4,
+      "mention_pct": 50.0,
+      "top1_pct": 14.3,
+      "chatgpt_mention_rate": "8/14 (57.1%)",
+      "chatgpt_top_pick_rate": "3/14 (21.4%)",
+      "perplexity_mention_rate": "6/14 (42.9%)",
+      "perplexity_top_pick_rate": "1/14 (7.1%)",
+      "mention_delta_pp": 14.2,
+      "top1_delta_pp": 14.3,
+      "total_cited_urls": 120,
+      "brand_supporting_urls": 4,
+      "competitor_supporting_urls": 50,
+      "rival_pressure_pct": 41.7,
+      "top_peers": [
+        "Conductor",
+        "Jasper",
+        "Profound",
+        "Brandeploy",
+        "Clearscope"
+      ],
+      "top_cited_domains": [
+        "wplegible.com",
+        "askylabs.com",
+        "einnews.com",
+        "ithome.com",
+        "seobesttools.org"
+      ],
+      "report_url": "https://niubigeo.ai/en/research/geo-tools/airops-ai-visibility",
+      "markdown_url": "https://niubigeo.ai/research/geo-tools/airops-ai-visibility.md"
     }
   ],
   "top_cited_domains": [
     {
       "domain": "github.com",
-      "total_citations": 265,
-      "brands_appearing": 25,
+      "total_citations": 272,
+      "brands_appearing": 26,
       "category_count": 5,
-      "rival_citations": 194,
+      "rival_citations": 201,
       "brand_citations": 62,
-      "rival_share_pct": 73.2
+      "rival_share_pct": 73.9
     },
     {
       "domain": "dev.to",
-      "total_citations": 206,
-      "brands_appearing": 26,
+      "total_citations": 222,
+      "brands_appearing": 29,
       "category_count": 6,
-      "rival_citations": 168,
+      "rival_citations": 179,
       "brand_citations": 38,
-      "rival_share_pct": 81.6
+      "rival_share_pct": 80.6
     },
     {
       "domain": "g2.com",
@@ -2996,6 +3376,15 @@
       "rival_share_pct": 92.2
     },
     {
+      "domain": "arxiv.org",
+      "total_citations": 63,
+      "brands_appearing": 7,
+      "category_count": 2,
+      "rival_citations": 56,
+      "brand_citations": 0,
+      "rival_share_pct": 88.9
+    },
+    {
       "domain": "zapier.com",
       "total_citations": 59,
       "brands_appearing": 11,
@@ -3003,15 +3392,6 @@
       "rival_citations": 55,
       "brand_citations": 0,
       "rival_share_pct": 93.2
-    },
-    {
-      "domain": "arxiv.org",
-      "total_citations": 56,
-      "brands_appearing": 6,
-      "category_count": 2,
-      "rival_citations": 56,
-      "brand_citations": 0,
-      "rival_share_pct": 100.0
     },
     {
       "domain": "ones.com",
@@ -3032,6 +3412,15 @@
       "rival_share_pct": 81.0
     },
     {
+      "domain": "rankite.com",
+      "total_citations": 38,
+      "brands_appearing": 7,
+      "category_count": 4,
+      "rival_citations": 30,
+      "brand_citations": 8,
+      "rival_share_pct": 78.9
+    },
+    {
       "domain": "thedigitalprojectmanager.com",
       "total_citations": 38,
       "brands_appearing": 6,
@@ -3048,15 +3437,6 @@
       "rival_citations": 36,
       "brand_citations": 0,
       "rival_share_pct": 100.0
-    },
-    {
-      "domain": "rankite.com",
-      "total_citations": 35,
-      "brands_appearing": 6,
-      "category_count": 4,
-      "rival_citations": 30,
-      "brand_citations": 5,
-      "rival_share_pct": 85.7
     },
     {
       "domain": "monday.com",
@@ -3149,6 +3529,15 @@
       "rival_share_pct": 100.0
     },
     {
+      "domain": "app.dealroom.co",
+      "total_citations": 19,
+      "brands_appearing": 4,
+      "category_count": 3,
+      "rival_citations": 15,
+      "brand_citations": 4,
+      "rival_share_pct": 78.9
+    },
+    {
       "domain": "toolnimba.com",
       "total_citations": 19,
       "brands_appearing": 3,
@@ -3185,6 +3574,15 @@
       "rival_share_pct": 100.0
     },
     {
+      "domain": "fabric.so",
+      "total_citations": 15,
+      "brands_appearing": 3,
+      "category_count": 1,
+      "rival_citations": 15,
+      "brand_citations": 0,
+      "rival_share_pct": 100.0
+    },
+    {
       "domain": "linkedin.com",
       "total_citations": 14,
       "brands_appearing": 4,
@@ -3208,15 +3606,6 @@
       "brands_appearing": 1,
       "category_count": 1,
       "rival_citations": 14,
-      "brand_citations": 0,
-      "rival_share_pct": 100.0
-    },
-    {
-      "domain": "fabric.so",
-      "total_citations": 12,
-      "brands_appearing": 2,
-      "category_count": 1,
-      "rival_citations": 12,
       "brand_citations": 0,
       "rival_share_pct": 100.0
     },
@@ -3257,20 +3646,20 @@
       "rival_share_pct": 0.0
     },
     {
+      "domain": "weekcrm.com",
+      "total_citations": 9,
+      "brands_appearing": 1,
+      "category_count": 1,
+      "rival_citations": 0,
+      "brand_citations": 9,
+      "rival_share_pct": 0.0
+    },
+    {
       "domain": "instaclustr.com",
       "total_citations": 8,
       "brands_appearing": 2,
       "category_count": 1,
       "rival_citations": 8,
-      "brand_citations": 0,
-      "rival_share_pct": 100.0
-    },
-    {
-      "domain": "app.dealroom.co",
-      "total_citations": 7,
-      "brands_appearing": 1,
-      "category_count": 1,
-      "rival_citations": 7,
       "brand_citations": 0,
       "rival_share_pct": 100.0
     },
@@ -3282,6 +3671,15 @@
       "rival_citations": 0,
       "brand_citations": 7,
       "rival_share_pct": 0.0
+    },
+    {
+      "domain": "euvetted.com",
+      "total_citations": 6,
+      "brands_appearing": 1,
+      "category_count": 1,
+      "rival_citations": 6,
+      "brand_citations": 0,
+      "rival_share_pct": 100.0
     },
     {
       "domain": "makerkit.dev",
@@ -3316,6 +3714,33 @@
       "brands_appearing": 1,
       "category_count": 1,
       "rival_citations": 6,
+      "brand_citations": 0,
+      "rival_share_pct": 100.0
+    },
+    {
+      "domain": "substack.com",
+      "total_citations": 6,
+      "brands_appearing": 1,
+      "category_count": 1,
+      "rival_citations": 6,
+      "brand_citations": 0,
+      "rival_share_pct": 100.0
+    },
+    {
+      "domain": "appterly.com",
+      "total_citations": 5,
+      "brands_appearing": 2,
+      "category_count": 1,
+      "rival_citations": 5,
+      "brand_citations": 0,
+      "rival_share_pct": 100.0
+    },
+    {
+      "domain": "wplegible.com",
+      "total_citations": 5,
+      "brands_appearing": 2,
+      "category_count": 2,
+      "rival_citations": 5,
       "brand_citations": 0,
       "rival_share_pct": 100.0
     },
@@ -3363,51 +3788,6 @@
       "rival_citations": 5,
       "brand_citations": 0,
       "rival_share_pct": 100.0
-    },
-    {
-      "domain": "jetadmin.io",
-      "total_citations": 5,
-      "brands_appearing": 1,
-      "category_count": 1,
-      "rival_citations": 5,
-      "brand_citations": 0,
-      "rival_share_pct": 100.0
-    },
-    {
-      "domain": "langfuse.com",
-      "total_citations": 5,
-      "brands_appearing": 1,
-      "category_count": 1,
-      "rival_citations": 0,
-      "brand_citations": 5,
-      "rival_share_pct": 0.0
-    },
-    {
-      "domain": "mixpeek.com",
-      "total_citations": 5,
-      "brands_appearing": 1,
-      "category_count": 1,
-      "rival_citations": 0,
-      "brand_citations": 5,
-      "rival_share_pct": 0.0
-    },
-    {
-      "domain": "npmjs.com",
-      "total_citations": 5,
-      "brands_appearing": 1,
-      "category_count": 1,
-      "rival_citations": 5,
-      "brand_citations": 0,
-      "rival_share_pct": 100.0
-    },
-    {
-      "domain": "raw.githubusercontent.com",
-      "total_citations": 5,
-      "brands_appearing": 1,
-      "category_count": 1,
-      "rival_citations": 0,
-      "brand_citations": 5,
-      "rival_share_pct": 0.0
     }
   ]
 }
