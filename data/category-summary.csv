@@ -1,7 +1,7 @@
 sector_code,category_slug,category_name,brands,evaluated_responses,mean_mention_pct,median_mention_pct,mean_top1_pct,median_top1_pct,total_cited_urls,total_brand_urls,total_rival_urls,mean_rival_pressure_pct
 GEO,geo-tools,GEO Tools,8,226,49.4,44.0,22.8,12.3,1605,105,1193,73.6
 LLM,ai-models,AI Models,7,206,61.5,63.3,19.1,20,1626,210,853,53.2
-CRM,crm,CRM & Support,8,227,75.8,77.2,32.0,31.0,1384,239,801,57.6
+CRM,crm,CRM & Support,8,227,75.8,77.2,32.1,31.0,1384,239,801,57.6
 SEO,seo-tools,SEO Tools,7,193,74.9,79.2,29.2,24.1,1326,239,671,50.9
 DEV,developer-tools,Developer Tools,26,732,82.9,89.1,37.8,37.3,4851,1137,2496,52.2
 PM,project-management,Project Management,8,196,76.9,72.8,27.4,30.6,1190,185,676,55.5
