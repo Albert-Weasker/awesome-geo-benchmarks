@@ -272,6 +272,7 @@ niubigeo diagnose owner/repo --json
 - **[AI Product Bench](https://github.com/amplifying-ai/ai-product-bench)**: Open AI product visibility benchmark suite.
 - **[Awesome Generative Engine Optimization](https://github.com/amplifying-ai/awesome-generative-engine-optimization)**: GEO research papers, guides, and software index.
 - **[Awesome GEO](https://github.com/aldegad/awesome-geo)**: Primary-source index of official search engine AI documentation.
+- **[AI Search JSON-LD Templates](https://github.com/verpeak/ai-search-json-ld-templates)**: MIT-licensed Product, Offer, SoftwareApplication, and FAQPage JSON-LD templates for server-rendered AI search readability.
 
 ---
 
