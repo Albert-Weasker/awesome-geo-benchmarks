@@ -272,6 +272,7 @@ niubigeo diagnose owner/repo --json
 - **[AI Product Bench](https://github.com/amplifying-ai/ai-product-bench)**: Open AI product visibility benchmark suite.
 - **[Awesome Generative Engine Optimization](https://github.com/amplifying-ai/awesome-generative-engine-optimization)**: GEO research papers, guides, and software index.
 - **[Awesome GEO](https://github.com/aldegad/awesome-geo)**: Primary-source index of official search engine AI documentation.
+- **[geo-seo-audit](https://github.com/tlonaiagent-maker/geo-seo-audit)** (MIT): Plain-HTTP CLI and MCP server for AI crawler, llms.txt, JSON-LD, and sitemap audits, with reproducible 30-site Global/Mexico and 240-protocol Base DeFi benchmarks.
 
 ---
 
