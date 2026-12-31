@@ -272,6 +272,7 @@ niubigeo diagnose owner/repo --json
 - **[AI Product Bench](https://github.com/amplifying-ai/ai-product-bench)**: Open AI product visibility benchmark suite.
 - **[Awesome Generative Engine Optimization](https://github.com/amplifying-ai/awesome-generative-engine-optimization)**: GEO research papers, guides, and software index.
 - **[Awesome GEO](https://github.com/aldegad/awesome-geo)**: Primary-source index of official search engine AI documentation.
+- **[U.S. Local Healthcare & Beauty AI Search Visibility Benchmarks (2026)](https://github.com/lsyu9/ai-search-visibility-benchmarks-2026)**: CC-BY-4.0 open empirical dataset (580 CMS NPI clinics across dental and medical aesthetics plus NYC beauty queries, Zenodo DOI `10.5281/zenodo.25267294`) measuring ChatGPT and Gemini local recommendations.
 
 ---
 
